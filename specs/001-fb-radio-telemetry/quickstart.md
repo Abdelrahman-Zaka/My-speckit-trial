@@ -5,8 +5,11 @@ Export format: [contracts/csv-schema.md](contracts/csv-schema.md).
 
 ## Prerequisites
 
-- PC: Git, JDK 17 or 21, Android SDK (platform for compileSdk, build-tools, platform-tools/adb).
-  Set `JAVA_HOME` and `sdk.dir` in `local.properties` (or `ANDROID_HOME`).
+- PC: Git; Android Studio 2026.2.2 (bundles AGP 9.5.3 and the JDK used for builds:
+  `C:\Program Files\Android\Android Studio\jbr`, OpenJDK 25; app code targets Java 17);
+  Android SDK at `%LOCALAPPDATA%\Android\Sdk` with platform android-37, build-tools 36.0.0 and
+  platform-tools (adb). `local.properties` (git-ignored) holds `sdk.dir`. Gradle 9.8.1 via the
+  wrapper. From a terminal set `JAVA_HOME` to the Studio JBR before running `gradlew`.
 - Phone: physical, non-rooted Android 12+ with SIM and mobile data, Developer options + USB
   debugging on, official Facebook (and optionally Facebook Lite) logged in to a test account.
 

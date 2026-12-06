@@ -1,0 +1,375 @@
+{
+  "formatVersion": 1,
+  "database": {
+    "version": 1,
+    "identityHash": "92d478ff59d2c9d6e611bd955120039a",
+    "entities": [
+      {
+        "tableName": "session",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`session_id` TEXT NOT NULL, `started_at` INTEGER NOT NULL, `ended_at` INTEGER, `end_reason` TEXT, `sampling_interval_ms` INTEGER NOT NULL, `device_model` TEXT NOT NULL, `os_version` TEXT NOT NULL, `schema_version` INTEGER NOT NULL, PRIMARY KEY(`session_id`))",
+        "fields": [
+          {
+            "fieldPath": "sessionId",
+            "columnName": "session_id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "startedAt",
+            "columnName": "started_at",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "endedAt",
+            "columnName": "ended_at",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "endReason",
+            "columnName": "end_reason",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "samplingIntervalMs",
+            "columnName": "sampling_interval_ms",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "deviceModel",
+            "columnName": "device_model",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "osVersion",
+            "columnName": "os_version",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "schemaVersion",
+            "columnName": "schema_version",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "session_id"
+          ]
+        }
+      },
+      {
+        "tableName": "measurement_row",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`row_id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `timestamp` INTEGER NOT NULL, `segment_start_timestamp` INTEGER, `lat` REAL, `lon` REAL, `reel_number` INTEGER, `reel_duration` REAL, `watch_duration_s` REAL, `current_quality_label` TEXT, `buffer_health_s` REAL, `max_resolution` TEXT, `reel_url` TEXT, `cdn_host` TEXT, `playing_bitrate_kbps` REAL, `estimated_bitrate_kbps` REAL, `bitrate_source` TEXT NOT NULL, `bitrate_confidence` TEXT, `operator` TEXT, `network_type` TEXT, `rsrp` INTEGER, `rsrq` INTEGER, `sinr` INTEGER, `cqi` INTEGER, `signal_level` INTEGER, `timing_advance` INTEGER, `est_cell_distance` REAL, `rssi` INTEGER, `cell_id` INTEGER, `pci` INTEGER, `band` TEXT, `frequency` REAL, `ca_flag` INTEGER, `ca_source` TEXT NOT NULL, `cell_bandwidths` TEXT, `nr_rsrp` INTEGER, `nr_rsrq` INTEGER, `nr_sinr` INTEGER, `nr_pci` INTEGER, `nr_frequency` REAL, `app_foreground` INTEGER, `session_id` TEXT NOT NULL, `device_model` TEXT NOT NULL, `os_version` TEXT NOT NULL, `battery_pct` INTEGER, `sync_state` TEXT NOT NULL, `transport` TEXT NOT NULL, `null_reasons` TEXT NOT NULL, `watch_duration_basis` TEXT NOT NULL, `schema_version` INTEGER NOT NULL, `earfcn` INTEGER, `nrarfcn` INTEGER, FOREIGN KEY(`session_id`) REFERENCES `session`(`session_id`) ON UPDATE NO ACTION ON DELETE CASCADE )",
+        "fields": [
+          {
+            "fieldPath": "rowId",
+            "columnName": "row_id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "timestamp",
+            "columnName": "timestamp",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "segmentStartTimestamp",
+            "columnName": "segment_start_timestamp",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "lat",
+            "columnName": "lat",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "lon",
+            "columnName": "lon",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "reelNumber",
+            "columnName": "reel_number",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "reelDuration",
+            "columnName": "reel_duration",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "watchDurationS",
+            "columnName": "watch_duration_s",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "currentQualityLabel",
+            "columnName": "current_quality_label",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "bufferHealthS",
+            "columnName": "buffer_health_s",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "maxResolution",
+            "columnName": "max_resolution",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "reelUrl",
+            "columnName": "reel_url",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "cdnHost",
+            "columnName": "cdn_host",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "playingBitrateKbps",
+            "columnName": "playing_bitrate_kbps",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "estimatedBitrateKbps",
+            "columnName": "estimated_bitrate_kbps",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "bitrateSource",
+            "columnName": "bitrate_source",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "bitrateConfidence",
+            "columnName": "bitrate_confidence",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "operator",
+            "columnName": "operator",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "networkType",
+            "columnName": "network_type",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "rsrp",
+            "columnName": "rsrp",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "rsrq",
+            "columnName": "rsrq",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "sinr",
+            "columnName": "sinr",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "cqi",
+            "columnName": "cqi",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "signalLevel",
+            "columnName": "signal_level",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "timingAdvance",
+            "columnName": "timing_advance",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "estCellDistance",
+            "columnName": "est_cell_distance",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "rssi",
+            "columnName": "rssi",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "cellId",
+            "columnName": "cell_id",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "pci",
+            "columnName": "pci",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "band",
+            "columnName": "band",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "frequency",
+            "columnName": "frequency",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "caFlag",
+            "columnName": "ca_flag",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "caSource",
+            "columnName": "ca_source",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "cellBandwidths",
+            "columnName": "cell_bandwidths",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "nrRsrp",
+            "columnName": "nr_rsrp",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "nrRsrq",
+            "columnName": "nr_rsrq",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "nrSinr",
+            "columnName": "nr_sinr",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "nrPci",
+            "columnName": "nr_pci",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "nrFrequency",
+            "columnName": "nr_frequency",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "appForeground",
+            "columnName": "app_foreground",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "sessionId",
+            "columnName": "session_id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "deviceModel",
+            "columnName": "device_model",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "osVersion",
+            "columnName": "os_version",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "batteryPct",
+            "columnName": "battery_pct",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "syncState",
+            "columnName": "sync_state",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "transport",
+            "columnName": "transport",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "nullReasons",
+            "columnName": "null_reasons",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "watchDurationBasis",
+            "columnName": "watch_duration_basis",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "schemaVersion",
+            "columnName": "schema_version",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "earfcn",
+            "columnName": "earfcn",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "nrarfcn",
+            "columnName": "nrarfcn",
+            "affinity": "INTEGER"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": true,
+          "columnNames": [
+            "row_id"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_measurement_row_session_id_timestamp",
+            "unique": false,
+            "columnNames": [
+              "session_id",
+              "timestamp"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_measurement_row_session_id_timestamp` ON `${TABLE_NAME}` (`session_id`, `timestamp`)"
+          }
+        ],
+        "foreignKeys": [
+          {
+            "table": "session",
+            "onDelete": "CASCADE",
+            "onUpdate": "NO ACTION",
+            "columns": [
+              "session_id"
+            ],
+            "referencedColumns": [
+              "session_id"
+            ]
+          }
+        ]
+      }
+    ],
+    "setupQueries": [
+      "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '92d478ff59d2c9d6e611bd955120039a')"
+    ]
+  }
+}
