@@ -4,15 +4,21 @@ plugins {
 
 android {
     namespace 'com.example.fbradioprobe'
-    compileSdk 36
+    compileSdk 37
 
     defaultConfig {
         applicationId "com.example.fbradioprobe"
         minSdk 31
-        targetSdk 36
+        targetSdk 37
         versionCode 1
         versionName "0.1.0"
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+
+        javaCompileOptions {
+            annotationProcessorOptions {
+                arguments += ["room.schemaLocation": "$projectDir/schemas".toString()]
+            }
+        }
     }
 
     buildTypes {
@@ -28,12 +34,23 @@ android {
     buildFeatures {
         viewBinding true
     }
+    lint {
+        error 'NewApi'
+        abortOnError true
+    }
+    testOptions {
+        unitTests.returnDefaultValues = false
+    }
 }
 
 dependencies {
     implementation libs.appcompat
     implementation libs.material
     implementation libs.constraintlayout
+    implementation libs.room.runtime
+    annotationProcessor libs.room.compiler
+    implementation libs.play.services.location
+
     testImplementation libs.junit
     androidTestImplementation libs.androidx.junit
     androidTestImplementation libs.espresso.core
