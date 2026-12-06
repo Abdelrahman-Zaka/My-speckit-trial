@@ -22,6 +22,33 @@ measured and why.
 - **Field tester** – starts/stops sessions on the phone and uses Facebook normally.
 - **Analyst** – opens the exported CSV and availability report on a computer.
 
+## Clarifications
+
+### Session 2026-12-06
+
+- Q: What exactly do `timestamp` and `segment_start_timestamp` mean? → A: `timestamp` = UTC epoch
+  ms when the row was sampled; `segment_start_timestamp` = UTC epoch ms when the current watch
+  segment started (reset when Facebook returns to the foreground or the Reels screen changes, if
+  detectable).
+- Q: What does `sync_state` mean and which values are allowed? → A: PENDING (default), EXPORTED
+  after CSV export; UPLOADED and FAILED reserved for a future server and never set in v1.
+- Q: What do the `bitrate_source` tiers mean and when is `bitrate_confidence` high? → A: tier1
+  reserved and never emitted; tier2 = per-app (Facebook-only) traffic measurement; tier3 =
+  device-wide counters; none = no estimate. Confidence is high only for tier2 with a steady
+  window, Facebook in the foreground and a video host matched; otherwise low.
+- Q: Are rows periodic or event-driven, and what is the default interval? → A: Periodic 1 s rows
+  plus an extra row on cell change, network type change, or Facebook foreground/background change.
+- Q: Which cell feeds `rsrp`, `rsrq`, `sinr`, `cell_id`, `pci` and `band` when both LTE and NR are
+  reported? → A: The generic fields describe the registered primary cell (the LTE anchor in 5G
+  NSA); `nr_*` fields describe the NR cell when the phone reports it.
+- Q: When does a session start and end? → A: Starts when the tester taps Start; ends when the
+  tester taps Stop or automatically after Facebook has been in the background for 30 minutes.
+- Q: How does the app behave while connected to Wi-Fi? → A: Keep writing rows with `transport` =
+  WIFI; cellular fields are recorded if the phone still reports them; video estimates are tier3
+  at most with confidence low.
+- Process note: the guide prescribes these 7 topics, which exceeds Spec Kit's default limit of 5
+  questions; all 7 were recorded deliberately because the guide is the project's source of truth.
+
 ## User Scenarios & Testing *(mandatory)*
 
 ### User Story 1 - Start and stop a measurement session (Priority: P1)
@@ -184,8 +211,9 @@ dictionary order, values refresh at the sampling interval, and NULL fields show 
 
 - **No SIM or airplane mode**: rows continue; operator and radio fields are NULL with reason
   `NO_SERVICE`; `transport` = NONE.
-- **Wi-Fi connected**: rows continue; `transport` = WIFI; behaviour of radio and rate fields to be
-  fixed in clarification.
+- **Wi-Fi connected**: rows continue; `transport` = WIFI; cellular fields are recorded if the phone
+  still reports them; rate estimates are tier3 at most with `bitrate_confidence` = low.
+- **Facebook in the background for 30 minutes**: the session ends automatically.
 - **Dual SIM**: radio fields describe the subscription used for mobile data.
 - **Permission revoked mid-session**: the session keeps running; affected fields become NULL with
   `PERMISSION_DENIED` from that row on; the live screen shows a warning.
@@ -214,10 +242,21 @@ dictionary order, values refresh at the sampling interval, and NULL fields show 
   `session_id`.
 - **FR-003**: While a session runs, the app MUST keep recording when Facebook is in the
   foreground, and MUST show a persistent notification that recording is active.
+- **FR-003a**: A session MUST end when the tester taps Stop, or automatically once Facebook has been
+  in the background for 30 consecutive minutes.
 
 **Rows and the data dictionary**
 
-- **FR-004**: The app MUST record rows at a configurable interval (default 1 s).
+- **FR-004**: The app MUST record periodic rows at a configurable interval (default 1 s), plus one
+  extra row immediately on a serving-cell change, a network-type change, or a Facebook
+  foreground/background change.
+- **FR-004a**: `timestamp` MUST be the UTC epoch milliseconds when the row was sampled;
+  `segment_start_timestamp` MUST be the UTC epoch milliseconds when the current watch segment
+  started, reset when Facebook returns to the foreground or (if detectable) the Reels screen
+  changes.
+- **FR-004b**: The generic radio fields (`rsrp`, `rsrq`, `sinr`, `cqi`, `rssi`, `timing_advance`,
+  `cell_id`, `pci`, `band`, `frequency`) MUST describe the registered primary cell (the LTE anchor
+  in 5G NSA); `nr_*` fields MUST describe the NR cell when the phone reports one.
 - **FR-005**: Every row MUST contain all 44 dictionary fields plus the supporting fields; no column
   is ever omitted.
 - **FR-006**: All 44 dictionary fields MUST appear in the live screen, the stored rows and the CSV,
@@ -247,6 +286,13 @@ dictionary order, values refresh at the sampling interval, and NULL fields show 
   (`bitrate_source` = none, `estimated_bitrate_kbps` NULL).
 - **FR-015**: Every non-NULL `estimated_bitrate_kbps` MUST have a `bitrate_source` and a
   `bitrate_confidence`.
+- **FR-015a**: `bitrate_source` values: tier1 = value read from the player (reserved, MUST never be
+  emitted); tier2 = per-app measurement of Facebook's traffic; tier3 = device-wide counters while
+  Facebook is in the foreground; none = no estimate.
+- **FR-015b**: `bitrate_confidence` MUST be high only when the source is tier2, the measurement
+  window is steady, Facebook is in the foreground and the traffic is matched to a video host;
+  in every other case it MUST be low.
+- **FR-015c**: While on Wi-Fi, estimates MUST be at most tier3 with confidence low.
 - **FR-016**: `cdn_host` MUST contain a host name only, never a full URL or path.
 - **FR-017**: `watch_duration_s` MUST be accompanied by `watch_duration_basis`.
 - **FR-018**: The app MUST NOT store the content of Facebook traffic; only byte counts and host
@@ -265,7 +311,9 @@ dictionary order, values refresh at the sampling interval, and NULL fields show 
   report to a location they choose; the app MUST NOT send data off the device by itself.
 - **FR-022**: The availability report MUST list, per dictionary field, its class, the share of
   non-NULL rows and the most frequent null reason.
-- **FR-023**: After a successful export, the exported rows' `sync_state` MUST become EXPORTED.
+- **FR-023**: `sync_state` MUST be PENDING when a row is stored and MUST become EXPORTED after a
+  successful export of that row; UPLOADED and FAILED are reserved for a future server and MUST NOT
+  be set in v1.
 - **FR-024**: The live screen MUST show the current value and an availability indicator for every
   dictionary field.
 
@@ -285,8 +333,8 @@ Column names are snake_case versions of the requester's names; original names ar
 
 | # | Field [original name] | Class | Meaning / rule |
 |---|---|---|---|
-| 1 | `timestamp` [timestamp, Current Timestamp] | DIRECT | Time the row was sampled (UTC). |
-| 2 | `segment_start_timestamp` [Timestamp] | DIRECT | Start of the current watch segment (meaning confirmed in clarification). |
+| 1 | `timestamp` [timestamp, Current Timestamp] | DIRECT | UTC epoch ms when the row was sampled (FR-004a). |
+| 2 | `segment_start_timestamp` [Timestamp] | DIRECT | UTC epoch ms when the current watch segment started (FR-004a). |
 | 3 | `lat` | DIRECT | Latitude; NULL without location permission or fix. |
 | 4 | `lon` | DIRECT | Longitude; as `lat`. |
 | 5 | `reel_number` [Reel #] | NOT COLLECTABLE | Always NULL, `NOT_COLLECTABLE_NON_ROOT`. |
@@ -299,8 +347,8 @@ Column names are snake_case versions of the requester's names; original names ar
 | 12 | `cdn_host` [CDN URL] | DERIVED OR ESTIMATED | Host name only; the full CDN URL cannot be collected. |
 | 13 | `playing_bitrate_kbps` [Playing Bitrate (kbps)] | NOT COLLECTABLE | Always NULL, `NOT_COLLECTABLE_NON_ROOT`. |
 | 14 | `estimated_bitrate_kbps` | DERIVED OR ESTIMATED | Network data-rate estimate, not the player's bitrate; may be empty. |
-| 15 | `bitrate_source` | GENERATED | tier1 / tier2 / tier3 / none. |
-| 16 | `bitrate_confidence` | GENERATED | high / low. |
+| 15 | `bitrate_source` | GENERATED | tier1 (reserved, never emitted) / tier2 / tier3 / none (FR-015a). |
+| 16 | `bitrate_confidence` | GENERATED | high / low by the rules in FR-015b. |
 | 17 | `operator` | DIRECT | Network operator name/code. |
 | 18 | `network_type` [Connection Type] | DIRECT | Radio access technology of the data connection. |
 | 19 | `rsrp` [RSRP] | DEVICE-DEPENDENT | Reference signal received power (dBm). |
@@ -328,7 +376,7 @@ Column names are snake_case versions of the requester's names; original names ar
 | 41 | `device_model` | DIRECT | Manufacturer and model. |
 | 42 | `os_version` | DIRECT | Android release and API level. |
 | 43 | `battery_pct` | DIRECT | Battery level (%). |
-| 44 | `sync_state` | GENERATED | Row export status (values confirmed in clarification). |
+| 44 | `sync_state` | GENERATED | PENDING / EXPORTED (UPLOADED / FAILED reserved) (FR-023). |
 
 Class totals: DIRECT 11, GENERATED 5, DEVICE-DEPENDENT 16, DERIVED OR ESTIMATED 5,
 NOT COLLECTABLE 7 = 44.
@@ -371,10 +419,6 @@ NOT COLLECTABLE 7 = 44.
   emulators are not valid test devices.
 - The official Facebook app (and optionally Facebook Lite) is installed and logged in to a test
   account.
-- Provisional definitions, to be confirmed by `/speckit-clarify`: `segment_start_timestamp` = start
-  of the current watch segment; `sync_state` = PENDING / EXPORTED (UPLOADED / FAILED reserved);
-  tier1 = player value (never emitted), tier2 = per-app measurement, tier3 = device-wide counters;
-  generic radio fields describe the primary registered (LTE) cell and `nr_*` the NR cell.
 - Only one VPN-type app can be active on the phone at a time; the tester accepts the system VPN
   dialog if they want the per-app rate measurement.
 - Data retention: data stays on the phone until the tester deletes it or uninstalls the app.

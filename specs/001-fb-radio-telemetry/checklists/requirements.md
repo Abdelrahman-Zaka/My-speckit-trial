@@ -41,5 +41,5 @@
 - "active" appears only as "never active" for carrier aggregation, or for recording / other VPN
   apps.
 - Open definitions (segment_start_timestamp, sync_state, bitrate tiers/confidence, sampling model,
-  LTE vs NR cell, session boundaries, Wi-Fi behaviour) are recorded as provisional assumptions and
-  resolved in `/speckit-clarify`.
+  LTE vs NR cell, session boundaries, Wi-Fi behaviour) resolved in `/speckit-clarify` session
+  2026-12-06 (spec.md > Clarifications). Re-validation: 16/16 → 16/16 items passing.
