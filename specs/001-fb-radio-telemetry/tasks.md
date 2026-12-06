@@ -35,7 +35,7 @@ polish.
 - [ ] T001 Verify/pin plugin and library versions (AGP, Gradle wrapper, AndroidX, Material, Room, Play services Location) against the installed SDK in `gradle/libs.versions.toml`, and generate the Gradle wrapper (`gradlew`, `gradlew.bat`, `gradle/wrapper/*`)
 - [ ] T002 Configure `app/build.gradle`: Java 17 source/target, minSdk 31, compileSdk/targetSdk latest installed, ViewBinding, Room `annotationProcessor` with schema export to `app/schemas/`, lint `NewApi` as error, JUnit 4 + AndroidX test deps
 - [ ] T003 [P] Create package skeleton per plan (`MAIN/data`, `radio`, `collect`, `rate/vpn`, `watch`, `export`, `service`, `ui`) and debug source set `DBG/` with a placeholder `package-info.java` in each
-- [ ] T004 [P] Add `local.properties`-based SDK path note and `JAVA_HOME` note to `specs/001-fb-radio-telemetry/quickstart.md` (only if paths differ from current text)
+- [ ] T004 [P] Create `local.properties` with `sdk.dir` pointing to the installed Android SDK (git-ignored) and record the JDK used for builds in `specs/001-fb-radio-telemetry/quickstart.md` §Prerequisites
 - [ ] T005 Add manifest-permission guard: a JUnit test that parses `app/src/main/AndroidManifest.xml` and fails on `READ_PRECISE_PHONE_STATE`, `READ_PRIVILEGED_PHONE_STATE`, `MODIFY_PHONE_STATE` in `TEST/ManifestGuardTest.java`
 
 ---
@@ -50,13 +50,13 @@ these depend on spike results.
 - [ ] T006 [P] Create enums `NullReason`, `AvailabilityClass`, `BitrateSource`, `BitrateConfidence`, `CaSource`, `SyncState`, `Transport`, `WatchDurationBasis`, `EndReason` per data-model.md §Enums in `MAIN/data/enums/*.java`
 - [ ] T007 [P] Create `DataDictionary` (44 entries in dictionary order: column name, original name, class, display label, CSV position; plus 6 supporting columns) per contracts/data-dictionary.md in `MAIN/data/DataDictionary.java`
 - [ ] T008 [P] JUnit `DataDictionaryTest`: 44 fields; class counts 11/5/16/5/7; positions 1–50 contiguous; the 7 NOT_COLLECTABLE fields are exactly data-model.md `MeasurementRow.reel_number`, `.reel_duration`, `.current_quality_label`, `.buffer_health_s`, `.max_resolution`, `.reel_url`, `.playing_bitrate_kbps`; no label contains "active" for CA, in `TEST/data/DataDictionaryTest.java`
-- [ ] T009 Create Room entity `SessionEntity` per data-model.md `SessionEntity.*` in `MAIN/data/SessionEntity.java`
-- [ ] T010 Create Room entity `MeasurementRow` with all 44 dictionary columns (types per data-model.md `MeasurementRow.timestamp` … `MeasurementRow.sync_state`) and supporting columns data-model.md `MeasurementRow.transport`, `.null_reasons`, `.watch_duration_basis`, `.schema_version`, `.earfcn`, `.nrarfcn`; index (`session_id`,`timestamp`) in `MAIN/data/MeasurementRow.java`
+- [ ] T009 Create Room entity `SessionEntity` with data-model.md `SessionEntity.session_id`, `SessionEntity.started_at`, `SessionEntity.ended_at`, `SessionEntity.end_reason`, `SessionEntity.sampling_interval_ms`, `SessionEntity.device_model`, `SessionEntity.os_version`, `SessionEntity.schema_version` in `MAIN/data/SessionEntity.java`
+- [ ] T010 Create Room entity `MeasurementRow` with all 44 dictionary columns (types per data-model.md `MeasurementRow.*` table, including the NOT COLLECTABLE columns data-model.md `MeasurementRow.reel_number`, `MeasurementRow.reel_duration`, `MeasurementRow.current_quality_label`, `MeasurementRow.buffer_health_s`, `MeasurementRow.max_resolution`, `MeasurementRow.reel_url`, `MeasurementRow.playing_bitrate_kbps`) and supporting columns data-model.md `MeasurementRow.transport`, `.null_reasons`, `.watch_duration_basis`, `.schema_version`, `.earfcn`, `.nrarfcn`; index (`session_id`,`timestamp`) in `MAIN/data/MeasurementRow.java`
 - [ ] T011 Create `SessionDao` and `MeasurementDao` (insert batch, rows by session ordered by timestamp/row_id, mark session EXPORTED, delete session, delete all, close dangling sessions) in `MAIN/data/SessionDao.java`, `MAIN/data/MeasurementDao.java`
 - [ ] T012 Create `AppDatabase` (version 1, exportSchema) in `MAIN/data/AppDatabase.java`
 - [ ] T013 [P] Implement `JsonMini` flat string→string JSON writer/reader for data-model.md `MeasurementRow.null_reasons` in `MAIN/export/JsonMini.java`
 - [ ] T014 [P] JUnit `JsonMiniTest` (escaping, empty map, round trip) in `TEST/export/JsonMiniTest.java`
-- [ ] T015 [P] Implement `NullableValue<T>` (value or NullReason) and `RowBuilder` that enforces data-model.md V1 (every NULL dictionary column gets exactly one reason) and V2 (NOT COLLECTABLE columns always NULL + NOT_COLLECTABLE_NON_ROOT) in `MAIN/collect/RowBuilder.java`
+- [ ] T015 [P] Implement `NullableValue<T>` (value or NullReason) and `RowBuilder` that enforces data-model.md V1 (every NULL dictionary column gets exactly one reason) and V2: data-model.md `MeasurementRow.reel_number`, `MeasurementRow.reel_duration`, `MeasurementRow.current_quality_label`, `MeasurementRow.buffer_health_s`, `MeasurementRow.max_resolution`, `MeasurementRow.reel_url`, `MeasurementRow.playing_bitrate_kbps` are always NULL + NOT_COLLECTABLE_NON_ROOT, in `MAIN/collect/RowBuilder.java`
 - [ ] T016 [P] JUnit `RowBuilderTest` for V1 and V2 in `TEST/collect/RowBuilderTest.java`
 - [ ] T017 [P] Implement `SentinelMapper` (Integer.MAX_VALUE, CellInfo.UNAVAILABLE, UNAVAILABLE_LONG, negative/out-of-range channels, empty band arrays → NULL + reason; data-model.md V3) as pure Java taking raw ints/longs in `MAIN/radio/SentinelMapper.java`
 - [ ] T018 [P] JUnit `SentinelMapperTest` in `TEST/radio/SentinelMapperTest.java`
@@ -241,7 +241,7 @@ session and checks the stored row, the live screen and the CSV.
 - [ ] T092 [P] [VAL] Same proof for `MeasurementRow.reel_url` → `EV/VAL-reel_url.md`
 - [ ] T093 [P] [VAL] Same proof for `MeasurementRow.playing_bitrate_kbps` → `EV/VAL-playing_bitrate_kbps.md`
 - [ ] T094 [VAL] Prove CA wording rules: grep source, resources, CSV and report for "active" near carrier aggregation (0 hits); three CA and three non-CA 5-minute runs compared with dumpsys → `EV/VAL-ca.md`
-- [ ] T095 [VAL] Validate DIRECT, DEVICE-DEPENDENT and DERIVED fields per guide §8 validation protocol on ≥ 2 phones; SC-001 row count; SC-004 stalls; SC-008 battery → `EV/VAL-fields.md`
+- [ ] T095 [VAL] Validate DIRECT, DEVICE-DEPENDENT and DERIVED fields per guide §8 validation protocol on ≥ 2 phones; SC-001 row count; SC-004 stalls; SC-008 battery; SC-007 time from first launch to a running session (< 3 min, timed with a tester who follows only the in-app guidance) → `EV/VAL-fields.md`
 - [ ] T096 [VAL] Write per-field validation note (VERIFIED / PARTIAL / UNVERIFIED + evidence) for all 44 fields in `specs/001-fb-radio-telemetry/validation.md`
 
 ---
@@ -252,6 +252,8 @@ session and checks the stored row, the live screen and the CSV.
 - [ ] T098 [P] Overhead pass: sampler tick timing < 50 ms, batched writes, no wake locks beyond FGS
 - [ ] T099 Run quickstart.md end to end and update it with real commands/paths
 - [ ] T100 Final `./gradlew testDebugUnitTest assembleDebug lint` and merged-manifest check for forbidden permissions
+- [ ] T101 [P] Dependency audit (FR-027, constitution VI): `./gradlew :app:dependencies --configuration releaseRuntimeClasspath` contains no advertising/analytics/crash-reporting SDK; result in `EV/VAL-dependencies.md`
+- [ ] T102 [P] Privacy audit (FR-025, FR-018): review `MeasurementRow`, VPN and accessibility code to confirm only dictionary + supporting fields are stored, no payload bytes are persisted or logged, and no on-screen text is read; result in `EV/VAL-privacy.md`
 
 ---
 
