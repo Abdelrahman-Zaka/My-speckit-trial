@@ -1,50 +1,114 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+# FbRadioProbe Constitution
+
+FbRadioProbe is a Java Android app that, on a normal (non-rooted, stock) phone, records location,
+cellular radio, device and network-traffic measurements while the user uses the official Facebook
+app (`com.facebook.katana`, and `com.facebook.lite` if installed).
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Non-Root Only (NON-NEGOTIABLE)
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+- The app MUST run on unmodified Android 12+ (API 31+) phones.
+- The app MUST NOT require root, ADB-granted privileged permissions, platform signature, carrier
+  privileges, Xposed/Frida/hooking, or a modified Facebook APK.
+- Permissions of the `READ_PRECISE_PHONE_STATE` / `READ_PRIVILEGED_PHONE_STATE` class MUST NOT be
+  used (see Additional Constraints for the full forbidden list).
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+Rationale: the research question is what can be measured on a phone a normal user owns; any
+privileged path invalidates the result.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### II. Truthful Data (NON-NEGOTIABLE)
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+- A value that cannot be measured MUST be stored as NULL with exactly one reason code from:
+  `NOT_COLLECTABLE_NON_ROOT`, `PERMISSION_DENIED`, `PERMISSION_LIMITED`, `DEVICE_DID_NOT_REPORT`,
+  `NOT_APPLICABLE_RAT`, `NO_SERVICE`.
+- Values MUST NOT be fabricated, defaulted to 0, or guessed.
+- Android sentinel values (`Integer.MAX_VALUE`, `CellInfo.UNAVAILABLE`, `-1` channel numbers)
+  MUST become NULL with a reason code.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+Testable by: every NULL cell in a stored row or CSV has a matching reason in `null_reasons`; no
+stored value equals a known Android sentinel.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+### III. Measured vs Derived vs Estimated
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+- Every field MUST have exactly one availability class (`DIRECT`, `GENERATED`,
+  `DEVICE_DEPENDENT`, `DERIVED_OR_ESTIMATED`, `NOT_COLLECTABLE`) recorded in one data dictionary.
+- Derived or estimated values MUST carry a source and a confidence.
+- `NOT_COLLECTABLE` fields MUST exist as columns and MUST always be NULL with reason
+  `NOT_COLLECTABLE_NON_ROOT`; they MUST NOT be described as collected anywhere.
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+### IV. Carrier Aggregation Honesty (NON-NEGOTIABLE)
+
+- The app MUST NOT claim carrier aggregation is "active".
+- On a non-rooted phone only "reported as multiple serving cells" is observable. Code, UI, CSV
+  and docs MUST say "reported".
+- A display indicator alone (e.g. an LTE-Advanced icon state) MUST NOT set `ca_flag` to TRUE.
+
+### V. Public APIs Only (NON-NEGOTIABLE)
+
+- Only documented public Android SDK APIs MAY be used.
+- The app MUST NOT use hidden/non-SDK APIs, reflection into framework internals, or parsing of
+  `ServiceState.toString()` (or any other framework `toString()` output).
+
+### VI. Privacy and Consent
+
+- Explicit in-app consent and a rationale screen per permission MUST precede each request.
+- The app MUST collect only data-dictionary fields.
+- The app MUST NOT read Facebook content (posts, messages, names, other users' data).
+- The app MUST NOT store packet payloads; only byte counters and host names MAY be stored.
+- Data MUST stay on the device unless the user exports it.
+- Advertising or analytics SDKs MUST NOT be included.
+
+### VII. Low Overhead
+
+- Collection MUST NOT visibly degrade Facebook playback.
+- The sampling interval MUST be configurable (default 1 s).
+- Battery impact MUST be measured and reported before a release is called done.
+
+### VIII. Engineering Standards
+
+- Language: Java (language level 17), AndroidX, Gradle. No Kotlin in app source.
+- JUnit tests MUST exist for all parsing and conversion code.
+- Radio APIs MUST be covered by instrumented tests run on a physical phone.
+
+### IX. Verification Before Claims
+
+- A field is "done" only when a validation note records how it was cross-checked on a real phone.
+- Unverified behaviour MUST be documented as unverified.
+- Spike or test evidence MUST come from real device runs; it MUST NOT be invented.
+
+## Additional Constraints
+
+- **Forbidden in the manifest and code**: `READ_PRECISE_PHONE_STATE`,
+  `READ_PRIVILEGED_PHONE_STATE`, `MODIFY_PHONE_STATE`, any signature-level or privileged
+  permission, and `TelephonyCallback.PhysicalChannelConfigListener` (needs a forbidden
+  permission).
+- **Allowed user-granted access** (each justified in the spec): fine/coarse location,
+  `READ_PHONE_STATE`, foreground service (location type), `POST_NOTIFICATIONS`, Usage access,
+  VPN consent, an optional Accessibility service limited to the Facebook package, and
+  `ACCESS_BACKGROUND_LOCATION` only if a spike proves it necessary.
+- **Platform**: minSdk 31; testing on physical phones with a SIM (emulators are not evidence).
+- **Out of scope**: rooted phones, modifying/hooking/automating Facebook, iOS, server back end.
+
+## Development Workflow & Quality Gates
+
+- Order of work: constitution → specify → clarify → plan → checklist → tasks → analyze →
+  implement. Each step is committed to Git and passes its review checkpoint before the next.
+- Research spikes that depend on device behaviour run before the tasks that rely on them.
+- Every plan MUST include a Constitution Check confirming principles I, II, IV and V.
+- Before merging implementation work: `testDebugUnitTest` and `assembleDebug` pass, and failures
+  are reported honestly.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+- This constitution supersedes all other project practices.
+- Any change to the data dictionary MUST be reflected in the spec, plan and tasks before code
+  changes.
+- Amendments: edit via `/speckit-constitution`, record the reason, bump the version and update
+  dependent artifacts in the same change.
+- Versioning: MAJOR for removing or redefining a principle; MINOR for a new principle or section
+  or materially expanded guidance; PATCH for clarifications and wording.
+- Compliance review: `/speckit-analyze` and every plan's Constitution Check verify compliance;
+  any violation is CRITICAL and blocks implementation.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2026-12-06 | **Last Amended**: 2026-12-06
