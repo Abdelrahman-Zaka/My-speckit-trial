@@ -383,13 +383,14 @@ NOT COLLECTABLE 7 = 44.
 
 **Supporting fields** (present in every row and the CSV after the 44 dictionary fields):
 `transport` (CELLULAR / WIFI / NONE); `null_reasons` (per-field reason codes);
-`watch_duration_basis`; `schema_version`.
+`watch_duration_basis`; `schema_version`; `earfcn` and `nrarfcn` (the raw channel numbers behind
+`frequency` and `nr_frequency`, kept so the MHz values can be re-derived).
 
 ### Key Entities
 
 - **Session**: one recording period; has `session_id`, start and end time, device description,
   and settings used (sampling interval).
-- **Measurement row**: one sample within a session; holds the 44 dictionary fields and the 4
+- **Measurement row**: one sample within a session; holds the 44 dictionary fields and the 6
   supporting fields.
 - **Null reason**: a per-field code from the fixed list in FR-007 explaining a NULL value.
 - **Data-availability report**: per-session summary; one entry per dictionary field with class,
