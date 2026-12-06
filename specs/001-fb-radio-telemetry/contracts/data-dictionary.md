@@ -56,6 +56,18 @@ NAR = NOT_APPLICABLE_RAT, NS = NO_SERVICE. "OI-1" refers to the open issue in
 Supporting columns: 45 `transport`, 46 `null_reasons`, 47 `watch_duration_basis`,
 48 `schema_version`, 49 `earfcn`, 50 `nrarfcn`.
 
+Source and confidence of DERIVED OR ESTIMATED fields (constitution III):
+
+| Field | Source (per row or static) | Confidence (per row or static) |
+|---|---|---|
+| `watch_duration_s` | per row: `watch_duration_basis` | static: approximate (LOW) – cannot see pause, mute or in-app paging |
+| `cdn_host` | static: TLS SNI, else DNS answer for the flow's server address | static: host name exact when present; LOW as an identifier of *video* traffic unless pattern-matched (plan §Video-host matching) |
+| `estimated_bitrate_kbps` | per row: `bitrate_source` | per row: `bitrate_confidence` |
+| `est_cell_distance` | static: timing advance × 78.12 m | static: LOW (coarse; multipath/indoor) |
+| `ca_flag` | per row: `ca_source` | static: "reported" level only (never verified in use) |
+
+Static declarations are printed in the availability report's Notes section.
+
 Display labels (live screen and report) that are normative:
 
 - `ca_flag`: "Carrier aggregation (reported multiple serving cells)". The word "active" is

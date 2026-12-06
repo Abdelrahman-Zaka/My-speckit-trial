@@ -70,6 +70,32 @@ kept as an error to catch mistakes. Permission notes were checked on developer.a
 | Rate tier3 | `TrafficStats.getTotalRxBytes()` / `getMobileRxBytes()` deltas while Facebook is foreground (`getUidRxBytes` returns UNSUPPORTED for other UIDs) | none |
 | Watch time (optional) | `AccessibilityService` restricted to Facebook packages, reads only window class/ids to detect a Reels screen; stores no on-screen text | user enables in Settings |
 
+### Permissions and special access (complete list)
+
+| Item | Kind | Justification (fields) | Granted by |
+|---|---|---|---|
+| `ACCESS_FINE_LOCATION` + `ACCESS_COARSE_LOCATION` | runtime | lat/lon; cell identity (cell_id, pci, band, frequency, nr_pci, nr_frequency) | consent screen → system dialog (Precise) |
+| `READ_PHONE_STATE` | runtime | network_type, display info, service state, cell info | consent screen → system dialog |
+| `POST_NOTIFICATIONS` | runtime (API 33+) | foreground-service notification | consent screen → system dialog |
+| `FOREGROUND_SERVICE`, `FOREGROUND_SERVICE_LOCATION` | normal (manifest) | keep sampling while Facebook is in front | install |
+| `ACCESS_NETWORK_STATE` | normal (manifest) | transport | install |
+| `PACKAGE_USAGE_STATS` (Usage access) | user-granted special access (app-op) | app_foreground, watch_duration_s, segment_start_timestamp | Settings → Usage access |
+| VPN consent (`VpnService.prepare`), service with `BIND_VPN_SERVICE` | user consent | estimated_bitrate_kbps tier2, cdn_host | system VPN dialog |
+| Accessibility service (optional) | user-enabled service | watch_duration_basis = REELS_SCREEN_VISIBLE | Settings → Accessibility |
+| `<queries>` for `com.facebook.katana`, `com.facebook.lite` | manifest | package visibility for foreground detection and VPN allow-list | install |
+| `ACCESS_BACKGROUND_LOCATION` | runtime, separate settings step | **only if spike S3 proves it necessary**; otherwise absent | — |
+
+Nothing in this list is privileged, signature-level, or obtainable only via ADB. Forbidden and
+checked absent from the merged manifest: `READ_PRECISE_PHONE_STATE`,
+`READ_PRIVILEGED_PHONE_STATE`, `MODIFY_PHONE_STATE`, any signature/privileged permission.
+
+### Video-host matching (for `bitrate_confidence` = high)
+
+A flow counts as "video host matched" when its SNI/DNS host name matches an entry of a
+configurable host-pattern list (`res/raw/video_host_patterns.txt`). The list is **empty until
+spike S4** records the host names actually seen carrying Facebook video on the test phones; no
+pattern is assumed in advance. While the list is empty, confidence is never high.
+
 **Never used**: `PhysicalChannelConfigListener` (needs `READ_PRECISE_PHONE_STATE`), hidden APIs,
 reflection into framework classes, `ServiceState.toString()` parsing, `isUsingCarrierAggregation()`.
 
@@ -99,8 +125,8 @@ reflection into framework classes, `ServiceState.toString()` parsing, `isUsingCa
   labels say "reported".
 - **Rate** (FR-014, FR-015a–c): Facebook not foreground → none. tier2 if VPN running and flows
   seen; else tier3 if Facebook foreground; Wi-Fi caps at tier3/low. Confidence high only for tier2 +
-  steady window (coefficient of variation of the last five 1 s values ≤ 0.5; threshold confirmed in
-  S4) + foreground + video-host match. 5 s smoothing window.
+  steady window (coefficient of variation of the last five 1 s values ≤ 0.5 — provisional
+  threshold, recalibrated from S4 evidence and recorded in research.md) + foreground + video-host match. 5 s smoothing window.
 - **Est. cell distance**: `timing_advance × 78.12 m` (LTE TA step = 16·Ts ≈ 78.12 m); NULL when TA
   is NULL.
 - **Sentinels**: `Integer.MAX_VALUE`, `CellInfo.UNAVAILABLE`, `CellInfo.UNAVAILABLE_LONG`, channel

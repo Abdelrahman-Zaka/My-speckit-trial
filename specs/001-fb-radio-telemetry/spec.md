@@ -214,6 +214,12 @@ dictionary order, values refresh at the sampling interval, and NULL fields show 
 - **Wi-Fi connected**: rows continue; `transport` = WIFI; cellular fields are recorded if the phone
   still reports them; rate estimates are tier3 at most with `bitrate_confidence` = low.
 - **Facebook in the background for 30 minutes**: the session ends automatically.
+- **5G NSA (LTE + NR)**: the reported serving-cell bandwidths may mix LTE and NR cells, so
+  `ca_flag` = TRUE means "multiple serving cells reported" and cannot separate carrier aggregation
+  from LTE–NR dual connectivity; the report states this.
+- **Reported bandwidths lag or stick**: the phone may keep reporting a larger set of serving cells
+  for a while after a carrier is dropped; this is a known limitation measured in spike S2 and
+  stated in the report, not corrected by the app.
 - **Dual SIM**: radio fields describe the subscription used for mobile data.
 - **Permission revoked mid-session**: the session keeps running; affected fields become NULL with
   `PERMISSION_DENIED` from that row on; the live screen shows a warning.
@@ -325,6 +331,9 @@ dictionary order, values refresh at the sampling interval, and NULL fields show 
 - **FR-026**: The app MUST install and run on an unmodified, non-rooted phone without any
   privileged or computer-granted permission.
 - **FR-027**: The app MUST NOT include advertising or analytics components.
+- **FR-028**: Data MUST be kept on the phone until the tester deletes it; the tester MUST be able
+  to delete a single finished session (with confirmation) and all sessions at once. Uninstalling
+  the app removes all data.
 
 ### Data Dictionary *(normative – 44 fields)*
 
@@ -405,8 +414,11 @@ NOT COLLECTABLE 7 = 44.
 - **SC-002**: No row holds a fabricated value; 100 % of NULL values have a reason code.
 - **SC-003**: The data-availability report lists, per field, the share of non-NULL rows, and its
   figures match a recount of the CSV exactly.
-- **SC-004**: Facebook video keeps playing normally with the app running: the tester observes no
-  additional stalls compared with a 10-minute run without the app.
+- **SC-004**: Facebook video keeps playing normally with the app running: over the same 10 minutes
+  of Reels, the number of visible playback stalls with the app running exceeds the number without
+  the app by at most 1.
+- **SC-008**: Battery impact is measured and reported: the battery percentage drop per 10 minutes
+  of Reels with and without the app is recorded in the validation notes for each test phone.
 - **SC-005**: The app installs and runs with no root, no computer-granted privileged permission
   and no modified Facebook.
 - **SC-006**: The word "active" never describes carrier aggregation in the UI, CSV or report
@@ -422,7 +434,11 @@ NOT COLLECTABLE 7 = 44.
   account.
 - Only one VPN-type app can be active on the phone at a time; the tester accepts the system VPN
   dialog if they want the per-app rate measurement.
-- Data retention: data stays on the phone until the tester deletes it or uninstalls the app.
+- Data retention: data stays on the phone until the tester deletes it or uninstalls the app
+  (FR-028).
+- Before field use, the research team reviews Meta's terms of service, its institution's ethics
+  rules and the applicable data-protection law; only the tester's own phone telemetry is
+  collected.
 
 ## Out of Scope
 
