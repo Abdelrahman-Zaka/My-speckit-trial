@@ -269,7 +269,8 @@ dictionary order, values refresh at the sampling interval, and NULL fields show 
   in dictionary order.
 - **FR-007**: A value that is unavailable MUST be NULL with exactly one reason code from
   `NOT_COLLECTABLE_NON_ROOT`, `PERMISSION_DENIED`, `PERMISSION_LIMITED`,
-  `DEVICE_DID_NOT_REPORT`, `NOT_APPLICABLE_RAT`, `NO_SERVICE`, recorded in `null_reasons`.
+  `DEVICE_DID_NOT_REPORT`, `NOT_APPLICABLE_RAT`, `NO_SERVICE`, `NOT_APPLICABLE_STATE` (a
+  precondition is not met, e.g. Facebook not in the foreground), recorded in `null_reasons`.
 - **FR-008**: Sentinel or unknown values reported by the phone MUST become NULL, never 0.
 - **FR-009**: The seven NOT COLLECTABLE fields MUST always be NULL with reason
   `NOT_COLLECTABLE_NON_ROOT`, and the UI and export MUST say they are not collectable on a

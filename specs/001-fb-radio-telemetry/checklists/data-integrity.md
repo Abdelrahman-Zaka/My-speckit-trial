@@ -60,20 +60,21 @@ Depth: formal gate before `/speckit-tasks`. Audience: reviewer.
 ## 7. Clarification closure and measurability
 
 - [x] CHK027 Are all seven clarification answers reflected in functional requirements without contradiction? [Consistency, Spec §Clarifications]
-- [ ] CHK028 Is a valid reason code defined for NULLs that exist because a precondition is not met (no estimate while Facebook is in the background; no watch segment yet)? [Gap, data-model.md OI-1]
+- [x] CHK028 Is a valid reason code defined for NULLs that exist because a precondition is not met (no estimate while Facebook is in the background; no watch segment yet)? [Gap, data-model.md OI-1]
 - [x] CHK029 Is SC-004 ("Facebook keeps playing normally") measurable? [Measurability, Spec §SC-004]
 - [x] CHK030 Is the constitution's battery-impact requirement reflected in success criteria? [Gap, Constitution §VII]
 
 ## Review Findings (2026-12-06, reviewer: Claude on requester's instruction)
 
-- Result: 29/30 satisfied, 1 open (CHK028).
+- Result: 30/30 satisfied (CHK028 resolved by constitution amendment v1.1.0).
 - Fixed during review: CHK013, CHK014 (spec Edge Cases: NSA mixing, lag/stickiness); CHK015
   (plan §Permissions and special access); CHK022 (spec FR-028 deletion/retention); CHK023 (spec
   Assumptions: terms/ethics/data-protection review); CHK024 (contracts/data-dictionary.md: source
   and confidence for each derived field); CHK025 (plan §Video-host matching: list empty until S4);
   CHK026 (plan: steady-window threshold marked provisional, recalibrated from S4); CHK029 (SC-004
   quantified: ≤ 1 extra stall per 10 min); CHK030 (SC-008 battery drop per 10 min).
-- **Open – CHK028 / OI-1**: the constitution's six reason codes have no code for "NULL because a
+- **Resolved – CHK028 / OI-1** (requester decision 2026-12-06: add a seventh code
+  NOT_APPLICABLE_STATE; constitution amended to v1.1.0). Original finding: the constitution's six reason codes have no code for "NULL because a
   precondition is not met" (no rate estimate while Facebook is in the background or no method is
   available; no watch segment yet). Needs the requester's decision: amend the constitution with a
   seventh code, or accept the provisional mapping in data-model.md V7.

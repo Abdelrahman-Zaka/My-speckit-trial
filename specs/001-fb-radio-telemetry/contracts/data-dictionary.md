@@ -3,13 +3,12 @@
 Normative for code (`DataDictionary.java`), storage, live screen, CSV and availability report.
 CSV column = position in the CSV header (1-based). Reason codes: NCR = NOT_COLLECTABLE_NON_ROOT,
 PD = PERMISSION_DENIED, PL = PERMISSION_LIMITED, DDNR = DEVICE_DID_NOT_REPORT,
-NAR = NOT_APPLICABLE_RAT, NS = NO_SERVICE. "OI-1" refers to the open issue in
-[data-model.md](../data-model.md) V7.
+NAR = NOT_APPLICABLE_RAT, NS = NO_SERVICE, NAS = NOT_APPLICABLE_STATE (constitution v1.1.0).
 
 | # / CSV col | Field | Class | Source (public SDK) | NULL rule |
 |---|---|---|---|---|
 | 1 | `timestamp` | DIRECT | `System.currentTimeMillis()` (+ elapsedRealtimeNanos for ordering) | never NULL |
-| 2 | `segment_start_timestamp` | DIRECT | app clock at segment start (FR-004a) | no segment yet → OI-1 |
+| 2 | `segment_start_timestamp` | DIRECT | app clock at segment start (FR-004a) | no segment yet → NAS |
 | 3 | `lat` | DIRECT | FusedLocationProviderClient / LocationManager | no permission → PD; no fix → DDNR |
 | 4 | `lon` | DIRECT | same | same |
 | 5 | `reel_number` | NOT_COLLECTABLE | none | always NCR |
@@ -21,9 +20,9 @@ NAR = NOT_APPLICABLE_RAT, NS = NO_SERVICE. "OI-1" refers to the open issue in
 | 11 | `reel_url` | NOT_COLLECTABLE | none | always NCR |
 | 12 | `cdn_host` | DERIVED_OR_ESTIMATED | VpnService: TLS SNI / DNS answer | VPN declined → PD; SNI hidden / no flow → DDNR |
 | 13 | `playing_bitrate_kbps` | NOT_COLLECTABLE | none | always NCR |
-| 14 | `estimated_bitrate_kbps` | DERIVED_OR_ESTIMATED | tier2 VpnService per-flow bytes; tier3 TrafficStats deltas | source none → OI-1 |
+| 14 | `estimated_bitrate_kbps` | DERIVED_OR_ESTIMATED | tier2 VpnService per-flow bytes; tier3 TrafficStats deltas | source none → per data-model.md V7 (NAS / PD / DDNR) |
 | 15 | `bitrate_source` | GENERATED | app rule FR-015a | never NULL |
-| 16 | `bitrate_confidence` | GENERATED | app rule FR-015b | source none → OI-1 |
+| 16 | `bitrate_confidence` | GENERATED | app rule FR-015b | source none → same reason as 14 |
 | 17 | `operator` | DIRECT | TelephonyManager `getNetworkOperatorName()`/`getNetworkOperator()` | no service → NS |
 | 18 | `network_type` | DIRECT | `getDataNetworkType()` + `TelephonyDisplayInfo` | READ_PHONE_STATE denied → PD |
 | 19 | `rsrp` | DEVICE_DEPENDENT | `CellSignalStrengthLte.getRsrp()` | UNAVAILABLE → DDNR; not LTE → NAR; no service → NS |

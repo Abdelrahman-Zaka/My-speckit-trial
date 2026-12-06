@@ -21,7 +21,9 @@ privileged path invalidates the result.
 
 - A value that cannot be measured MUST be stored as NULL with exactly one reason code from:
   `NOT_COLLECTABLE_NON_ROOT`, `PERMISSION_DENIED`, `PERMISSION_LIMITED`, `DEVICE_DID_NOT_REPORT`,
-  `NOT_APPLICABLE_RAT`, `NO_SERVICE`.
+  `NOT_APPLICABLE_RAT`, `NO_SERVICE`, `NOT_APPLICABLE_STATE` (the value does not exist because a
+  precondition is not met, e.g. no rate estimate while Facebook is in the background, or no watch
+  segment has started yet).
 - Values MUST NOT be fabricated, defaulted to 0, or guessed.
 - Android sentinel values (`Integer.MAX_VALUE`, `CellInfo.UNAVAILABLE`, `-1` channel numbers)
   MUST become NULL with a reason code.
@@ -111,4 +113,4 @@ stored value equals a known Android sentinel.
 - Compliance review: `/speckit-analyze` and every plan's Constitution Check verify compliance;
   any violation is CRITICAL and blocks implementation.
 
-**Version**: 1.0.0 | **Ratified**: 2026-12-06 | **Last Amended**: 2026-12-06
+**Version**: 1.1.0 | **Ratified**: 2026-12-06 | **Last Amended**: 2026-12-06

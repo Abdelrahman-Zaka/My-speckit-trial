@@ -82,7 +82,7 @@ never NULL).
 
 | Enum | Values |
 |---|---|
-| `NullReason` | NOT_COLLECTABLE_NON_ROOT, PERMISSION_DENIED, PERMISSION_LIMITED, DEVICE_DID_NOT_REPORT, NOT_APPLICABLE_RAT, NO_SERVICE |
+| `NullReason` | NOT_COLLECTABLE_NON_ROOT, PERMISSION_DENIED, PERMISSION_LIMITED, DEVICE_DID_NOT_REPORT, NOT_APPLICABLE_RAT, NO_SERVICE, NOT_APPLICABLE_STATE |
 | `AvailabilityClass` | DIRECT, GENERATED, DEVICE_DEPENDENT, DERIVED_OR_ESTIMATED, NOT_COLLECTABLE |
 | `BitrateSource` | TIER1 (reserved, never emitted), TIER2, TIER3, NONE — CSV values `tier1/tier2/tier3/none` |
 | `BitrateConfidence` | HIGH, LOW — CSV `high/low` |
@@ -104,11 +104,9 @@ never NULL).
 - V5: `app_foreground`≠TRUE ⇒ `bitrate_source`=NONE and `estimated_bitrate_kbps` NULL.
 - V6: `transport`=WIFI ⇒ `bitrate_source` ∈ {TIER3, NONE} and confidence ≠ HIGH.
 - V7: `bitrate_source`=NONE ⇒ `estimated_bitrate_kbps` NULL and `bitrate_confidence` NULL.
-  **OPEN ISSUE (OI-1)**: none of the six constitution reason codes describes "no estimate because
-  Facebook is not in the foreground / no method available". Provisional code:
-  PERMISSION_DENIED when the tester declined VPN and Usage access, otherwise
-  DEVICE_DID_NOT_REPORT. A dedicated code (e.g. `NOT_APPLICABLE_STATE`) would need a constitution
-  amendment; decision deferred to the requester (raised in /speckit-checklist).
+  Reason: NOT_APPLICABLE_STATE when Facebook is not in the foreground; PERMISSION_DENIED when
+  Usage access is denied (foreground state unknown, so no estimate is attempted);
+  DEVICE_DID_NOT_REPORT when a method is available but produced no data (constitution v1.1.0).
 - V8: `cdn_host` matches a host-name pattern (no scheme, path, port or query).
 - V9: `est_cell_distance` NULL ⇔ `timing_advance` NULL.
 
