@@ -95,6 +95,7 @@ for the project is still
 | 15 | New 5G phone (S24 Ultra): install, run S1 outdoors + indoors | Done; two rule changes proposed (see §0), not applied |
 | 16 | Plan T029 on the S24 (4G or 5G?) | 5G; plan in §8 "Next: T029 plan" |
 | 17 | Commit and push everything; make this log a full handoff | Done (this version), plus `CLAUDE.md` |
+| 18 | Full A-to-Z context file for a presentation and for other AI agents (architecture, problems, done/partial, plan, diagrams, pros/cons) | `PROJECT_CONTEXT.md` (2026-12-08; build re-run: 34 tests, 0 failures). Not committed yet. It also flags stale wording in plan.md (compileSdk "provisionally 36", JDK "17 or 21", row 23 note) for the owner |
 
 Hard rules applied throughout (from the guide and constitution): non-root only; public SDK APIs
 only (no hidden APIs, no reflection into framework internals, no `ServiceState.toString()`
