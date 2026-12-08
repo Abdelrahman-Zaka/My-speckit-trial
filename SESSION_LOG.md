@@ -358,6 +358,24 @@ a5e746c  tasks: 100 tasks (setup, foundational, spikes S1-S7, US1-US6, field val
   enabled); periodic probe ticks are now wrapped so an exception logs `ERR` instead of silently
   stopping the 1 s loop.
 
+**Second phone (2026-12-08):** Samsung Galaxy S24 Ultra (SM-S928B), Android 17 (SDK 37), build
+CP2A.260605.016.S928BXXU6EZJB, serial RFCXA1CEEDW, dual SIM (slot 1 in use, slot 2 absent), 5G
+capable (display override NR_NSA seen over LTE carriers [20000, 20000, 10000]). Debug build
+installed. Facebook `com.facebook.katana` is NOT installed in the main user (only Messenger and
+Facebook system stubs); a Secure Folder (user 150) exists and is not accessible to adb. s2cap.sh,
+`logcat -b events`, setsid/nohup/pkill/awk all work on it. dumpsys telephony.registry on Android
+17 no longer prints mDataConnectionNetworkType (the app logs dnt itself).
+
+**S1 on the S24 (2026-12-08):** `evidence/S1-SM-S928B-20261208-192927.log`, 10 min, valid, NR_NSA
+throughout; recorded in S1-summary.md and research.md. Two findings that contradict current
+rules, proposed to the user, NOT yet applied: (1) in NSA the NR values exist only in
+SignalStrength's CellSignalStrengthNr, never in CellInfo, so plan/T052/dictionary rows 34-36 must
+allow that source for nr_rsrp/nr_rsrq/nr_sinr (nr_pci/nr_frequency stay DDNR); (2)
+getCellBandwidths() returned [20000,0], so FR-011 counting must ignore entries <= 0. The run was
+outdoors (tester). Indoor S24 run `S1-SM-S928B-20261208-195104.log` (19:51:04 to 20:01:05) also
+valid: NR_NSA throughout, NR values via SignalStrength in 586 of 589 ticks, bandwidths
+[20000,20000,10000] in every tick, one serving cell.
+
 **T028 done (2026-12-08):** `evidence/S1-, S2-, S3-, S6-, S7-summary.md` written; research.md
 has Results for S1, S2, S3, S6, S7 (S4, S5 still pending) and notes on D1, D4, D7; plan.md changed
 in two places where the evidence contradicted it: LTE/NR signal values and `signal_level` come from

@@ -118,8 +118,14 @@ Evidence files live in `specs/001-fb-radio-telemetry/evidence/`.
     "−51 or stronger".
   - `getSignalStrength()` was stale (up to 59 s) and disagreed with fresh CellInfo; signal fields
     must come from `requestCellInfoUpdate()` CellInfo.
-  - nr_* fields: no NR cell (4G-only phone), not verified.
-  - Still open: a second phone from another maker, and a 5G phone for the nr_* fields.
+  - Second phone, Samsung Galaxy S24 Ultra SM-S928B, Android 17, 5G NSA
+    (`evidence/S1-SM-S928B-20261208-192927.log`, outdoors, 600 ticks; `evidence/S1-SM-S928B-20261208-195104.log`, indoors, 589 ticks): LTE fields as on the A72 (cqi never,
+    RSSI always −51). **No NR cell in any CellInfo list**; nr_rsrp/nr_rsrq/nr_sinr were reported
+    only through `SignalStrength` (`CellSignalStrengthNr`) in 100 % of ticks, fresh (median
+    0.6 s); nr_pci and nr_frequency never reported. `getCellBandwidths()` returned `[20000,0]`
+    (an entry of 0 kHz) in 34 % of ticks outdoors, else empty; indoors `[20000,20000,10000]` in
+    100 %. Indoors NR values were present in 99.5 % of ticks (the NR leg dropped briefly 3 times).
+  - Still open: a non-Samsung phone; standalone 5G.
 
 ### S2 – Carrier aggregation reporting
 

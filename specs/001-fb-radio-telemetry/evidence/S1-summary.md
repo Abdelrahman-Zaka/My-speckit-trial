@@ -59,8 +59,65 @@ cell's `conn` was always 0 (`getCellConnectionStatus()` = NONE) even while data 
    outdoor ticks. See S2.
 7. **Timing advance** 0 or 1 indoors (0 to 78 m from the antenna) and 0 to 5 outdoors.
 
+## Second phone: Samsung Galaxy S24 Ultra (SM-S928B), Android 17, 5G NSA
+
+Run `S1-SM-S928B-20261208-192927.log`: 19:29:27 to 19:39:36, `END reason=user_stop`, 600 ticks, no
+`ERR` lines, no gaps, no empty cell lists. Display override NR_NSA (5G non-standalone) in 599 of
+600 ticks; data network type LTE (13) throughout; mobile data. Place: **outdoors** (tester).
+
+| Dictionary field | Source | Share | Range seen |
+|---|---|---|---|
+| rsrp, rsrq, sinr | serving LTE CellInfo | 100 % | −91..−66 dBm, −20..−11 dB, −9..9 dB |
+| cqi | | **0 %** | never reported (same as the A72) |
+| rssi | | 100 % | **always −51** (600 of 600): capped, carries no information on this phone |
+| timing_advance | | 100 % | 0..5 |
+| cell_id, pci, band, frequency | serving LTE CellIdentity | 100 % | 3 cells, PCI 179..198, band [1], EARFCN 500 |
+| cell_bandwidths | `getCellBandwidths()` | 34 % non-empty | **`[20000,0]`** in 201 ticks, `[]` in 399, alternating 11 times |
+| nr_rsrp, nr_rsrq, nr_sinr | **only in `SignalStrength`** (`CellSignalStrengthNr`) | 100 % (600 of 600) | SS-RSRP −92..−70 dBm, SS-RSRQ −18..−11 dB, SS-SINR 0..29 dB; CSI values never reported |
+| nr_pci, nr_frequency | `CellIdentityNr` | **0 %** | no `CellInfoNr` in any of 600 cell lists |
+
+Findings on this phone:
+
+1. **In 5G NSA the NR cell never appears in the cell-info list.** All 5,080 cell entries were LTE.
+   The NR signal values exist only in `SignalStrength.getCellSignalStrengths()`, present in every
+   tick, and change in 71 % of ticks (306 distinct value sets). NR identity (PCI, NR-ARFCN) is not
+   reported by any public API here.
+2. **`SignalStrength` is fresher on this phone** than on the A72: age median 0.6 s, 90 % within
+   2.0 s, worst 6.8 s (A72: median 4.9 s, worst 59 s indoors). Its LTE RSRP still differed from the
+   CellInfo value in 494 of 600 ticks.
+3. **A bandwidth entry of 0.** `getCellBandwidths()` gave `[20000,0]`: one 20 MHz LTE carrier plus
+   a second entry of 0 kHz, most likely the NR leg with no bandwidth known. Counting entries would
+   call this "multiple serving cells"; the entry of 0 is not a real bandwidth.
+4. RSSI was −51 dBm in every tick, CQI and `CellIdentityLte.getBandwidth()` never reported:
+   the same pattern as the A72.
+
+### S24 indoor run
+
+Run `S1-SM-S928B-20261208-195104.log`: 19:51:04 to 20:01:05, **indoors** (tester),
+`END reason=user_stop`, 589 ticks, no `ERR` lines, no gaps, no empty cell lists. NR_NSA in all 589
+ticks, data network type LTE, mobile data.
+
+| Dictionary field | Share | Range seen |
+|---|---|---|
+| rsrp, rsrq, sinr | 100 % | −91..−80 dBm, −17..−12 dB, −5..4 dB |
+| cqi | 0 % | never reported |
+| rssi | 100 % | −51 in 545 ticks, −53 in 44 (capped almost always) |
+| timing_advance | 100 % | 1..3 |
+| cell_id, pci, band, frequency | 100 % | one cell all run (PCI 198, band [1], EARFCN 500) |
+| cell_bandwidths | **100 % non-empty** | `[20000,20000,10000]` in all 589 ticks (no 0 entry indoors) |
+| nr_rsrp, nr_rsrq, nr_sinr (via `SignalStrength`) | 99.5 % (586 of 589); nr_sinr 99 % (583) | SS-RSRP −92..−75 dBm, SS-RSRQ −13..−11 dB, SS-SINR 13..35 dB |
+| nr_pci, nr_frequency | **0 %** | no `CellInfoNr` in any of 589 cell lists |
+
+- At 19:51:06, 19:51:44 and 19:58:32 `SignalStrength` had no NR entry (the NR leg dropped
+  briefly while the display stayed NR_NSA); in the next tick NR was back without SS-SINR, then
+  complete. In these ticks nr_* must be NULL; display NR_NSA alone does not mean NR values exist.
+- `SignalStrength` age: median 0.8 s, 90 % within 3.2 s, worst 11.5 s. NR values changed in 59 %
+  of ticks.
+- The bandwidth array behaved very differently from outdoors: three entries and stable, versus
+  `[20000,0]` / empty alternating outdoors.
+
 ## Limits
 
-- One phone only. The method asks for at least two phones from different makers; a second phone is
-  still to be run, and its share may differ.
-- No 5G available, so the five `nr_*` fields are not verified on any phone.
+- Two phones, both Samsung. The method asks for two different makers; a non-Samsung phone is still
+  to be run.
+- 5G seen only as NSA; standalone 5G (NR serving cell in CellInfo) not observed.
