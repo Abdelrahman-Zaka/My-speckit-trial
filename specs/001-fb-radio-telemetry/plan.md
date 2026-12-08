@@ -60,11 +60,11 @@ kept as an error to catch mistakes. Permission notes were checked on developer.a
 | Location | `FusedLocationProviderClient`, fallback `LocationManager` | `ACCESS_FINE_LOCATION` (+ COARSE) |
 | Operator / network type | `TelephonyManager.createForSubscriptionId(defaultDataSubId)`, `getNetworkOperatorName()`, `getNetworkOperator()`, `getDataNetworkType()` | `READ_PHONE_STATE` |
 | 5G NSA / display | `TelephonyCallback.DisplayInfoListener` → `TelephonyDisplayInfo.getOverrideNetworkType()` | `READ_PHONE_STATE` |
-| Signal | `TelephonyCallback.SignalStrengthsListener`, `CellSignalStrengthLte` (`getRsrp/getRsrq/getRssnr/getCqi/getRssi/getTimingAdvance/getLevel`), `CellSignalStrengthNr` (`getSsRsrp/getSsRsrq/getSsSinr`) | none for signal strength |
+| Signal | `CellSignalStrengthLte` (`getRsrp/getRsrq/getRssnr/getCqi/getRssi/getTimingAdvance/getLevel`) and `CellSignalStrengthNr` (`getSsRsrp/getSsRsrq/getSsSinr`) **of the registered cell in the latest `requestCellInfoUpdate()` / `CellInfoListener` result**. `SignalStrength` (`getSignalStrength()` / `SignalStrengthsListener`) is not a value source: S1 found it up to 59 s stale and disagreeing with CellInfo. `signal_level` likewise comes from the registered cell's `getLevel()` (data-dictionary row 23 still names `SignalStrength.getLevel()` first and needs the same change) | `READ_PHONE_STATE` + `ACCESS_FINE_LOCATION` (CellInfo) |
 | Cell identity | `TelephonyCallback.CellInfoListener`, `requestCellInfoUpdate()`, `CellIdentityLte` (`getCi/getPci/getEarfcn/getBands/getBandwidth`), `CellIdentityNr` (`getNci/getPci/getNrarfcn/getBands`) | `READ_PHONE_STATE` + `ACCESS_FINE_LOCATION` |
 | Bandwidths / CA | `TelephonyCallback.ServiceStateListener` → `ServiceState.getCellBandwidths()` | `READ_PHONE_STATE` + location (fine for full info) |
 | Transport | `ConnectivityManager.NetworkCallback` + `NetworkCapabilities.hasTransport()` | `ACCESS_NETWORK_STATE` (normal) |
-| Foreground app | `UsageStatsManager.queryEvents()` (`ACTIVITY_RESUMED`/`ACTIVITY_PAUSED`) for `com.facebook.katana`, `com.facebook.lite`; `<queries>` declaration | Usage access (`PACKAGE_USAGE_STATS`, user-granted special access) |
+| Foreground app | `UsageStatsManager.queryEvents()` (`ACTIVITY_RESUMED`/`ACTIVITY_PAUSED`/`ACTIVITY_STOPPED`) for `com.facebook.katana`, `com.facebook.lite`, polled every 500 ms (S6: detected in about 0.3 s, worst 0.6 s, 1.7 s on a cold start); `<queries>` declaration. Rule (S6): Facebook is in front while the Facebook activity (class) that resumed last has not paused or stopped; PAUSED/STOPPED of an older Facebook activity is ignored (it can arrive after the new screen's RESUMED); any other package's RESUMED means Facebook left | Usage access (`PACKAGE_USAGE_STATS`, user-granted special access) |
 | Battery / device | `BatteryManager.BATTERY_PROPERTY_CAPACITY`, `Build` | none |
 | Rate tier2 | `VpnService` with `Builder.addAllowedApplication()` for installed Facebook package(s); per-flow downlink byte counts; TLS ClientHello SNI and DNS answers → host names | VPN consent (`VpnService.prepare`), `BIND_VPN_SERVICE` on the service |
 | Rate tier3 | `TrafficStats.getTotalRxBytes()` / `getMobileRxBytes()` deltas while Facebook is foreground (`getUidRxBytes` returns UNSUPPORTED for other UIDs) | none |
@@ -112,7 +112,12 @@ reflection into framework classes, `ServiceState.toString()` parsing, `isUsingCa
   `SentinelMapper` (sentinel → NULL + reason), `ChannelConverter` (EARFCN/NRARFCN → MHz/band),
   `CaClassifier`, `RateEstimator`, `WatchTimeTracker`; rows are written in batches to Room.
 - Session auto-end: `ForegroundDetector` tracks time since Facebook last left the foreground;
-  ≥ 30 min → session ends.
+  ≥ 30 min → session ends. Its foreground rule is the per-activity rule in Source Decisions
+  (S6).
+- Radio values refresh about every 2 s on the test phone (S7), so at the default 1 s interval a
+  value usually repeats in 2 consecutive rows; location fixes arrive about every 2 s (S3), so a row's
+  lat/lon is the latest fix and is typically 1 to 3 s older than the row's timestamp (up to about
+  10 s seen; the dictionary has no separate fix-time column).
 - Optional `ProbeVpnService` forwards all Facebook packets (TCP, UDP, DNS, QUIC) and exposes
   per-flow downlink counters and host names to `RateEstimator`; build-vs-reuse decided by S4.
 

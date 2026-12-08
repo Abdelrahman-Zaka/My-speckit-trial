@@ -75,18 +75,18 @@ these depend on spike results.
 agent builds tooling and instructions; the tester runs it on a physical non-rooted phone and pastes
 logs. **Results are never written without pasted evidence.**
 
-- [ ] T023 [SPK] S1 tooling: `RadioDumpActivity` + logger that dumps every CellInfo/SignalStrength/ServiceState bandwidths/display override each second to logcat tag `FbRadioProbe-S1` and a file, in `DBG/S1RadioDumpActivity.java` → evidence `EV/S1-<device>.log`, `EV/S1-summary.md`
-- [ ] T024 [SPK] S2 tooling: bandwidth logger (1 s) with timestamps aligned for comparison with `adb shell dumpsys telephony.registry`, in `DBG/S2BandwidthLogger.java` → evidence `EV/S2-app.log`, `EV/S2-dumpsys.txt`, `EV/S2-summary.md`
-- [ ] T025 [SPK] S3 tooling: minimal location-type foreground service logging fix age and cell-info age while Facebook is in front, in `DBG/S3ProbeService.java` → evidence `EV/S3.log`, `EV/S3-summary.md`
-- [ ] T026 [SPK] S6 tooling: UsageStats event poller (500 ms) logging Facebook RESUMED/PAUSED with latency markers, in `DBG/S6ForegroundProbe.java` → evidence `EV/S6.log`, `EV/S6-summary.md`
-- [ ] T027 [SPK] S7 tooling: `requestCellInfoUpdate()` every 1 s with callback timing and change detection, in `DBG/S7CellInfoRate.java` → evidence `EV/S7.log`, `EV/S7-summary.md`
-- [ ] T028 [SPK] Record S1, S2, S3, S6, S7 results from pasted logs in `specs/001-fb-radio-telemetry/research.md` and adjust `plan.md` only where evidence contradicts it (depends on T023–T027 + tester logs)
+- [X] T023 [SPK] S1 tooling: launcher `DBG/SpikeHubActivity.java` ("FbRP Spikes") + logger that dumps every CellInfo/SignalStrength/ServiceState bandwidths/display override each second to logcat tag `FbRadioProbe-S1` and a file, in `DBG/S1RadioDump.java` (shared: `SpikeLog`, `RadioFormat`, `DisplayTracker`, `Probe`, debug `AndroidManifest.xml`; runbook `tools/spike/README.md`) → evidence `EV/S1-<device>.log`, `EV/S1-summary.md`
+- [X] T024 [SPK] S2 tooling: bandwidth logger (1 s) with timestamps aligned for comparison with `adb shell dumpsys telephony.registry`, in `DBG/S2BandwidthLogger.java` (phone-side reference capture `tools/spike/s2cap.sh` via `tools/spike/spike-capture.ps1`) → evidence `EV/S2-app.log`, `EV/S2-dumpsys.txt`, `EV/S2-summary.md`
+- [X] T025 [SPK] S3 tooling: minimal location-type foreground service logging fix age and cell-info age while Facebook is in front, in `DBG/S3ProbeService.java` (hosts every spike probe) and `DBG/S3LocationCellProbe.java` → evidence `EV/S3.log`, `EV/S3-summary.md`
+- [X] T026 [SPK] S6 tooling: UsageStats event poller (500 ms) logging Facebook RESUMED/PAUSED with latency markers, in `DBG/S6ForegroundProbe.java` + `DBG/FbForegroundTracker.java` (reference: system event log via `tools/spike/spike-capture.ps1`) → evidence `EV/S6.log`, `EV/S6-summary.md`
+- [X] T027 [SPK] S7 tooling: `requestCellInfoUpdate()` every 1 s with callback timing and change detection, in `DBG/S7CellInfoRate.java` → evidence `EV/S7.log`, `EV/S7-summary.md`
+- [X] T028 [SPK] Record S1, S2, S3, S6, S7 results from pasted logs in `specs/001-fb-radio-telemetry/research.md` and adjust `plan.md` only where evidence contradicts it (depends on T023–T027 + tester logs)
 - [ ] T029 [SPK] S4 tooling: prototype `SpikeVpnService` limited to Facebook packages forwarding TCP/UDP/DNS/QUIC, logging per-flow bytes and SNI/DNS host names (no payload stored), plus NetworkStatsManager bucket query, in `DBG/S4SpikeVpnService.java` → evidence `EV/S4.log`, `EV/S4-summary.md`
 - [ ] T030 [SPK] S4 build-vs-reuse and license review of candidate packet forwarders in `EV/S4-license-review.md`
 - [ ] T031 [SPK] S5 tooling: debug accessibility service restricted to Facebook packages logging only window class names and view-id resource names (no text) in `DBG/S5ReelsProbeService.java` → evidence `EV/S5.log`, `EV/S5-summary.md`
 - [ ] T032 [SPK] Record S4 and S5 results in `research.md`; fill `app/src/main/res/raw/video_host_patterns.txt` only with hosts observed in S4; recalibrate steady-window threshold; update plan.md where contradicted (depends on T029–T031 + tester logs)
 
-**Checkpoint**: research.md has Results for S1–S7 backed by evidence files; user stories may start.
+**Checkpoint**: research.md has Results for S1–S7 backed by evidence files; user stories may start.bvfnj h
 
 ---
 
@@ -136,7 +136,7 @@ logs. **Results are never written without pasted evidence.**
 ### Implementation for User Story 2
 
 - [ ] T051 [P] [US2] Implement `TimeLocationMapper` + `LocationSource` (Fused with LocationManager fallback) for data-model.md `MeasurementRow.timestamp`, `.segment_start_timestamp`, `.lat`, `.lon` in `MAIN/collect/TimeLocationMapper.java`, `MAIN/collect/LocationSource.java`
-- [ ] T052 [P] [US2] Implement `TelephonySource` (per-subscription TelephonyManager for default data sub; ServiceState, DisplayInfo, SignalStrengths, CellInfo listeners; requestCellInfoUpdate cadence per S7) producing `RadioSnapshot` in `MAIN/collect/TelephonySource.java`, `MAIN/collect/RadioSnapshot.java`
+- [ ] T052 [P] [US2] Implement `TelephonySource` (per-subscription TelephonyManager for default data sub; ServiceState, DisplayInfo, CellInfo listeners; `requestCellInfoUpdate()` every tick (S7: values refresh about every 2 s); all LTE/NR signal values and signal level from the registered cell's CellInfo, no SignalStrengths listener (S1)) producing `RadioSnapshot` in `MAIN/collect/TelephonySource.java`, `MAIN/collect/RadioSnapshot.java`
 - [ ] T053 [US2] Implement `LteMapper` for data-model.md `MeasurementRow.operator`, `.network_type`, `.rsrp`, `.rsrq`, `.sinr`, `.cqi`, `.signal_level`, `.timing_advance`, `.est_cell_distance`, `.rssi`, `.cell_id`, `.pci`, `.band`, `.frequency`, `.earfcn` in `MAIN/collect/LteMapper.java`
 - [ ] T054 [US2] Implement `NrMapper` for data-model.md `MeasurementRow.nr_rsrp`, `.nr_rsrq`, `.nr_sinr`, `.nr_pci`, `.nr_frequency`, `.nrarfcn` in `MAIN/collect/NrMapper.java`
 - [ ] T055 [P] [US2] Implement `CaClassifier` for data-model.md `MeasurementRow.ca_flag`, `.ca_source`, `.cell_bandwidths` (rules from plan; stickiness note from S2) in `MAIN/radio/CaClassifier.java`

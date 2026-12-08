@@ -29,7 +29,7 @@ NAR = NOT_APPLICABLE_RAT, NS = NO_SERVICE, NAS = NOT_APPLICABLE_STATE (constitut
 | 20 | `rsrq` | DEVICE_DEPENDENT | `CellSignalStrengthLte.getRsrq()` | as 19 |
 | 21 | `sinr` | DEVICE_DEPENDENT | `CellSignalStrengthLte.getRssnr()` | as 19 |
 | 22 | `cqi` | DEVICE_DEPENDENT | `CellSignalStrengthLte.getCqi()` | as 19 |
-| 23 | `signal_level` | DIRECT | `SignalStrength.getLevel()` (overall level; per-cell `CellSignalStrength.getLevel()` as fallback) | no service → NS |
+| 23 | `signal_level` | DIRECT | `CellSignalStrength.getLevel()` of the registered cell in the latest `requestCellInfoUpdate()` / `CellInfoListener` result (not `SignalStrength.getLevel()`: stale up to 59 s and disagreeing with CellInfo in spike S1) | no service → NS; no registered cell → DDNR |
 | 24 | `timing_advance` | DEVICE_DEPENDENT | `CellSignalStrengthLte.getTimingAdvance()` | as 19 (UNAVAILABLE when idle) |
 | 25 | `est_cell_distance` | DERIVED_OR_ESTIMATED | `timing_advance × 78.12 m` | same reason as `timing_advance` |
 | 26 | `rssi` | DEVICE_DEPENDENT | `CellSignalStrengthLte.getRssi()` | as 19 |

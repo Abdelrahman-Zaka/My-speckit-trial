@@ -1,0 +1,821 @@
+1796717399058 2062572388 HEADER spike=S2 manufacturer=samsung model=SM-A725F android=14 sdk=34 build=UP1A.231005.007.A725FXXSBFYC1 fine=1 coarse=1 phone=1 notif=1 bg_location=0 usage=1
+1796717399090 2062572420 DISPCB disp_net=13 disp_ovr=1
+1796717399103 2062572433 BW seq=1 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717399105 2062572435 SSCB state=0 bw=[20000,20000,20000] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717400135 2062573466 BW seq=2 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717401173 2062574503 BW seq=3 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717402209 2062575539 BW seq=4 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717403246 2062576576 BW seq=5 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717404291 2062577621 BW seq=6 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717405332 2062578663 BW seq=7 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717406373 2062579703 BW seq=8 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717407411 2062580741 BW seq=9 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717408455 2062581786 BW seq=10 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717409494 2062582824 BW seq=11 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717410530 2062583861 BW seq=12 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717411558 2062584888 BW seq=13 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717412588 2062585918 BW seq=14 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717413630 2062586960 BW seq=15 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717414670 2062588000 BW seq=16 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717415712 2062589043 BW seq=17 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717416747 2062590077 BW seq=18 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717417790 2062591120 BW seq=19 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717418810 2062592140 BW seq=20 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717419835 2062593165 BW seq=21 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717420856 2062594186 BW seq=22 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717421866 2062595196 BW seq=23 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717422896 2062596227 BW seq=24 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717423924 2062597254 BW seq=25 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717424953 2062598283 BW seq=26 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717425990 2062599321 BW seq=27 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717427031 2062600361 BW seq=28 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717428073 2062601403 BW seq=29 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717429110 2062602440 BW seq=30 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717430148 2062603478 BW seq=31 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717431189 2062604519 BW seq=32 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717432222 2062605552 BW seq=33 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717433247 2062606577 BW seq=34 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717434288 2062607618 BW seq=35 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717435329 2062608659 BW seq=36 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717436371 2062609701 BW seq=37 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717437395 2062610725 BW seq=38 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717438430 2062611760 BW seq=39 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717439467 2062612798 BW seq=40 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717440493 2062613823 BW seq=41 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717441525 2062614856 BW seq=42 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717442559 2062615889 BW seq=43 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717443593 2062616923 BW seq=44 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717444629 2062617959 BW seq=45 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717445673 2062619003 BW seq=46 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717446712 2062620042 BW seq=47 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717447756 2062621086 BW seq=48 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717448798 2062622128 BW seq=49 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717449845 2062623175 BW seq=50 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717450887 2062624217 BW seq=51 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717451936 2062625266 BW seq=52 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717452002 2062625333 SSCB state=0 bw=[20000,20000,20000] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717452047 2062625378 DISPCB disp_net=13 disp_ovr=0
+1796717452986 2062626316 BW seq=53 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=0 transport=CELL
+1796717454024 2062627354 BW seq=54 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=0 transport=CELL
+1796717455066 2062628396 BW seq=55 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=0 transport=CELL
+1796717456111 2062629441 BW seq=56 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=0 transport=CELL
+1796717457150 2062630480 BW seq=57 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=0 transport=CELL
+1796717457604 2062630934 SSCB state=0 bw=[20000,20000,20000] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717457632 2062630963 DISPCB disp_net=13 disp_ovr=1
+1796717458190 2062631520 BW seq=58 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717459231 2062632562 BW seq=59 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717460274 2062633604 BW seq=60 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717461316 2062634646 BW seq=61 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717462336 2062635667 BW seq=62 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717463381 2062636711 BW seq=63 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717464418 2062637748 BW seq=64 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717465452 2062638782 BW seq=65 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717466501 2062639831 BW seq=66 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717467546 2062640877 BW seq=67 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717468589 2062641920 BW seq=68 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717469628 2062642958 BW seq=69 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717470671 2062644001 BW seq=70 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717470734 2062644064 SSCB state=0 bw=[20000,20000,20000] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717470764 2062644095 DISPCB disp_net=13 disp_ovr=0
+1796717471019 2062644350 SSCB state=0 bw=[] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717471118 2062644449 SSCB state=0 bw=[] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717471162 2062644493 DISPCB disp_net=13 disp_ovr=1
+1796717471209 2062644539 SSCB state=0 bw=[20000,20000,20000] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717471701 2062645031 BW seq=71 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717472727 2062646057 BW seq=72 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717473765 2062647096 BW seq=73 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717474806 2062648137 BW seq=74 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717475852 2062649182 BW seq=75 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717476872 2062650203 BW seq=76 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717477887 2062651218 BW seq=77 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717478899 2062652229 BW seq=78 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717479119 2062652449 SSCB state=0 bw=[20000,20000,20000] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717479137 2062652467 DISPCB disp_net=13 disp_ovr=0
+1796717479936 2062653267 BW seq=79 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=0 transport=CELL
+1796717480185 2062653515 SSCB state=0 bw=[20000,20000,20000] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717480226 2062653556 DISPCB disp_net=13 disp_ovr=1
+1796717480979 2062654309 BW seq=80 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717481994 2062655324 BW seq=81 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717483010 2062656341 BW seq=82 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717484034 2062657365 BW seq=83 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717485065 2062658395 BW seq=84 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717486104 2062659434 BW seq=85 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717487145 2062660476 BW seq=86 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717488191 2062661521 BW seq=87 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717489232 2062662562 BW seq=88 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717490271 2062663601 BW seq=89 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717491314 2062664644 BW seq=90 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717492333 2062665663 BW seq=91 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717493373 2062666703 BW seq=92 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717494415 2062667745 BW seq=93 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717495453 2062668783 BW seq=94 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717496491 2062669821 BW seq=95 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717497532 2062670862 BW seq=96 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717498575 2062671906 BW seq=97 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717499614 2062672944 BW seq=98 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717500648 2062673978 BW seq=99 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717501687 2062675017 BW seq=100 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717502713 2062676043 BW seq=101 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717503746 2062677076 BW seq=102 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717504787 2062678117 BW seq=103 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717505829 2062679160 BW seq=104 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717506874 2062680204 BW seq=105 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717507915 2062681245 BW seq=106 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717508952 2062682282 BW seq=107 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717509999 2062683329 BW seq=108 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717510118 2062683448 SSCB state=0 bw=[20000,20000,20000] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717510160 2062683490 DISPCB disp_net=13 disp_ovr=0
+1796717510699 2062684030 SSCB state=0 bw=[20000,20000,20000] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717510747 2062684077 DISPCB disp_net=13 disp_ovr=1
+1796717511036 2062684366 BW seq=109 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717512078 2062685408 BW seq=110 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717513107 2062686437 BW seq=111 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717514138 2062687469 BW seq=112 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717515175 2062688506 BW seq=113 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717516200 2062689531 BW seq=114 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717517246 2062690576 BW seq=115 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717518288 2062691618 BW seq=116 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717519328 2062692659 BW seq=117 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717520371 2062693701 BW seq=118 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717521414 2062694744 BW seq=119 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717521931 2062695262 SSCB state=0 bw=[20000,20000,20000] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717521987 2062695317 DISPCB disp_net=13 disp_ovr=0
+1796717522065 2062695395 SSCB state=0 bw=[] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717522093 2062695423 DISPCB disp_net=13 disp_ovr=1
+1796717522458 2062695789 BW seq=120 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717523479 2062696809 BW seq=121 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717524524 2062697854 BW seq=122 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717525564 2062698894 BW seq=123 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717526608 2062699938 BW seq=124 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717527653 2062700983 BW seq=125 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717528693 2062702023 BW seq=126 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717529734 2062703064 BW seq=127 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717530771 2062704101 BW seq=128 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717531813 2062705143 BW seq=129 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717532849 2062706179 BW seq=130 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717533378 2062706708 SSCB state=0 bw=[] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717533438 2062706768 SSCB state=0 bw=[20000] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717533469 2062706800 DISPCB disp_net=13 disp_ovr=0
+1796717533893 2062707223 BW seq=131 bw=[20000] dnt=13 disp_net=13 disp_ovr=0 transport=CELL
+1796717534931 2062708262 BW seq=132 bw=[20000] dnt=13 disp_net=13 disp_ovr=0 transport=CELL
+1796717535958 2062709288 BW seq=133 bw=[20000] dnt=13 disp_net=13 disp_ovr=0 transport=CELL
+1796717536111 2062709442 SSCB state=0 bw=[20000] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717536143 2062709474 DISPCB disp_net=13 disp_ovr=1
+1796717536222 2062709553 SSCB state=0 bw=[20000,20000,20000] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717537000 2062710331 BW seq=134 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717538025 2062711355 BW seq=135 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717539069 2062712399 BW seq=136 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717540108 2062713439 BW seq=137 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717541146 2062714476 BW seq=138 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717542182 2062715512 BW seq=139 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717543208 2062716538 BW seq=140 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717544249 2062717579 BW seq=141 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717545291 2062718621 BW seq=142 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717546330 2062719660 BW seq=143 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717547373 2062720703 BW seq=144 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717548410 2062721740 BW seq=145 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717549447 2062722777 BW seq=146 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717550486 2062723816 BW seq=147 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717551527 2062724858 BW seq=148 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717552568 2062725899 BW seq=149 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717553594 2062726925 BW seq=150 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717554631 2062727962 BW seq=151 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717555672 2062729002 BW seq=152 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717556710 2062730040 BW seq=153 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717557752 2062731082 BW seq=154 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717558257 2062731588 SSCB state=0 bw=[20000,20000,20000] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717558293 2062731623 DISPCB disp_net=13 disp_ovr=0
+1796717558800 2062732131 BW seq=155 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=0 transport=CELL
+1796717559848 2062733178 BW seq=156 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=0 transport=CELL
+1796717560889 2062734220 BW seq=157 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=0 transport=CELL
+1796717561365 2062734696 SSCB state=0 bw=[20000,20000,20000] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717561403 2062734734 DISPCB disp_net=13 disp_ovr=1
+1796717561922 2062735253 BW seq=158 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717562942 2062736272 BW seq=159 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717563966 2062737297 BW seq=160 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717565007 2062738338 BW seq=161 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717566051 2062739381 BW seq=162 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717567087 2062740417 BW seq=163 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717568108 2062741438 BW seq=164 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717569138 2062742468 BW seq=165 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717570179 2062743509 BW seq=166 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717571223 2062744553 BW seq=167 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717572267 2062745597 BW seq=168 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717573302 2062746632 BW seq=169 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717574331 2062747661 BW seq=170 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717575350 2062748680 BW seq=171 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717576389 2062749719 BW seq=172 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717577431 2062750762 BW seq=173 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717578101 2062751431 SSCB state=0 bw=[20000,20000,20000] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717578155 2062751485 DISPCB disp_net=13 disp_ovr=0
+1796717578461 2062751791 BW seq=174 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=0 transport=CELL
+1796717578495 2062751825 SSCB state=0 bw=[20000,20000,20000] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717578525 2062751855 DISPCB disp_net=13 disp_ovr=1
+1796717579502 2062752832 BW seq=175 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717580527 2062753857 BW seq=176 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717581958 2062755289 BW seq=177 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717582991 2062756321 BW seq=178 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717584017 2062757348 BW seq=179 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717585042 2062758372 BW seq=180 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717586066 2062759396 BW seq=181 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717587084 2062760415 BW seq=182 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717588096 2062761426 BW seq=183 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717589136 2062762466 BW seq=184 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717590174 2062763505 BW seq=185 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717591198 2062764528 BW seq=186 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717592237 2062765567 BW seq=187 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717593269 2062766599 BW seq=188 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717594313 2062767644 BW seq=189 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717595346 2062768676 BW seq=190 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717596372 2062769703 BW seq=191 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717597419 2062770749 BW seq=192 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717598447 2062771777 BW seq=193 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717599483 2062772814 BW seq=194 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717600510 2062773841 BW seq=195 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717601538 2062774868 BW seq=196 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717602550 2062775880 BW seq=197 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717603578 2062776908 BW seq=198 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717604606 2062777937 BW seq=199 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717605634 2062778964 BW seq=200 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717606669 2062779999 BW seq=201 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717607546 2062780876 SSCB state=0 bw=[20000,20000,20000] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717607591 2062780921 DISPCB disp_net=13 disp_ovr=0
+1796717607661 2062780991 SSCB state=0 bw=[20000,20000,20000] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717607683 2062781013 BW seq=202 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=0 transport=CELL
+1796717607691 2062781022 DISPCB disp_net=13 disp_ovr=1
+1796717607924 2062781254 SSCB state=0 bw=[] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717608711 2062782041 BW seq=203 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717609247 2062782577 SSCB state=0 bw=[] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717609286 2062782617 DISPCB disp_net=13 disp_ovr=0
+1796717609359 2062782689 SSCB state=0 bw=[] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717609386 2062782716 SSCB state=0 bw=[20000,20000,20000] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717609415 2062782745 DISPCB disp_net=13 disp_ovr=1
+1796717609739 2062783070 BW seq=204 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717610758 2062784089 BW seq=205 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717611780 2062785110 BW seq=206 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717612600 2062785931 SSCB state=0 bw=[] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717612807 2062786138 BW seq=207 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717613833 2062787163 BW seq=208 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717614859 2062788189 BW seq=209 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717615893 2062789223 BW seq=210 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717616907 2062790238 BW seq=211 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717617921 2062791251 BW seq=212 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717618314 2062791644 SSCB state=0 bw=[] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717618375 2062791706 DISPCB disp_net=13 disp_ovr=0
+1796717618473 2062791803 SSCB state=0 bw=[20000,20000,10000] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717618611 2062791941 SSCB state=0 bw=[20000,20000,10000] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717618701 2062792031 DISPCB disp_net=13 disp_ovr=1
+1796717618934 2062792264 BW seq=213 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717618991 2062792321 SSCB state=0 bw=[] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717619958 2062793288 BW seq=214 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717620977 2062794307 BW seq=215 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717622011 2062795341 BW seq=216 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717623031 2062796361 BW seq=217 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717624058 2062797389 BW seq=218 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717624316 2062797647 SSCB state=0 bw=[] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717624382 2062797712 DISPCB disp_net=13 disp_ovr=0
+1796717624417 2062797747 SSCB state=0 bw=[20000,20000,20000] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717624447 2062797777 SSCB state=0 bw=[20000,20000,20000] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717624471 2062797801 DISPCB disp_net=13 disp_ovr=1
+1796717624638 2062797968 SSCB state=0 bw=[] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717625082 2062798412 BW seq=219 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717626093 2062799424 BW seq=220 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717627111 2062800441 BW seq=221 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717628137 2062801468 BW seq=222 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717629158 2062802488 BW seq=223 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717630178 2062803508 BW seq=224 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717631203 2062804533 BW seq=225 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717632224 2062805554 BW seq=226 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717633251 2062806582 BW seq=227 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717634274 2062807604 BW seq=228 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717635313 2062808643 BW seq=229 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717636330 2062809660 BW seq=230 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717637382 2062810712 BW seq=231 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717638397 2062811727 BW seq=232 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717639421 2062812752 BW seq=233 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717640447 2062813777 BW seq=234 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717640832 2062814162 SSCB state=0 bw=[] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717640863 2062814193 DISPCB disp_net=13 disp_ovr=0
+1796717640937 2062814268 SSCB state=0 bw=[] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717640995 2062814325 SSCB state=0 bw=[20000,20000,20000] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717641058 2062814388 DISPCB disp_net=13 disp_ovr=1
+1796717641182 2062814512 SSCB state=0 bw=[] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717641482 2062814812 BW seq=235 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717642504 2062815834 BW seq=236 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717643522 2062816852 BW seq=237 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717644547 2062817877 BW seq=238 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717645571 2062818901 BW seq=239 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717646596 2062819927 BW seq=240 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717647621 2062820951 BW seq=241 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717648642 2062821973 BW seq=242 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717649664 2062822994 BW seq=243 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717650689 2062824019 BW seq=244 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717651708 2062825039 BW seq=245 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717652728 2062826058 BW seq=246 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717653756 2062827086 BW seq=247 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717654786 2062828116 BW seq=248 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717655807 2062829137 BW seq=249 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717656830 2062830160 BW seq=250 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717657850 2062831180 BW seq=251 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717658870 2062832200 BW seq=252 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717659889 2062833220 BW seq=253 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717660903 2062834234 BW seq=254 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717661922 2062835252 BW seq=255 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717662938 2062836268 BW seq=256 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717663961 2062837291 BW seq=257 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717664987 2062838317 BW seq=258 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717666021 2062839352 BW seq=259 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717667054 2062840384 BW seq=260 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717668082 2062841412 BW seq=261 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717669103 2062842433 BW seq=262 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717670136 2062843466 BW seq=263 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717671146 2062844477 BW seq=264 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717672165 2062845495 BW seq=265 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717673207 2062846537 BW seq=266 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717674255 2062847586 BW seq=267 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717675294 2062848625 BW seq=268 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717676312 2062849643 BW seq=269 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717677328 2062850658 BW seq=270 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717678340 2062851670 BW seq=271 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717679356 2062852686 BW seq=272 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717680377 2062853707 BW seq=273 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717681412 2062854742 BW seq=274 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717682432 2062855762 BW seq=275 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717683458 2062856788 BW seq=276 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717684478 2062857808 BW seq=277 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717685506 2062858836 BW seq=278 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717686527 2062859857 BW seq=279 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717687542 2062860873 BW seq=280 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717688568 2062861899 BW seq=281 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717689594 2062862925 BW seq=282 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717690622 2062863952 BW seq=283 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717691649 2062864979 BW seq=284 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717692662 2062865993 BW seq=285 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717693677 2062867007 BW seq=286 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717694694 2062868024 BW seq=287 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717695717 2062869047 BW seq=288 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717696743 2062870073 BW seq=289 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717697779 2062871110 BW seq=290 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717698808 2062872138 BW seq=291 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717699837 2062873167 BW seq=292 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717700852 2062874183 BW seq=293 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717701869 2062875199 BW seq=294 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717702886 2062876216 BW seq=295 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717703903 2062877233 BW seq=296 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717704933 2062878264 BW seq=297 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717705961 2062879291 BW seq=298 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717706985 2062880315 BW seq=299 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717707997 2062881327 BW seq=300 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717709014 2062882345 BW seq=301 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717710029 2062883359 BW seq=302 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717711052 2062884382 BW seq=303 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717712099 2062885429 BW seq=304 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717713123 2062886453 BW seq=305 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717714160 2062887491 BW seq=306 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717715197 2062888527 BW seq=307 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717716230 2062889560 BW seq=308 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717717262 2062890592 BW seq=309 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717718294 2062891624 BW seq=310 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717719323 2062892654 BW seq=311 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717720346 2062893676 BW seq=312 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717721255 2062894585 SSCB state=0 bw=[] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717721301 2062894632 DISPCB disp_net=13 disp_ovr=0
+1796717721366 2062894697 BW seq=313 bw=[] dnt=13 disp_net=13 disp_ovr=0 transport=CELL
+1796717721370 2062894700 SSCB state=0 bw=[] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717721390 2062894720 SSCB state=0 bw=[20000,20000,10000] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717721405 2062894735 DISPCB disp_net=13 disp_ovr=1
+1796717721457 2062894787 SSCB state=0 bw=[20000,20000,10000] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717721503 2062894833 DISPCB disp_net=13 disp_ovr=0
+1796717721584 2062894915 SSCB state=0 bw=[] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717721610 2062894940 DISPCB disp_net=13 disp_ovr=1
+1796717722397 2062895727 BW seq=314 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717723427 2062896757 BW seq=315 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717724442 2062897772 BW seq=316 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717725477 2062898807 BW seq=317 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717726490 2062899820 BW seq=318 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717727504 2062900834 BW seq=319 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717728525 2062901856 BW seq=320 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717729537 2062902867 BW seq=321 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717730575 2062903905 BW seq=322 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717731228 2062904558 SSCB state=0 bw=[] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717731266 2062904596 DISPCB disp_net=13 disp_ovr=0
+1796717731317 2062904649 SSCB state=0 bw=[] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717731361 2062904692 SSCB state=0 bw=[20000,20000,20000] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717731376 2062904707 DISPCB disp_net=13 disp_ovr=1
+1796717731523 2062904853 SSCB state=0 bw=[] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717731596 2062904926 BW seq=323 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717732614 2062905945 BW seq=324 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717733640 2062906970 BW seq=325 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717734659 2062907989 BW seq=326 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717735684 2062909014 BW seq=327 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717736710 2062910040 BW seq=328 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717737733 2062911063 BW seq=329 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717738758 2062912088 BW seq=330 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717739792 2062913122 BW seq=331 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717740819 2062914149 BW seq=332 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717741850 2062915180 BW seq=333 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717742872 2062916202 BW seq=334 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717743889 2062917220 BW seq=335 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717744909 2062918239 BW seq=336 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717745924 2062919254 BW seq=337 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717746954 2062920284 BW seq=338 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717747973 2062921304 BW seq=339 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717749009 2062922339 BW seq=340 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717750041 2062923371 BW seq=341 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717751066 2062924397 BW seq=342 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717752093 2062925424 BW seq=343 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717753118 2062926448 BW seq=344 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717754137 2062927467 BW seq=345 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717755167 2062928497 BW seq=346 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717756191 2062929521 BW seq=347 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717757214 2062930544 BW seq=348 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717758244 2062931575 BW seq=349 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717759291 2062932621 BW seq=350 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717760305 2062933635 BW seq=351 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717761324 2062934655 BW seq=352 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717762352 2062935682 BW seq=353 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717763382 2062936712 BW seq=354 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717764404 2062937734 BW seq=355 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717765421 2062938751 BW seq=356 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717766437 2062939768 BW seq=357 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717767469 2062940799 BW seq=358 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717768513 2062941843 BW seq=359 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717769550 2062942880 BW seq=360 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717770589 2062943919 BW seq=361 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717771629 2062944959 BW seq=362 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717772671 2062946001 BW seq=363 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717773722 2062947052 BW seq=364 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717774763 2062948093 BW seq=365 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717775804 2062949134 BW seq=366 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717776843 2062950173 BW seq=367 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717777883 2062951213 BW seq=368 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717778916 2062952247 BW seq=369 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717779959 2062953289 BW seq=370 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717781001 2062954331 BW seq=371 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717782051 2062955381 BW seq=372 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717783089 2062956419 BW seq=373 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717784130 2062957461 BW seq=374 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717785168 2062958499 BW seq=375 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717786208 2062959538 BW seq=376 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717787247 2062960577 BW seq=377 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717788292 2062961623 BW seq=378 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717789332 2062962662 BW seq=379 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717790368 2062963698 BW seq=380 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717791410 2062964741 BW seq=381 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717792450 2062965781 BW seq=382 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717793488 2062966818 BW seq=383 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717794529 2062967860 BW seq=384 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717795570 2062968901 BW seq=385 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717796611 2062969941 BW seq=386 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717797650 2062970980 BW seq=387 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717798693 2062972023 BW seq=388 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717799726 2062973057 BW seq=389 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717800752 2062974082 BW seq=390 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717801791 2062975121 BW seq=391 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717802837 2062976168 BW seq=392 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717803882 2062977212 BW seq=393 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717804927 2062978257 BW seq=394 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717805967 2062979297 BW seq=395 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717807010 2062980340 BW seq=396 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717808048 2062981378 BW seq=397 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717809092 2062982422 BW seq=398 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717810130 2062983460 BW seq=399 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717811167 2062984497 BW seq=400 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717812207 2062985538 BW seq=401 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717813247 2062986577 BW seq=402 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717814290 2062987620 BW seq=403 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717815327 2062988658 BW seq=404 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717816367 2062989697 BW seq=405 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717817399 2062990729 BW seq=406 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717818434 2062991765 BW seq=407 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717819478 2062992809 BW seq=408 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717820504 2062993834 BW seq=409 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717821537 2062994867 BW seq=410 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717822577 2062995907 BW seq=411 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717823618 2062996948 BW seq=412 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717824664 2062997994 BW seq=413 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717825704 2062999035 BW seq=414 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717826749 2063000079 BW seq=415 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717827787 2063001117 BW seq=416 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717828828 2063002158 BW seq=417 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717829867 2063003197 BW seq=418 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717830910 2063004240 BW seq=419 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717831949 2063005279 BW seq=420 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717832989 2063006319 BW seq=421 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717834028 2063007358 BW seq=422 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717835073 2063008403 BW seq=423 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717836114 2063009444 BW seq=424 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717837158 2063010488 BW seq=425 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717838201 2063011531 BW seq=426 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717839242 2063012572 BW seq=427 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717840275 2063013605 BW seq=428 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717841310 2063014641 BW seq=429 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717842349 2063015680 BW seq=430 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717843389 2063016719 BW seq=431 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717844427 2063017757 BW seq=432 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717845466 2063018796 BW seq=433 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717846506 2063019836 BW seq=434 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717847531 2063020862 BW seq=435 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717848569 2063021899 BW seq=436 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717849611 2063022941 BW seq=437 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717850656 2063023987 BW seq=438 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717851694 2063025025 BW seq=439 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717852728 2063026059 BW seq=440 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717853771 2063027101 BW seq=441 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717854816 2063028146 BW seq=442 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717855852 2063029182 BW seq=443 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717856895 2063030225 BW seq=444 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717857931 2063031261 BW seq=445 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717858975 2063032305 BW seq=446 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717860007 2063033338 BW seq=447 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717861050 2063034380 BW seq=448 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717862091 2063035421 BW seq=449 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717862173 2063035503 SSCB state=0 bw=[] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717862228 2063035558 DISPCB disp_net=13 disp_ovr=0
+1796717862252 2063035583 SSCB state=0 bw=[] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717862289 2063035619 SSCB state=0 bw=[20000,20000,20000] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717862319 2063035649 DISPCB disp_net=13 disp_ovr=1
+1796717862417 2063035747 SSCB state=0 bw=[] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717863131 2063036461 BW seq=450 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717864177 2063037507 BW seq=451 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717865217 2063038547 BW seq=452 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717866258 2063039588 BW seq=453 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717867293 2063040623 BW seq=454 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717868311 2063041642 BW seq=455 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717869349 2063042679 BW seq=456 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717870379 2063043709 BW seq=457 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717871412 2063044743 BW seq=458 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717872453 2063045783 BW seq=459 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717873491 2063046821 BW seq=460 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717874530 2063047860 BW seq=461 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717875570 2063048900 BW seq=462 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717876611 2063049941 BW seq=463 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717877650 2063050980 BW seq=464 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717878689 2063052020 BW seq=465 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717879720 2063053050 BW seq=466 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717880746 2063054076 BW seq=467 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717881790 2063055120 BW seq=468 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717882829 2063056160 BW seq=469 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717883871 2063057201 BW seq=470 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717884911 2063058242 BW seq=471 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717885949 2063059279 BW seq=472 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717886993 2063060323 BW seq=473 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717888012 2063061342 BW seq=474 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717889039 2063062369 BW seq=475 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717890068 2063063398 BW seq=476 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717891094 2063064424 BW seq=477 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717892125 2063065455 BW seq=478 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717893145 2063066475 BW seq=479 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717894167 2063067498 BW seq=480 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717895198 2063068528 BW seq=481 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717896221 2063069551 BW seq=482 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717897247 2063070577 BW seq=483 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717898261 2063071592 BW seq=484 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717899272 2063072603 BW seq=485 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717900384 2063073714 BW seq=486 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717901403 2063074733 BW seq=487 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717902434 2063075765 BW seq=488 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717903458 2063076788 BW seq=489 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717904482 2063077812 BW seq=490 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717905519 2063078850 BW seq=491 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717906543 2063079873 BW seq=492 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717907565 2063080895 BW seq=493 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717908610 2063081940 BW seq=494 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717909632 2063082962 BW seq=495 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717910655 2063083986 BW seq=496 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717911683 2063085013 BW seq=497 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717912721 2063086052 BW seq=498 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717913762 2063087093 BW seq=499 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717914785 2063088115 BW seq=500 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717915801 2063089131 BW seq=501 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717916818 2063090148 BW seq=502 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717917854 2063091184 BW seq=503 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717918868 2063092198 BW seq=504 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717919893 2063093223 BW seq=505 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717920933 2063094263 BW seq=506 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717921958 2063095288 BW seq=507 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717922984 2063096315 BW seq=508 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717924021 2063097351 BW seq=509 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717925062 2063098392 BW seq=510 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717926075 2063099406 BW seq=511 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717927093 2063100423 BW seq=512 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717928124 2063101455 BW seq=513 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717929150 2063102480 BW seq=514 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717930175 2063103505 BW seq=515 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717931189 2063104519 BW seq=516 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717932202 2063105532 BW seq=517 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717933224 2063106554 BW seq=518 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717934255 2063107585 BW seq=519 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717935275 2063108606 BW seq=520 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717936308 2063109638 BW seq=521 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717937334 2063110664 BW seq=522 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717938355 2063111685 BW seq=523 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717939369 2063112700 BW seq=524 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717940385 2063113715 BW seq=525 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717941413 2063114743 BW seq=526 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717942432 2063115762 BW seq=527 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717943447 2063116777 BW seq=528 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717944469 2063117799 BW seq=529 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717945489 2063118819 BW seq=530 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717946513 2063119843 BW seq=531 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717947535 2063120865 BW seq=532 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717948554 2063121884 BW seq=533 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717949566 2063122896 BW seq=534 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717950578 2063123908 BW seq=535 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717951593 2063124923 BW seq=536 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717952610 2063125940 BW seq=537 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717953623 2063126953 BW seq=538 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717954647 2063127977 BW seq=539 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717955658 2063128988 BW seq=540 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717956674 2063130004 BW seq=541 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717957697 2063131027 BW seq=542 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717958716 2063132046 BW seq=543 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717959749 2063133079 BW seq=544 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717960779 2063134109 BW seq=545 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717961807 2063135137 BW seq=546 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717962831 2063136161 BW seq=547 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717963849 2063137180 BW seq=548 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717964870 2063138200 BW seq=549 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717965892 2063139223 BW seq=550 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717966911 2063140241 BW seq=551 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717967931 2063141261 BW seq=552 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717968949 2063142279 BW seq=553 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717969970 2063143300 BW seq=554 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717970994 2063144324 BW seq=555 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717972017 2063145348 BW seq=556 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717973036 2063146366 BW seq=557 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717974060 2063147390 BW seq=558 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717975084 2063148414 BW seq=559 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717976111 2063149441 BW seq=560 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717977137 2063150467 BW seq=561 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717978165 2063151495 BW seq=562 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717979205 2063152536 BW seq=563 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717980230 2063153560 BW seq=564 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717981265 2063154596 BW seq=565 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717982291 2063155621 BW seq=566 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717983004 2063156334 SSCB state=0 bw=[] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717983040 2063156370 DISPCB disp_net=13 disp_ovr=0
+1796717983097 2063156427 SSCB state=0 bw=[] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717983150 2063156480 SSCB state=0 bw=[20000,20000,20000] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717983168 2063156498 DISPCB disp_net=13 disp_ovr=1
+1796717983277 2063156608 SSCB state=0 bw=[] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796717983304 2063156634 BW seq=567 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717984324 2063157654 BW seq=568 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717985349 2063158679 BW seq=569 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717986369 2063159699 BW seq=570 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717987388 2063160718 BW seq=571 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717988407 2063161738 BW seq=572 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717989431 2063162761 BW seq=573 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717990453 2063163783 BW seq=574 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717991470 2063164800 BW seq=575 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717992487 2063165817 BW seq=576 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717993500 2063166830 BW seq=577 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717994513 2063167843 BW seq=578 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717995527 2063168857 BW seq=579 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717996538 2063169868 BW seq=580 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717997550 2063170880 BW seq=581 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717998575 2063171906 BW seq=582 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796717999612 2063172942 BW seq=583 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718000647 2063173977 BW seq=584 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718001666 2063174997 BW seq=585 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718002687 2063176017 BW seq=586 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718003715 2063177046 BW seq=587 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718004738 2063178068 BW seq=588 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718005762 2063179092 BW seq=589 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718006791 2063180121 BW seq=590 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718007814 2063181144 BW seq=591 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718008838 2063182168 BW seq=592 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718009860 2063183191 BW seq=593 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718010875 2063184206 BW seq=594 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718011894 2063185224 BW seq=595 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718012905 2063186235 BW seq=596 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718013922 2063187252 BW seq=597 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718014937 2063188267 BW seq=598 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718015964 2063189294 BW seq=599 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718016985 2063190315 BW seq=600 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718018013 2063191343 BW seq=601 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718019039 2063192369 BW seq=602 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718020069 2063193400 BW seq=603 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718020512 2063193842 SSCB state=0 bw=[20000,20000,20000] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796718021094 2063194425 BW seq=604 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=NONE
+1796718021213 2063194543 SSCB state=0 bw=[20000,20000,20000] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796718021262 2063194592 DISPCB disp_net=13 disp_ovr=0
+1796718021306 2063194636 SSCB state=0 bw=[2147483647] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796718021493 2063194823 SSCB state=3 bw=[] chan=-1 duplex=0 | nri dom=1 tr=1 ant=0 reg=0 | nri dom=2 tr=2 ant=0 reg=0 | nri dom=2 tr=1 ant=0 reg=0
+1796718021609 2063194939 DISPCB disp_net=0 disp_ovr=0
+1796718022109 2063195440 BW seq=605 bw=[] dnt=0 disp_net=0 disp_ovr=0 transport=NONE
+1796718023133 2063196463 BW seq=606 bw=[] dnt=0 disp_net=0 disp_ovr=0 transport=NONE
+1796718024166 2063197496 BW seq=607 bw=[] dnt=0 disp_net=0 disp_ovr=0 transport=NONE
+1796718025195 2063198526 BW seq=608 bw=[] dnt=0 disp_net=0 disp_ovr=0 transport=NONE
+1796718026227 2063199557 BW seq=609 bw=[] dnt=0 disp_net=0 disp_ovr=0 transport=NONE
+1796718027258 2063200588 BW seq=610 bw=[] dnt=0 disp_net=0 disp_ovr=0 transport=NONE
+1796718028278 2063201608 BW seq=611 bw=[] dnt=0 disp_net=0 disp_ovr=0 transport=NONE
+1796718029307 2063202637 BW seq=612 bw=[] dnt=0 disp_net=0 disp_ovr=0 transport=NONE
+1796718030334 2063203664 BW seq=613 bw=[] dnt=0 disp_net=0 disp_ovr=0 transport=NONE
+1796718031362 2063204692 BW seq=614 bw=[] dnt=0 disp_net=0 disp_ovr=0 transport=NONE
+1796718032403 2063205733 BW seq=615 bw=[] dnt=0 disp_net=0 disp_ovr=0 transport=NONE
+1796718033436 2063206767 BW seq=616 bw=[] dnt=0 disp_net=0 disp_ovr=0 transport=NONE
+1796718034467 2063207798 BW seq=617 bw=[] dnt=0 disp_net=0 disp_ovr=0 transport=NONE
+1796718035501 2063208831 BW seq=618 bw=[] dnt=0 disp_net=0 disp_ovr=0 transport=NONE
+1796718036530 2063209861 BW seq=619 bw=[] dnt=0 disp_net=0 disp_ovr=0 transport=NONE
+1796718037552 2063210883 BW seq=620 bw=[] dnt=0 disp_net=0 disp_ovr=0 transport=NONE
+1796718038595 2063211925 BW seq=621 bw=[] dnt=0 disp_net=0 disp_ovr=0 transport=NONE
+1796718039626 2063212956 BW seq=622 bw=[] dnt=0 disp_net=0 disp_ovr=0 transport=NONE
+1796718040647 2063213977 BW seq=623 bw=[] dnt=0 disp_net=0 disp_ovr=0 transport=NONE
+1796718041676 2063215006 BW seq=624 bw=[] dnt=0 disp_net=0 disp_ovr=0 transport=NONE
+1796718042707 2063216037 BW seq=625 bw=[] dnt=0 disp_net=0 disp_ovr=0 transport=NONE
+1796718043745 2063217076 BW seq=626 bw=[] dnt=0 disp_net=0 disp_ovr=0 transport=NONE
+1796718044779 2063218109 BW seq=627 bw=[] dnt=0 disp_net=0 disp_ovr=0 transport=NONE
+1796718045813 2063219143 BW seq=628 bw=[] dnt=0 disp_net=0 disp_ovr=0 transport=NONE
+1796718046840 2063220170 BW seq=629 bw=[] dnt=0 disp_net=0 disp_ovr=0 transport=NONE
+1796718047872 2063221202 BW seq=630 bw=[] dnt=0 disp_net=0 disp_ovr=0 transport=NONE
+1796718048901 2063222232 BW seq=631 bw=[] dnt=0 disp_net=0 disp_ovr=0 transport=NONE
+1796718049935 2063223265 BW seq=632 bw=[] dnt=0 disp_net=0 disp_ovr=0 transport=NONE
+1796718050803 2063224134 SSCB state=1 bw=[] chan=-1 duplex=0 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=0 reg=0 | nri dom=2 tr=1 ant=0 reg=0
+1796718050945 2063224276 BW seq=633 bw=[] dnt=0 disp_net=0 disp_ovr=0 transport=NONE
+1796718051068 2063224399 SSCB state=1 bw=[] chan=2147483647 duplex=0 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=0 reg=0 | nri dom=2 tr=1 ant=13 reg=0
+1796718051193 2063224523 DISPCB disp_net=13 disp_ovr=0
+1796718051894 2063225224 SSCB state=0 bw=[] chan=1850 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796718051941 2063225272 DISPCB disp_net=13 disp_ovr=1
+1796718051962 2063225292 BW seq=634 bw=[] dnt=13 disp_net=13 disp_ovr=1 transport=NONE
+1796718052856 2063226190 SSCB state=0 bw=[20000,20000,20000] chan=1850 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796718052995 2063226326 BW seq=635 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718054012 2063227342 BW seq=636 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718055035 2063228365 BW seq=637 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718056046 2063229376 BW seq=638 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718057081 2063230412 BW seq=639 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718058113 2063231444 BW seq=640 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718059152 2063232482 BW seq=641 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718060186 2063233516 BW seq=642 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718061228 2063234558 BW seq=643 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718062269 2063235599 BW seq=644 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718063310 2063236640 BW seq=645 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718064338 2063237668 BW seq=646 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718065369 2063238700 BW seq=647 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718066406 2063239736 BW seq=648 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718067426 2063240756 BW seq=649 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718068461 2063241791 BW seq=650 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718069504 2063242834 BW seq=651 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718070532 2063243862 BW seq=652 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718071570 2063244900 BW seq=653 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718072607 2063245938 BW seq=654 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718073653 2063246983 BW seq=655 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718074690 2063248020 BW seq=656 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718075723 2063249053 BW seq=657 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718075878 2063249209 SSCB state=0 bw=[20000,20000,20000] chan=1850 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796718075933 2063249263 DISPCB disp_net=13 disp_ovr=0
+1796718076764 2063250094 BW seq=658 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=0 transport=CELL
+1796718077806 2063251136 BW seq=659 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=0 transport=CELL
+1796718078001 2063251331 SSCB state=0 bw=[] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796718078444 2063251774 SSCB state=0 bw=[] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796718078491 2063251822 DISPCB disp_net=13 disp_ovr=1
+1796718078548 2063251879 SSCB state=0 bw=[20000,20000,20000] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796718078849 2063252179 BW seq=660 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718079889 2063253219 BW seq=661 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718080928 2063254259 BW seq=662 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718081961 2063255292 BW seq=663 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718083001 2063256331 BW seq=664 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718084034 2063257364 BW seq=665 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718085072 2063258402 BW seq=666 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718086110 2063259440 BW seq=667 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718087150 2063260480 BW seq=668 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718088186 2063261516 BW seq=669 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718089202 2063262533 BW seq=670 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718089857 2063263188 SSCB state=0 bw=[20000,20000,20000] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796718089922 2063263252 DISPCB disp_net=13 disp_ovr=0
+1796718090227 2063263557 BW seq=671 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=0 transport=CELL
+1796718091251 2063264581 BW seq=672 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=0 transport=CELL
+1796718092275 2063265605 BW seq=673 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=0 transport=CELL
+1796718093305 2063266635 BW seq=674 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=0 transport=CELL
+1796718094345 2063267675 BW seq=675 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=0 transport=CELL
+1796718095386 2063268717 BW seq=676 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=0 transport=CELL
+1796718096426 2063269757 BW seq=677 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=0 transport=CELL
+1796718097468 2063270798 BW seq=678 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=0 transport=CELL
+1796718098497 2063271827 BW seq=679 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=0 transport=CELL
+1796718099537 2063272867 BW seq=680 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=0 transport=CELL
+1796718100590 2063273920 BW seq=681 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=0 transport=CELL
+1796718101627 2063274958 BW seq=682 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=0 transport=CELL
+1796718102666 2063275997 BW seq=683 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=0 transport=CELL
+1796718103627 2063276957 SSCB state=0 bw=[20000,20000,20000] chan=500 duplex=1 | nri dom=2 tr=2 ant=18 reg=0 | nri dom=1 tr=1 ant=13 reg=1 | nri dom=2 tr=1 ant=13 reg=1
+1796718103692 2063277023 BW seq=684 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=0 transport=CELL
+1796718103707 2063277037 DISPCB disp_net=13 disp_ovr=1
+1796718104726 2063278057 BW seq=685 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718105760 2063279091 BW seq=686 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718106800 2063280130 BW seq=687 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718107848 2063281179 BW seq=688 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718108872 2063282202 BW seq=689 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718109910 2063283240 BW seq=690 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718110949 2063284279 BW seq=691 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718111988 2063285318 BW seq=692 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718113029 2063286359 BW seq=693 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718114071 2063287401 BW seq=694 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718115111 2063288441 BW seq=695 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718116151 2063289481 BW seq=696 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718117192 2063290523 BW seq=697 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718118232 2063291562 BW seq=698 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718119261 2063292591 BW seq=699 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718120283 2063293613 BW seq=700 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718121322 2063294653 BW seq=701 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718122346 2063295676 BW seq=702 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718123386 2063296716 BW seq=703 bw=[20000,20000,20000] dnt=13 disp_net=13 disp_ovr=1 transport=CELL
+1796718124043 2063297373 END reason=user_stop lines=820

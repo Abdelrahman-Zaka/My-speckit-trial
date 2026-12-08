@@ -243,7 +243,7 @@ a5e746c  tasks: 100 tasks (setup, foundational, spikes S1-S7, US1-US6, field val
 | `specs/001-fb-radio-telemetry/contracts/data-dictionary.md` | Per-field class, source, NULL rule, CSV position, labels |
 | `specs/001-fb-radio-telemetry/contracts/csv-schema.md` | CSV and availability-report format |
 | `specs/001-fb-radio-telemetry/quickstart.md` | Build, install, grant access, run, validate |
-| `specs/001-fb-radio-telemetry/tasks.md` | 102 tasks, T001–T022 marked done |
+| `specs/001-fb-radio-telemetry/tasks.md` | 102 tasks, T001–T027 marked done |
 | `specs/001-fb-radio-telemetry/checklists/` | requirements.md (16/16), data-integrity.md (30/30) |
 
 ---
@@ -252,16 +252,129 @@ a5e746c  tasks: 100 tasks (setup, foundational, spikes S1-S7, US1-US6, field val
 
 **Done:** Setup, Spec Kit steps 1–7, analyze fixes, implement phase 8a (T001–T022).
 
-**Next – implement phase 8b (spikes S1, S2, S3, S6, S7; tasks T023–T028):**
-Claude builds debug-only tools and gives exact phone steps; the tester runs them and pastes real
-logs; only then are results written to `research.md`. Needed from the user:
-1. A physical, non-rooted Android 12+ phone with a SIM (ideally two from different makers).
-2. Developer options + USB debugging on, connected by USB.
-3. Official Facebook installed and logged in to a test account.
-4. `adb devices` shows the phone as `device`.
+**Phase 8b, tooling done 2026-12-07 (T023–T027):**
+- Test phone: Samsung Galaxy A72 (SM-A725F), Android 14 (UP1A.231005.007.A725FXXSBFYC1), dual SIM
+  (slot 1 in service on LTE, slot 2 out of service). It is 4G only, so `nr_*` stays NULL /
+  `NOT_APPLICABLE_RAT`. Facebook `com.facebook.katana` 589.0.0.103.55 is in user 0. Secure Folder
+  is user 150: always pass `pm ... --user 0`, and use Facebook from the normal home screen.
+- Debug-only tools in `app/src/debug/` (debug `AndroidManifest.xml` + `spike/` package):
+  `SpikeHubActivity` (launcher "FbRP Spikes"), `S3ProbeService` (location-type FGS that hosts every
+  probe, one at a time, auto-stop after 20 min), `S1RadioDump`, `S2BandwidthLogger`,
+  `S3LocationCellProbe`, `S6ForegroundProbe` + `FbForegroundTracker`, `S7CellInfoRate`, plus
+  shared `SpikeLog`, `RadioFormat` (public getters only), `DisplayTracker`, `Probe`. Logs go to
+  `files/spike/*.log` (app-private) and to logcat tag `FbRadioProbe-S*`. Line format:
+  `wall_ms elapsed_ms KIND key=value...`.
+- PC tools in `tools/spike/`: `README.md` (tester runbook), `spike-capture.ps1 -Spike S2|S6
+  -Action start|stop` (runs on the phone: `s2cap.sh` = dumpsys telephony.registry about every
+  second; S6 = system event log, filtered to Facebook lines), `pull-spike-logs.ps1` (run-as copy to
+  `specs/001-fb-radio-telemetry/evidence/`).
+- Build: assembleDebug OK, 29 unit tests pass, lintDebug 0 errors. Installed on the A72.
+- adb facts checked on the A72: `dumpsys telephony.registry` is readable (it showed
+  mCellBandwidths `[20000, 20000, 10000]` with override `LTE_CA`); `logcat -b events` has
+  `wm_set_resumed_activity`; `run-as` works; awk, pkill and nohup are present.
+
+**Tester runs on 2026-12-08 (A72, phone clock; file name = start time):**
+- `S1-SM-A725F-20261208-092234.log`: S1 **INDOORS (run B)**, per the tester. About 10 min. Network icon 4G+ (tester).
+- `S1-SM-A725F-20261208-102222.log`: S1 **OUTDOORS (run A)**, per the tester. Network icon 4G+ (screenshot at 10:34). About 13 min
+  (10:22:22 to about 10:35). No `END` line: the run was cut off by a debug reinstall, but every
+  line up to then was flushed and is valid.
+- `S2-SM-A725F-20261208-093412.log`: S2 first attempt, **do not use as the S2 run**. Airplane mode
+  came at about 19 min, not 10, and the PC capture never ran. It is still useful as an
+  observation: `getCellBandwidths()` was `[]` for about 18 min while the override was LTE_CA, and
+  it only showed `[20000,20000,20000]` after re-registering from airplane mode.
+- `S2-SM-A725F-20261208-100959.log` + `evidence/S2-dumpsys-20261208-102159.txt` (854 KB): **the valid S2 run**,
+  stopped by the user at about 10:22.
+- `S3-SM-A725F-20261208-143255.log`: **the valid S3 run**, about 12 min, `END reason=user_stop`,
+  no ERR lines, no gaps in the 1 s loop. Phases from the log: Facebook RESUMED 14:33:03 to PAUSED
+  14:43:05 (10 min in front); Home, unlocked, until about 14:44:05; locked until about 14:45:05;
+  then stopped. First check (Claude): fixes and cell info kept flowing in every phase without
+  ACCESS_BACKGROUND_LOCATION; importance 125 (foreground service) throughout. With Facebook in
+  front: 280 fused fixes in 592 s (about 1 per 2 s, although 1 s was requested), fix age avg 2.8 s
+  and max 10.6 s, accuracy avg 21 m; passive cell-info callback about every 2 s (age max 2.1 s);
+  requestCellInfoUpdate answers in about 27 ms with a registered-cell age under 2 s. Background
+  (unlocked): about 1 fix/s. Locked: fixes slowed to one every few seconds (age up to 8.7 s), and
+  cell-info callbacks came about every 6 s (registered-cell age up to 9.2 s). The place (indoors or
+  outdoors) was not stated yet.
+- Data check of the pulled files (Claude, before T028). No gaps, no ERR lines, clocks monotonic.
+  Points to carry into the summaries:
+  - S1 indoors: the first 154 ticks (09:22:34 to 09:25:11) returned an EMPTY cell list (n=0), then
+    normal. Cause not known yet (asked the tester whether Location was switched off at the start).
+  - S1 both runs: `cqi` and CellIdentity `bw_khz` are ALWAYS unavailable (2147483647) on the A72.
+    Neighbour cells never have ci/tac (expected). rssnr is unavailable for all neighbours but
+    available in 100% of serving-cell rows (an earlier count wrongly treated rssnr=-1 dB as missing).
+  - S1 outdoors: serving-cell `rssi` = -51 in 89% of rows, which is the top of the valid range
+    (-113..-51), so it looks capped. Treat high RSSI as ">= -51", not exact.
+  - S1: `getSignalStrength()` is stale (age p50 4.9 s, max 59 s indoors) and its level often
+    differs from CellInfo's level (4 vs 3). Use requestCellInfoUpdate CellInfo, not
+    getSignalStrength, for rsrp/rsrq/level.
+  - S2 valid run: the app's 1 s values match dumpsys within about 1 s. Key finding:
+    `getCellBandwidths()` was `[]` from 10:13:32 to 10:20:52 (about 7 min, covering the Reels
+    periods) although dumpsys showed 3 serving physical channels and LTE_CA. So an empty list
+    does NOT mean "no CA"; it means unknown (NULL). The LTE_CA display override flaps often
+    (some flips last under 1 s). Airplane mode on 10:20:21 for 30 s, stopped 10:22:04.
+  - S3: the first 15 EV lines are events from BEFORE the run started (the usage-events query looks
+    back in time). Ignore EV lines with ev_ms earlier than the HEADER time.
+  - Pulled .log files have CRLF line endings (written by PowerShell); S2-dumpsys-*.txt has LF.
+    Harmless for analysis.
+- `S6-SM-A725F-20261208-175816.log` (reference file no longer kept, see the next entry; it had 168 Facebook lines; the PC capture
+  was stopped by Claude at about 18:05, after the run): S6 run 17:58:16 to 18:02:39,
+  `END reason=user_stop`, no ERR. Only **10** switches into Facebook (runbook asked for 20), each
+  visit 8 to 16 s. Every switch was detected, none missed, no false ones. Delay vs the system log:
+  Facebook in front (`wm_set_resumed_activity` to STATE fb_fg=1) median 0.52 s, max 1.66 s (the
+  first, cold start: the usage event itself showed up 1.6 s late); Facebook left
+  (`wm_on_top_resumed_lost_called` to STATE fb_fg=0) median 0.24 s, max 0.54 s. Facebook's only
+  activity in the system log was `com.facebook.katana.LoginActivity`, so check with the tester
+  whether the feed was showing (logged in).
+- `S6-SM-A725F-20261208-181427.log` + `evidence/S6-events-20261208-182259.txt`: **the valid S6
+  run** (second try), 18:14:27 to 18:23:01, `END reason=user_stop`, no ERR. 21 real visits to
+  Facebook (6.7 to 15.8 s each) plus 3 sub-second blips when Facebook switched between its own
+  screens. Facebook showed `immersiveactivity.ImmersiveActivity` / `ImmersivePortraitActivity`
+  (Reels viewer), so it was logged in. All 21 entries and 21 exits detected. Delay vs the system
+  log (`wm_on_top_resumed_gained/lost_called`), 20 visits after the bug window: in median 0.29 s
+  (worst 0.52 s), out median 0.31 s (worst 0.56 s). The first run's reference file was overwritten by this one (capture files now get
+  a timestamp); its numbers are kept above. **Bug found and fixed**: at 18:14:31 Facebook moved
+  from ImmersivePortraitActivity to ImmersiveActivity; the old screen's STOPPED arrived after the
+  new screen's RESUMED, and the tracker reported Facebook NOT in front for 9.3 s while it was.
+  `FbForegroundTracker.State` now tracks the resumed Facebook activity class and ignores
+  PAUSED/STOPPED of older Facebook screens (JUnit `FbForegroundStateTest`, 5 tests, in
+  `app/src/testDebug/`). **US1's app_foreground must use the same rule.** The rest of this run's
+  numbers are unaffected (they are measured at real entries/exits).
+- `S7-SM-A725F-20261208-183058.log`: **the valid S7 run**, 18:30:58 to 18:41:08 (10.2 min),
+  `END reason=user_stop`, no ERR, no empty answers. 603 requestCellInfoUpdate calls, one every
+  1.007 s (p50), answered in 27 ms (p50, max 125 ms). **The modem refreshes serving-cell values
+  about every 2 s**: the cell timestamp changes on 50% of the 1 s requests, values on 48%, median
+  interval between value changes 2.02 s (max 6.1 s). Returned data is about 1 s old (age p50
+  0.95 s, max 1.97 s). The passive CellInfoListener fires at the same 2 s rhythm (0.50 per
+  request). Changing fields: rsrp, rsrq, ta, rssnr. Identical numbers in minutes 0-5 and 5-10;
+  the serving cell (PCI 480, EARFCN 1850) never changed, so no handover happened (the tester
+  confirmed minutes 5-10 were Facebook in front while walking outdoors; S7 itself logs no Facebook
+  events). Meaning for the plan: at 1 s rows, each radio value repeats for about 2 rows;
+  requesting every 1 s is still worth it (cheap, 27 ms) because it catches each 2 s refresh
+  within about 1 s.
+- Fixed during these runs: spike-capture.ps1 never started the capture (pkill matched its own
+  shell, and the background job died with the adb session); S6 stop crashed with 0 Facebook lines;
+  a stale 20-min auto-stop timer from an earlier run reset the hub to "Idle" and disabled STOP
+  while a later run kept going (timer now cancelled and scoped to its own run, STOP always
+  enabled); periodic probe ticks are now wrapped so an exception logs `ERR` instead of silently
+  stopping the 1 s loop.
+
+**T028 done (2026-12-08):** `evidence/S1-, S2-, S3-, S6-, S7-summary.md` written; research.md
+has Results for S1, S2, S3, S6, S7 (S4, S5 still pending) and notes on D1, D4, D7; plan.md changed
+in two places where the evidence contradicted it: LTE/NR signal values and `signal_level` come from
+the registered cell of `requestCellInfoUpdate()`/CellInfoListener, not `SignalStrength` (S1), and
+the per-activity Facebook foreground rule with 500 ms polling (S6); plus a note that radio values
+repeat about every 2 rows (S7) and lat/lon is the latest fix (S3). tasks.md T028 marked [X].
+Follow-ups (user approved, done): data-dictionary row 23 `signal_level` now from the registered
+cell's CellInfo; T052 no longer lists a SignalStrengths listener. Still open: S1 needs a second
+phone (other maker) and a 5G phone for nr_*.
+
+**Previously – tester runs the spikes** following `tools/spike/README.md` (S1 ×2, S2, S3, S6, S7), then
+`pull-spike-logs.ps1`. Then T028: Claude writes `evidence/S*-summary.md` and the `research.md`
+results only from those files, and adjusts `plan.md` only where the evidence contradicts it.
 
 **Then:** 8c (update research, spikes S4 VPN and S5 accessibility), 8d (US1 + US2), 8e (US3–US6,
 field validation, `validation.md` with VERIFIED / PARTIAL / UNVERIFIED per field).
 
 To resume in a new chat: open this folder in Claude Code, point it to this file and to
-`specs/001-fb-radio-telemetry/tasks.md`, and say "continue with implement phase 8b".
+`specs/001-fb-radio-telemetry/tasks.md`, and say "spike logs are in evidence/, do T028"
+(or "continue with implement phase 8b" if the spikes have not been run yet).

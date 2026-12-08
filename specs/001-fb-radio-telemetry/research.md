@@ -1,6 +1,6 @@
 # Research: FbRadioProbe
 
-**Feature**: [spec.md](spec.md) | **Plan**: [plan.md](plan.md) | **Date**: 2026-12-06
+**Feature**: [spec.md](spec.md) | **Plan**: [plan.md](plan.md) | **Date**: 2026-12-06 | **Spike results S1–S3, S6, S7**: 2026-12-08
 
 Rules for this file: spike **Results** sections stay empty until real logs from a physical,
 non-rooted phone are pasted by the tester. Evidence is never invented (constitution IX).
@@ -40,6 +40,10 @@ minSdk 31, and lint `NewApi` (as error) will confirm at build time.
   `TelephonyDisplayInfo` `LTE_CA` / `LTE_ADVANCED_PRO` only sets `ca_source`=DISPLAY_INFO_INDICATOR
   with `ca_flag` NULL.
 - **Rationale**: public API; the display override is documented as branding/visualization only.
+- **S2 result (2026-12-08)**: confirmed. 69 % of the samples with an empty bandwidth array had 2
+  or 3 serving carriers, and 10 % of the samples listing 3 carriers had fewer; the display
+  override showed LTE_CA with 1 serving carrier in 118 samples. Empty stays NULL, TRUE stays
+  "reported".
 - **Alternatives rejected**: `PhysicalChannelConfigListener` (privileged), hidden
   `isUsingCarrierAggregation()` (non-SDK), `ServiceState.toString()` parsing (constitution V).
 
@@ -62,7 +66,10 @@ minSdk 31, and lint `NewApi` (as error) will confirm at build time.
 
 - **Decision**: single-threaded `ScheduledExecutorService` tick (default 1 s) + event ticks
   (cell change, network type change, Facebook foreground change); batched inserts.
-- **Open**: achievable cell-info refresh rate → S7.
+- **S7 result (2026-12-08)**: on the A72 the modem refreshes serving-cell values about every 2 s;
+  `requestCellInfoUpdate()` answers in about 27 ms with data about 1 s old. The 1 s tick stays;
+  each radio value usually appears in 2 consecutive rows. LTE signal fields come from the fresh
+  CellInfo, not from `getSignalStrength()` (S1 note 4).
 
 ### D5 – Rate estimation
 
@@ -81,6 +88,8 @@ minSdk 31, and lint `NewApi` (as error) will confirm at build time.
 
 - **Decision**: location-type foreground service started from the visible activity; no
   `ACCESS_BACKGROUND_LOCATION` unless S3 proves it necessary.
+- **S3 result (2026-12-08)**: not necessary. Location and cell info kept flowing with Facebook in
+  front, in the background and with the screen locked, without the permission. Decision confirmed.
 
 ## 3. Research spikes (run on a physical, non-rooted phone with a SIM)
 
@@ -94,9 +103,23 @@ Evidence files live in `specs/001-fb-radio-telemetry/evidence/`.
 - **Method**: debug logger dumps every `CellInfo`, `SignalStrength`, `ServiceState` bandwidth array
   and display override once per second for 10 minutes on ≥ 2 phones from different manufacturers
   (outdoors and indoors, LTE and 5G if available).
-- **Evidence**: `evidence/S1-<device>.log`, `evidence/S1-summary.md` (non-NULL share per field per
-  phone).
-- **Results**: _pending real device evidence_
+- **Evidence**: `evidence/S1-SM-A725F-20261208-102222.log` (run A, outdoors),
+  `evidence/S1-SM-A725F-20261208-092234.log` (run B, indoors), `evidence/S1-summary.md`.
+- **Results** (Samsung Galaxy A72 SM-A725F, Android 14, LTE only, network icon 4G+; one phone so
+  far):
+  - Reported in every tick that had a serving cell (100 % outdoors; 73 % indoors because the first
+    154 ticks returned an empty cell list for an unknown reason): rsrp, rsrq, sinr (RSSNR), rssi,
+    timing_advance (99 % outdoors), cell_id, pci, band (`getBands()` [1] or [3]), frequency
+    (EARFCN 500 and 1850).
+  - **Never reported**: cqi (0 % in both runs), `CellIdentityLte.getBandwidth()`.
+  - cell_bandwidths non-empty in 28 % of ticks outdoors and 0 % indoors, although the display
+    showed LTE_CA in almost all ticks (see S2).
+  - RSSI was exactly −51 dBm (top of the range) in 89 % of outdoor ticks: capped, read as
+    "−51 or stronger".
+  - `getSignalStrength()` was stale (up to 59 s) and disagreed with fresh CellInfo; signal fields
+    must come from `requestCellInfoUpdate()` CellInfo.
+  - nr_* fields: no NR cell (4G-only phone), not verified.
+  - Still open: a second phone from another maker, and a 5G phone for the nr_* fields.
 
 ### S2 – Carrier aggregation reporting
 
@@ -104,8 +127,20 @@ Evidence files live in `specs/001-fb-radio-telemetry/evidence/`.
   stickiness; what can and cannot be concluded?
 - **Method**: log bandwidths every second under known CA / non-CA conditions; at the same moments
   capture `adb shell dumpsys telephony.registry` on the PC; compare.
-- **Evidence**: `evidence/S2-app.log`, `evidence/S2-dumpsys.txt`, `evidence/S2-summary.md`.
-- **Results**: _pending real device evidence_
+- **Evidence**: `evidence/S2-SM-A725F-20261208-100959.log` (app),
+  `evidence/S2-dumpsys-20261208-102159.txt` (PC reference), `evidence/S2-summary.md`; first attempt
+  `evidence/S2-SM-A725F-20261208-093412.log` (observation only).
+- **Results** (A72, LTE, 2026-12-08):
+  - The app's array equals the system's in 669 of 672 samples, so the app adds no lag of its own.
+  - **Lag and stickiness are large.** Compared with the number of serving carriers in dumpsys:
+    281 of the 409 samples with an empty array (69 %) had 2 or 3 serving carriers, for up to
+    about 7 min at a time (in the first attempt about 18 min, until the phone re-registered);
+    27 of the 260 samples listing 3 carriers (10 %) had fewer.
+  - The display override is not reliable either: LTE_CA with 1 serving carrier in 118 dumpsys
+    samples, NONE with 3 in 4.
+  - Conclusions: length ≥ 2 may only be called "reported multiple serving cells" and can be
+    stale; empty must be NULL, never FALSE; display LTE_CA is an indicator only. These are the
+    existing rules; no change to the plan.
 
 ### S3 – Location and cell info while Facebook is foreground
 
@@ -113,8 +148,16 @@ Evidence files live in `specs/001-fb-radio-telemetry/evidence/`.
   Facebook is in front, or is `ACCESS_BACKGROUND_LOCATION` needed?
 - **Method**: start the FGS from the activity, switch to Facebook for 10 minutes, log the age of
   each location fix and cell-info update.
-- **Evidence**: `evidence/S3.log`, `evidence/S3-summary.md`.
-- **Results**: _pending real device evidence_
+- **Evidence**: `evidence/S3-SM-A725F-20261208-143255.log`, `evidence/S3-summary.md`.
+- **Results** (A72, 2026-12-08, no `ACCESS_BACKGROUND_LOCATION`):
+  - Facebook in front for 10 min: 280 fused fixes (about 1 every 2.1 s although 1 s was
+    requested), fix age avg 2.8 s, max 10.6 s; passive cell-info callback about every 2 s;
+    `requestCellInfoUpdate()` answered every time in about 27 ms.
+  - Background with screen on: about 1 fix per second. Screen locked: fixes and cell info slower,
+    age up to about 9 s.
+  - The service stayed a foreground service throughout. **`ACCESS_BACKGROUND_LOCATION` is not
+    needed** (D7 confirmed). A row's lat/lon is the latest fix, typically 1 to 3 s older than the
+    row at a 1 s tick.
 
 ### S4 – VPN forwarding feasibility and rate estimation
 
@@ -140,12 +183,26 @@ Evidence files live in `specs/001-fb-radio-telemetry/evidence/`.
 - **Question**: How quickly do `ACTIVITY_RESUMED`/`ACTIVITY_PAUSED` events for Facebook appear via
   `UsageStatsManager.queryEvents()`?
 - **Method**: poll every 500 ms; tester switches apps 20 times while noting times; compare.
-- **Evidence**: `evidence/S6.log`, `evidence/S6-summary.md`.
-- **Results**: _pending real device evidence_
+- **Evidence**: `evidence/S6-SM-A725F-20261208-181427.log` +
+  `evidence/S6-events-20261208-182259.txt` (run 2), `evidence/S6-SM-A725F-20261208-175816.log`
+  (run 1), `evidence/S6-summary.md`. Reference: the system event log, not hand-noted times.
+- **Results** (A72, Facebook 589.0.0.103.55, 2026-12-08):
+  - Run 2, 20 visits: Facebook to front detected in 0.29 s median (worst 0.52 s), leaving in
+    0.31 s median (worst 0.56 s). Run 1, 10 visits: 0.52 s and 0.24 s median, worst 1.66 s on a
+    cold start. No switch missed.
+  - **Rule needed**: when Facebook moves between its own screens, the old screen's STOPPED
+    arrives after the new screen's RESUMED. Treating any Facebook PAUSED/STOPPED as "left" gave a
+    9.3 s false "not in front". Facebook is in front while the Facebook activity that resumed last
+    has not paused or stopped; another app's RESUMED means it left (plan.md updated).
 
 ### S7 – Achievable cell-info sampling interval
 
 - **Question**: How often do `requestCellInfoUpdate()` / `CellInfoListener` deliver fresh values?
 - **Method**: request every 1 s for 10 minutes; log callback times and whether values changed.
-- **Evidence**: `evidence/S7.log`, `evidence/S7-summary.md`.
-- **Results**: _pending real device evidence_
+- **Evidence**: `evidence/S7-SM-A725F-20261208-183058.log`, `evidence/S7-summary.md`.
+- **Results** (A72, LTE, 2026-12-08; 5 min still, 5 min Facebook while walking outdoors):
+  - 603 of 603 requests answered, median 27 ms; data about 1 s old.
+  - Values changed on 48 % of 1 s requests; median 2.02 s between changes (max 6.1 s), the same
+    still and walking. The passive listener fires at the same 2 s rhythm.
+  - Achievable interval: about 2 s of fresh data; keep the 1 s tick (D4). No handover happened,
+    so cell-change event ticks were not exercised.

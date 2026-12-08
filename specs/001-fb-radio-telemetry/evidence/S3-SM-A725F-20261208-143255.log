@@ -1,0 +1,2155 @@
+1796733175721 2078349051 HEADER spike=S3 manufacturer=samsung model=SM-A725F android=14 sdk=34 build=UP1A.231005.007.A725FXXSBFYC1 fine=1 coarse=1 phone=1 notif=1 bg_location=0 usage=1
+1796733175752 2078349082 CELLCB n=20 reg_ts_age_ms=43253
+1796733176209 2078349539 CELLCB n=14 reg_ts_age_ms=69
+1796733176775 2078350105 EV pkg=OTHER type=RESUMED ev_ms=1796733112398
+1796733176775 2078350106 EV pkg=OTHER type=RESUMED ev_ms=1796733117444
+1796733176776 2078350106 EV pkg=OTHER type=RESUMED ev_ms=1796733117841
+1796733176776 2078350106 EV pkg=OTHER type=RESUMED ev_ms=1796733119154
+1796733176777 2078350107 EV pkg=OTHER type=RESUMED ev_ms=1796733120476
+1796733176777 2078350107 EV pkg=OTHER type=RESUMED ev_ms=1796733144064
+1796733176777 2078350107 EV pkg=OTHER type=RESUMED ev_ms=1796733144349
+1796733176777 2078350108 EV pkg=OTHER type=RESUMED ev_ms=1796733146901
+1796733176778 2078350108 EV pkg=OTHER type=RESUMED ev_ms=1796733152486
+1796733176778 2078350108 EV pkg=OTHER type=RESUMED ev_ms=1796733154646
+1796733176778 2078350109 EV pkg=OTHER type=RESUMED ev_ms=1796733157307
+1796733176779 2078350109 EV pkg=OTHER type=RESUMED ev_ms=1796733158494
+1796733176779 2078350109 EV pkg=OTHER type=RESUMED ev_ms=1796733160410
+1796733176779 2078350110 EV pkg=OTHER type=RESUMED ev_ms=1796733162777
+1796733176780 2078350110 EV pkg=OTHER type=RESUMED ev_ms=1796733164279
+1796733176784 2078350114 AGE seq=1 fix_age_ms=-1 fixes=0 cellcb_age_ms=571 cellcbs=2 fb_fg=unknown importance=100 transport=CELL
+1796733176785 2078350115 REQ seq=1 lat_ms=32 n=14 reg_ts_age_ms=645
+1796733177795 2078351125 AGE seq=2 fix_age_ms=-1 fixes=0 cellcb_age_ms=1583 cellcbs=2 fb_fg=unknown importance=100 transport=CELL
+1796733177798 2078351128 REQ seq=2 lat_ms=12 n=14 reg_ts_age_ms=1658
+1796733178818 2078352148 EV pkg=OTHER type=RESUMED ev_ms=1796733177879
+1796733178818 2078352148 EV pkg=OTHER type=RESUMED ev_ms=1796733178787
+1796733178823 2078352153 AGE seq=3 fix_age_ms=-1 fixes=0 cellcb_age_ms=2610 cellcbs=2 fb_fg=unknown importance=100 transport=CELL
+1796733178842 2078352172 CELLCB n=13 reg_ts_age_ms=7
+1796733178850 2078352180 REQ seq=3 lat_ms=54 n=13 reg_ts_age_ms=15
+1796733179104 2078352434 FIX age_ms=2769 acc_m=23 provider=fused
+1796733179831 2078353161 AGE seq=4 fix_age_ms=3494 fixes=1 cellcb_age_ms=987 cellcbs=3 fb_fg=unknown importance=125 transport=CELL
+1796733179832 2078353162 REQ seq=4 lat_ms=8 n=13 reg_ts_age_ms=997
+1796733180857 2078354187 EV pkg=OTHER type=RESUMED ev_ms=1796733180268
+1796733180859 2078354189 AGE seq=5 fix_age_ms=4522 fixes=1 cellcb_age_ms=2015 cellcbs=3 fb_fg=unknown importance=125 transport=CELL
+1796733180912 2078354242 CELLCB n=12 reg_ts_age_ms=48
+1796733180915 2078354245 REQ seq=5 lat_ms=81 n=12 reg_ts_age_ms=50
+1796733181877 2078355207 AGE seq=6 fix_age_ms=5535 fixes=1 cellcb_age_ms=958 cellcbs=4 fb_fg=unknown importance=125 transport=CELL
+1796733181878 2078355208 REQ seq=6 lat_ms=18 n=12 reg_ts_age_ms=1014
+1796733182889 2078356219 EV pkg=OTHER type=RESUMED ev_ms=1796733182777
+1796733182891 2078356221 AGE seq=7 fix_age_ms=6555 fixes=1 cellcb_age_ms=1978 cellcbs=4 fb_fg=unknown importance=125 transport=CELL
+1796733182915 2078356245 CELLCB n=12 reg_ts_age_ms=17
+1796733182917 2078356247 REQ seq=7 lat_ms=39 n=12 reg_ts_age_ms=19
+1796733183906 2078357237 EV pkg=com.facebook.katana type=RESUMED ev_ms=1796733183628
+1796733183909 2078357239 AGE seq=8 fix_age_ms=7572 fixes=1 cellcb_age_ms=992 cellcbs=5 fb_fg=1 importance=125 transport=CELL
+1796733183911 2078357241 REQ seq=8 lat_ms=19 n=12 reg_ts_age_ms=1013
+1796733184934 2078358265 AGE seq=9 fix_age_ms=8593 fixes=1 cellcb_age_ms=2013 cellcbs=5 fb_fg=1 importance=125 transport=CELL
+1796733184952 2078358283 CELLCB n=13 reg_ts_age_ms=17
+1796733184958 2078358288 REQ seq=9 lat_ms=46 n=13 reg_ts_age_ms=29
+1796733185950 2078359280 AGE seq=10 fix_age_ms=9613 fixes=1 cellcb_age_ms=1002 cellcbs=6 fb_fg=1 importance=125 transport=CELL
+1796733185950 2078359280 REQ seq=10 lat_ms=14 n=13 reg_ts_age_ms=1021
+1796733186958 2078360289 AGE seq=11 fix_age_ms=10622 fixes=1 cellcb_age_ms=2011 cellcbs=6 fb_fg=1 importance=125 transport=CELL
+1796733186974 2078360304 CELLCB n=14 reg_ts_age_ms=7
+1796733186976 2078360307 REQ seq=11 lat_ms=25 n=14 reg_ts_age_ms=9
+1796733187643 2078360973 FIX age_ms=85 acc_m=38 provider=fused
+1796733187976 2078361306 AGE seq=12 fix_age_ms=413 fixes=2 cellcb_age_ms=997 cellcbs=7 fb_fg=1 importance=125 transport=CELL
+1796733187977 2078361308 REQ seq=12 lat_ms=17 n=14 reg_ts_age_ms=1010
+1796733188993 2078362323 AGE seq=13 fix_age_ms=1432 fixes=2 cellcb_age_ms=2016 cellcbs=7 fb_fg=1 importance=125 transport=CELL
+1796733189021 2078362351 CELLCB n=13 reg_ts_age_ms=18
+1796733189031 2078362361 REQ seq=13 lat_ms=53 n=13 reg_ts_age_ms=28
+1796733190001 2078363332 AGE seq=14 fix_age_ms=2442 fixes=2 cellcb_age_ms=979 cellcbs=8 fb_fg=1 importance=125 transport=CELL
+1796733190002 2078363332 REQ seq=14 lat_ms=8 n=13 reg_ts_age_ms=999
+1796733191010 2078364340 AGE seq=15 fix_age_ms=3449 fixes=2 cellcb_age_ms=1986 cellcbs=8 fb_fg=1 importance=125 transport=CELL
+1796733191057 2078364387 CELLCB n=22 reg_ts_age_ms=24
+1796733191059 2078364389 REQ seq=15 lat_ms=57 n=22 reg_ts_age_ms=26
+1796733192023 2078365353 AGE seq=16 fix_age_ms=4461 fixes=2 cellcb_age_ms=962 cellcbs=9 fb_fg=1 importance=125 transport=CELL
+1796733192024 2078365354 REQ seq=16 lat_ms=13 n=22 reg_ts_age_ms=991
+1796733193075 2078366405 AGE seq=17 fix_age_ms=5497 fixes=2 cellcb_age_ms=1998 cellcbs=9 fb_fg=1 importance=125 transport=CELL
+1796733193076 2078366406 CELLCB n=19 reg_ts_age_ms=28
+1796733193078 2078366409 REQ seq=17 lat_ms=53 n=19 reg_ts_age_ms=30
+1796733194093 2078367423 AGE seq=18 fix_age_ms=6533 fixes=2 cellcb_age_ms=1015 cellcbs=10 fb_fg=1 importance=125 transport=CELL
+1796733194094 2078367424 REQ seq=18 lat_ms=18 n=19 reg_ts_age_ms=1046
+1796733195110 2078368440 AGE seq=19 fix_age_ms=7546 fixes=2 cellcb_age_ms=2028 cellcbs=10 fb_fg=1 importance=125 transport=CELL
+1796733195124 2078368455 CELLCB n=14 reg_ts_age_ms=10
+1796733195128 2078368458 REQ seq=19 lat_ms=34 n=14 reg_ts_age_ms=14
+1796733196143 2078369473 AGE seq=20 fix_age_ms=8567 fixes=2 cellcb_age_ms=1001 cellcbs=11 fb_fg=1 importance=125 transport=CELL
+1796733196145 2078369475 REQ seq=20 lat_ms=34 n=14 reg_ts_age_ms=1031
+1796733196388 2078369718 FIX age_ms=80 acc_m=17 provider=fused
+1796733197167 2078370497 AGE seq=21 fix_age_ms=847 fixes=3 cellcb_age_ms=2030 cellcbs=11 fb_fg=1 importance=125 transport=CELL
+1796733197188 2078370518 CELLCB n=15 reg_ts_age_ms=19
+1796733197220 2078370550 REQ seq=21 lat_ms=75 n=15 reg_ts_age_ms=51
+1796733198183 2078371513 AGE seq=22 fix_age_ms=1872 fixes=3 cellcb_age_ms=991 cellcbs=12 fb_fg=1 importance=125 transport=CELL
+1796733198184 2078371515 REQ seq=22 lat_ms=15 n=15 reg_ts_age_ms=1015
+1796733199202 2078372532 AGE seq=23 fix_age_ms=2893 fixes=3 cellcb_age_ms=2012 cellcbs=12 fb_fg=1 importance=125 transport=CELL
+1796733199219 2078372549 CELLCB n=15 reg_ts_age_ms=13
+1796733199223 2078372553 REQ seq=23 lat_ms=38 n=15 reg_ts_age_ms=16
+1796733200231 2078373561 AGE seq=24 fix_age_ms=3922 fixes=3 cellcb_age_ms=1010 cellcbs=13 fb_fg=1 importance=125 transport=CELL
+1796733200232 2078373562 REQ seq=24 lat_ms=24 n=15 reg_ts_age_ms=1026
+1796733201241 2078374571 AGE seq=25 fix_age_ms=4932 fixes=3 cellcb_age_ms=2020 cellcbs=13 fb_fg=1 importance=125 transport=CELL
+1796733201258 2078374588 CELLCB n=15 reg_ts_age_ms=9
+1796733201259 2078374589 REQ seq=25 lat_ms=26 n=15 reg_ts_age_ms=10
+1796733202250 2078375580 AGE seq=26 fix_age_ms=5940 fixes=3 cellcb_age_ms=989 cellcbs=14 fb_fg=1 importance=125 transport=CELL
+1796733202251 2078375582 REQ seq=26 lat_ms=9 n=15 reg_ts_age_ms=1002
+1796733203266 2078376597 AGE seq=27 fix_age_ms=6953 fixes=3 cellcb_age_ms=2002 cellcbs=14 fb_fg=1 importance=125 transport=CELL
+1796733203291 2078376622 CELLCB n=15 reg_ts_age_ms=17
+1796733203293 2078376623 REQ seq=27 lat_ms=41 n=15 reg_ts_age_ms=19
+1796733204290 2078377620 AGE seq=28 fix_age_ms=7977 fixes=3 cellcb_age_ms=993 cellcbs=15 fb_fg=1 importance=125 transport=CELL
+1796733204292 2078377622 REQ seq=28 lat_ms=24 n=15 reg_ts_age_ms=1018
+1796733204544 2078377874 FIX age_ms=79 acc_m=13 provider=fused
+1796733205302 2078378632 AGE seq=29 fix_age_ms=835 fixes=4 cellcb_age_ms=2009 cellcbs=15 fb_fg=1 importance=125 transport=CELL
+1796733205322 2078378652 CELLCB n=17 reg_ts_age_ms=12
+1796733205327 2078378658 REQ seq=29 lat_ms=35 n=17 reg_ts_age_ms=17
+1796733206314 2078379644 AGE seq=30 fix_age_ms=1845 fixes=4 cellcb_age_ms=988 cellcbs=16 fb_fg=1 importance=125 transport=CELL
+1796733206315 2078379645 REQ seq=30 lat_ms=11 n=17 reg_ts_age_ms=1005
+1796733207331 2078380661 AGE seq=31 fix_age_ms=2861 fixes=4 cellcb_age_ms=2004 cellcbs=16 fb_fg=1 importance=125 transport=CELL
+1796733207351 2078380681 CELLCB n=15 reg_ts_age_ms=13
+1796733207354 2078380684 REQ seq=31 lat_ms=37 n=15 reg_ts_age_ms=16
+1796733208348 2078381678 AGE seq=32 fix_age_ms=3876 fixes=4 cellcb_age_ms=990 cellcbs=17 fb_fg=1 importance=125 transport=CELL
+1796733208350 2078381680 REQ seq=32 lat_ms=18 n=15 reg_ts_age_ms=1012
+1796733209361 2078382692 AGE seq=33 fix_age_ms=4893 fixes=4 cellcb_age_ms=2007 cellcbs=17 fb_fg=1 importance=125 transport=CELL
+1796733209374 2078382704 CELLCB n=15 reg_ts_age_ms=9
+1796733209376 2078382706 REQ seq=33 lat_ms=25 n=15 reg_ts_age_ms=11
+1796733210373 2078383703 AGE seq=34 fix_age_ms=5904 fixes=4 cellcb_age_ms=995 cellcbs=18 fb_fg=1 importance=125 transport=CELL
+1796733210374 2078383705 REQ seq=34 lat_ms=11 n=15 reg_ts_age_ms=1009
+1796733211382 2078384712 AGE seq=35 fix_age_ms=6915 fixes=4 cellcb_age_ms=2006 cellcbs=18 fb_fg=1 importance=125 transport=CELL
+1796733211399 2078384730 CELLCB n=14 reg_ts_age_ms=8
+1796733211401 2078384731 REQ seq=35 lat_ms=26 n=14 reg_ts_age_ms=10
+1796733212391 2078385721 AGE seq=36 fix_age_ms=7924 fixes=4 cellcb_age_ms=990 cellcbs=19 fb_fg=1 importance=125 transport=CELL
+1796733212397 2078385727 REQ seq=36 lat_ms=14 n=14 reg_ts_age_ms=1006
+1796733212964 2078386294 FIX age_ms=105 acc_m=11 provider=fused
+1796733213404 2078386735 AGE seq=37 fix_age_ms=542 fixes=5 cellcb_age_ms=2002 cellcbs=19 fb_fg=1 importance=125 transport=CELL
+1796733213414 2078386744 CELLCB n=14 reg_ts_age_ms=9
+1796733213415 2078386745 REQ seq=37 lat_ms=22 n=14 reg_ts_age_ms=10
+1796733214425 2078387755 AGE seq=38 fix_age_ms=1562 fixes=5 cellcb_age_ms=1007 cellcbs=20 fb_fg=1 importance=125 transport=CELL
+1796733214426 2078387756 REQ seq=38 lat_ms=12 n=14 reg_ts_age_ms=1021
+1796733215438 2078388769 AGE seq=39 fix_age_ms=2576 fixes=5 cellcb_age_ms=2021 cellcbs=20 fb_fg=1 importance=125 transport=CELL
+1796733215456 2078388787 CELLCB n=12 reg_ts_age_ms=11
+1796733215462 2078388792 REQ seq=39 lat_ms=34 n=12 reg_ts_age_ms=16
+1796733216452 2078389783 AGE seq=40 fix_age_ms=3591 fixes=5 cellcb_age_ms=994 cellcbs=21 fb_fg=1 importance=125 transport=CELL
+1796733216454 2078389784 REQ seq=40 lat_ms=14 n=12 reg_ts_age_ms=1009
+1796733217475 2078390806 AGE seq=41 fix_age_ms=4612 fixes=5 cellcb_age_ms=2015 cellcbs=21 fb_fg=1 importance=125 transport=CELL
+1796733217498 2078390828 CELLCB n=15 reg_ts_age_ms=21
+1796733217499 2078390830 REQ seq=41 lat_ms=45 n=15 reg_ts_age_ms=22
+1796733218488 2078391819 AGE seq=42 fix_age_ms=5628 fixes=5 cellcb_age_ms=989 cellcbs=22 fb_fg=1 importance=125 transport=CELL
+1796733218495 2078391825 REQ seq=42 lat_ms=14 n=15 reg_ts_age_ms=1017
+1796733219497 2078392827 AGE seq=43 fix_age_ms=6636 fixes=5 cellcb_age_ms=1997 cellcbs=22 fb_fg=1 importance=125 transport=CELL
+1796733219512 2078392842 CELLCB n=15 reg_ts_age_ms=6
+1796733219513 2078392844 REQ seq=43 lat_ms=23 n=15 reg_ts_age_ms=7
+1796733220506 2078393836 AGE seq=44 fix_age_ms=7644 fixes=5 cellcb_age_ms=991 cellcbs=23 fb_fg=1 importance=125 transport=CELL
+1796733220508 2078393838 REQ seq=44 lat_ms=10 n=15 reg_ts_age_ms=1002
+1796733221527 2078394857 AGE seq=45 fix_age_ms=8667 fixes=5 cellcb_age_ms=2014 cellcbs=23 fb_fg=1 importance=125 transport=CELL
+1796733221542 2078394873 REQ seq=45 lat_ms=30 n=14 reg_ts_age_ms=9
+1796733221544 2078394874 CELLCB n=14 reg_ts_age_ms=11
+1796733221580 2078394911 FIX age_ms=90 acc_m=10 provider=fused
+1796733222539 2078395869 AGE seq=46 fix_age_ms=1046 fixes=6 cellcb_age_ms=992 cellcbs=24 fb_fg=1 importance=125 transport=CELL
+1796733222540 2078395870 REQ seq=46 lat_ms=12 n=14 reg_ts_age_ms=1007
+1796733223551 2078396881 AGE seq=47 fix_age_ms=2057 fixes=6 cellcb_age_ms=2003 cellcbs=24 fb_fg=1 importance=125 transport=CELL
+1796733223580 2078396910 REQ seq=47 lat_ms=40 n=16 reg_ts_age_ms=17
+1796733223582 2078396913 CELLCB n=16 reg_ts_age_ms=19
+1796733224567 2078397897 AGE seq=48 fix_age_ms=3072 fixes=6 cellcb_age_ms=980 cellcbs=25 fb_fg=1 importance=125 transport=CELL
+1796733224569 2078397899 REQ seq=48 lat_ms=16 n=16 reg_ts_age_ms=1006
+1796733225595 2078398925 AGE seq=49 fix_age_ms=4098 fixes=6 cellcb_age_ms=2006 cellcbs=25 fb_fg=1 importance=125 transport=CELL
+1796733225618 2078398948 CELLCB n=16 reg_ts_age_ms=19
+1796733225620 2078398950 REQ seq=49 lat_ms=50 n=16 reg_ts_age_ms=22
+1796733226614 2078399945 AGE seq=50 fix_age_ms=5117 fixes=6 cellcb_age_ms=990 cellcbs=26 fb_fg=1 importance=125 transport=CELL
+1796733226616 2078399947 REQ seq=50 lat_ms=19 n=16 reg_ts_age_ms=1018
+1796733227504 2078400835 CELLCB n=14 reg_ts_age_ms=9
+1796733227632 2078400962 AGE seq=51 fix_age_ms=6140 fixes=6 cellcb_age_ms=126 cellcbs=27 fb_fg=1 importance=125 transport=CELL
+1796733227662 2078400992 CELLCB n=14 reg_ts_age_ms=11
+1796733227664 2078400994 REQ seq=51 lat_ms=48 n=14 reg_ts_age_ms=13
+1796733228651 2078401982 AGE seq=52 fix_age_ms=7157 fixes=6 cellcb_age_ms=985 cellcbs=28 fb_fg=1 importance=125 transport=CELL
+1796733228653 2078401983 REQ seq=52 lat_ms=20 n=14 reg_ts_age_ms=1002
+1796733229662 2078402992 AGE seq=53 fix_age_ms=8170 fixes=6 cellcb_age_ms=1998 cellcbs=28 fb_fg=1 importance=125 transport=CELL
+1796733229700 2078403030 REQ seq=53 lat_ms=46 n=17 reg_ts_age_ms=19
+1796733229701 2078403031 CELLCB n=17 reg_ts_age_ms=21
+1796733230080 2078403411 FIX age_ms=78 acc_m=9 provider=fused
+1796733230670 2078404001 AGE seq=54 fix_age_ms=666 fixes=7 cellcb_age_ms=967 cellcbs=29 fb_fg=1 importance=125 transport=CELL
+1796733230671 2078404001 REQ seq=54 lat_ms=8 n=17 reg_ts_age_ms=991
+1796733231679 2078405009 AGE seq=55 fix_age_ms=1675 fixes=7 cellcb_age_ms=1976 cellcbs=29 fb_fg=1 importance=125 transport=CELL
+1796733231792 2078405122 CELLCB n=19 reg_ts_age_ms=7
+1796733231793 2078405124 REQ seq=55 lat_ms=121 n=19 reg_ts_age_ms=8
+1796733231811 2078405141 CELLCB n=18 reg_ts_age_ms=9
+1796733232699 2078406029 AGE seq=56 fix_age_ms=2694 fixes=7 cellcb_age_ms=885 cellcbs=31 fb_fg=1 importance=125 transport=CELL
+1796733232701 2078406031 REQ seq=56 lat_ms=21 n=18 reg_ts_age_ms=899
+1796733233714 2078407044 AGE seq=57 fix_age_ms=3707 fixes=7 cellcb_age_ms=1898 cellcbs=31 fb_fg=1 importance=125 transport=CELL
+1796733233716 2078407046 REQ seq=57 lat_ms=15 n=18 reg_ts_age_ms=1914
+1796733234674 2078408005 CELLCB n=16 reg_ts_age_ms=17
+1796733234734 2078408064 AGE seq=58 fix_age_ms=4726 fixes=7 cellcb_age_ms=54 cellcbs=32 fb_fg=1 importance=125 transport=CELL
+1796733234744 2078408074 REQ seq=58 lat_ms=27 n=16 reg_ts_age_ms=86
+1796733235755 2078409085 AGE seq=59 fix_age_ms=5745 fixes=7 cellcb_age_ms=1073 cellcbs=32 fb_fg=1 importance=125 transport=CELL
+1796733235756 2078409087 REQ seq=59 lat_ms=20 n=16 reg_ts_age_ms=1099
+1796733236776 2078410106 AGE seq=60 fix_age_ms=6769 fixes=7 cellcb_age_ms=2097 cellcbs=32 fb_fg=1 importance=125 transport=CELL
+1796733236799 2078410129 REQ seq=60 lat_ms=42 n=17 reg_ts_age_ms=17
+1796733236800 2078410130 CELLCB n=17 reg_ts_age_ms=18
+1796733237795 2078411126 AGE seq=61 fix_age_ms=7788 fixes=7 cellcb_age_ms=990 cellcbs=33 fb_fg=1 importance=125 transport=CELL
+1796733237798 2078411128 REQ seq=61 lat_ms=20 n=17 reg_ts_age_ms=1016
+1796733238389 2078411719 FIX age_ms=111 acc_m=8 provider=fused
+1796733238820 2078412150 AGE seq=62 fix_age_ms=538 fixes=8 cellcb_age_ms=2016 cellcbs=33 fb_fg=1 importance=125 transport=CELL
+1796733238842 2078412172 REQ seq=62 lat_ms=44 n=15 reg_ts_age_ms=14
+1796733238844 2078412174 CELLCB n=15 reg_ts_age_ms=16
+1796733239833 2078413163 AGE seq=63 fix_age_ms=1552 fixes=8 cellcb_age_ms=986 cellcbs=34 fb_fg=1 importance=125 transport=CELL
+1796733239835 2078413165 REQ seq=63 lat_ms=13 n=15 reg_ts_age_ms=1007
+1796733240847 2078414177 AGE seq=64 fix_age_ms=2565 fixes=8 cellcb_age_ms=1999 cellcbs=34 fb_fg=1 importance=125 transport=CELL
+1796733240863 2078414193 CELLCB n=16 reg_ts_age_ms=9
+1796733240869 2078414199 REQ seq=64 lat_ms=34 n=16 reg_ts_age_ms=16
+1796733241872 2078415202 AGE seq=65 fix_age_ms=3586 fixes=8 cellcb_age_ms=1002 cellcbs=35 fb_fg=1 importance=125 transport=CELL
+1796733241874 2078415205 REQ seq=65 lat_ms=24 n=16 reg_ts_age_ms=1021
+1796733242894 2078416224 AGE seq=66 fix_age_ms=4608 fixes=8 cellcb_age_ms=2024 cellcbs=35 fb_fg=1 importance=125 transport=CELL
+1796733242926 2078416256 CELLCB n=16 reg_ts_age_ms=20
+1796733242927 2078416258 REQ seq=66 lat_ms=52 n=16 reg_ts_age_ms=21
+1796733243916 2078417246 AGE seq=67 fix_age_ms=5634 fixes=8 cellcb_age_ms=986 cellcbs=36 fb_fg=1 importance=125 transport=CELL
+1796733243918 2078417248 REQ seq=67 lat_ms=22 n=16 reg_ts_age_ms=1012
+1796733244930 2078418260 AGE seq=68 fix_age_ms=6647 fixes=8 cellcb_age_ms=1999 cellcbs=36 fb_fg=1 importance=125 transport=CELL
+1796733244954 2078418284 CELLCB n=18 reg_ts_age_ms=14
+1796733244958 2078418289 REQ seq=68 lat_ms=39 n=18 reg_ts_age_ms=18
+1796733245940 2078419270 AGE seq=69 fix_age_ms=7661 fixes=8 cellcb_age_ms=985 cellcbs=37 fb_fg=1 importance=125 transport=CELL
+1796733245942 2078419272 REQ seq=69 lat_ms=10 n=18 reg_ts_age_ms=1002
+1796733246865 2078420196 FIX age_ms=74 acc_m=7 provider=fused
+1796733246951 2078420281 AGE seq=70 fix_age_ms=156 fixes=9 cellcb_age_ms=1993 cellcbs=37 fb_fg=1 importance=125 transport=CELL
+1796733246968 2078420298 CELLCB n=17 reg_ts_age_ms=11
+1796733246969 2078420300 REQ seq=70 lat_ms=27 n=17 reg_ts_age_ms=12
+1796733247970 2078421300 AGE seq=71 fix_age_ms=1177 fixes=9 cellcb_age_ms=1000 cellcbs=38 fb_fg=1 importance=125 transport=CELL
+1796733247971 2078421301 REQ seq=71 lat_ms=19 n=17 reg_ts_age_ms=1014
+1796733248983 2078422313 AGE seq=72 fix_age_ms=2190 fixes=9 cellcb_age_ms=2013 cellcbs=38 fb_fg=1 importance=125 transport=CELL
+1796733249007 2078422337 CELLCB n=16 reg_ts_age_ms=15
+1796733249008 2078422338 REQ seq=72 lat_ms=36 n=16 reg_ts_age_ms=16
+1796733249999 2078423330 AGE seq=73 fix_age_ms=3205 fixes=9 cellcb_age_ms=989 cellcbs=39 fb_fg=1 importance=125 transport=CELL
+1796733250001 2078423332 REQ seq=73 lat_ms=16 n=16 reg_ts_age_ms=1009
+1796733251012 2078424343 AGE seq=74 fix_age_ms=4218 fixes=9 cellcb_age_ms=2002 cellcbs=39 fb_fg=1 importance=125 transport=CELL
+1796733251040 2078424370 CELLCB n=17 reg_ts_age_ms=15
+1796733251041 2078424372 REQ seq=74 lat_ms=39 n=17 reg_ts_age_ms=16
+1796733252028 2078425358 AGE seq=75 fix_age_ms=5233 fixes=9 cellcb_age_ms=984 cellcbs=40 fb_fg=1 importance=125 transport=CELL
+1796733252030 2078425360 REQ seq=75 lat_ms=15 n=17 reg_ts_age_ms=1005
+1796733253048 2078426378 AGE seq=76 fix_age_ms=6251 fixes=9 cellcb_age_ms=2002 cellcbs=40 fb_fg=1 importance=125 transport=CELL
+1796733253087 2078426417 CELLCB n=17 reg_ts_age_ms=16
+1796733253095 2078426426 REQ seq=76 lat_ms=65 n=17 reg_ts_age_ms=24
+1796733254063 2078427393 AGE seq=77 fix_age_ms=7269 fixes=9 cellcb_age_ms=973 cellcbs=41 fb_fg=1 importance=125 transport=CELL
+1796733254066 2078427396 REQ seq=77 lat_ms=16 n=17 reg_ts_age_ms=995
+1796733255072 2078428402 AGE seq=78 fix_age_ms=8279 fixes=9 cellcb_age_ms=1983 cellcbs=41 fb_fg=1 importance=125 transport=CELL
+1796733255088 2078428419 CELLCB n=16 reg_ts_age_ms=9
+1796733255091 2078428421 REQ seq=78 lat_ms=27 n=16 reg_ts_age_ms=12
+1796733255519 2078428849 FIX age_ms=97 acc_m=7 provider=fused
+1796733256094 2078429425 AGE seq=79 fix_age_ms=667 fixes=10 cellcb_age_ms=1001 cellcbs=42 fb_fg=1 importance=125 transport=CELL
+1796733256096 2078429426 REQ seq=79 lat_ms=22 n=16 reg_ts_age_ms=1017
+1796733257114 2078430444 AGE seq=80 fix_age_ms=1688 fixes=10 cellcb_age_ms=2022 cellcbs=42 fb_fg=1 importance=125 transport=CELL
+1796733257127 2078430458 CELLCB n=17 reg_ts_age_ms=9
+1796733257131 2078430461 REQ seq=80 lat_ms=34 n=17 reg_ts_age_ms=12
+1796733258128 2078431458 AGE seq=81 fix_age_ms=2701 fixes=10 cellcb_age_ms=996 cellcbs=43 fb_fg=1 importance=125 transport=CELL
+1796733258129 2078431460 REQ seq=81 lat_ms=14 n=17 reg_ts_age_ms=1011
+1796733259144 2078432474 AGE seq=82 fix_age_ms=3718 fixes=10 cellcb_age_ms=2013 cellcbs=43 fb_fg=1 importance=125 transport=CELL
+1796733259156 2078432486 CELLCB n=16 reg_ts_age_ms=9
+1796733259158 2078432488 REQ seq=82 lat_ms=28 n=16 reg_ts_age_ms=11
+1796733260158 2078433488 AGE seq=83 fix_age_ms=4732 fixes=10 cellcb_age_ms=998 cellcbs=44 fb_fg=1 importance=125 transport=CELL
+1796733260161 2078433491 REQ seq=83 lat_ms=14 n=16 reg_ts_age_ms=1013
+1796733261170 2078434500 AGE seq=84 fix_age_ms=5744 fixes=10 cellcb_age_ms=2010 cellcbs=44 fb_fg=1 importance=125 transport=CELL
+1796733261193 2078434524 REQ seq=84 lat_ms=32 n=15 reg_ts_age_ms=11
+1796733261195 2078434525 CELLCB n=15 reg_ts_age_ms=13
+1796733262180 2078435510 AGE seq=85 fix_age_ms=6753 fixes=10 cellcb_age_ms=980 cellcbs=45 fb_fg=1 importance=125 transport=CELL
+1796733262180 2078435511 REQ seq=85 lat_ms=9 n=15 reg_ts_age_ms=998
+1796733263194 2078436524 AGE seq=86 fix_age_ms=7768 fixes=10 cellcb_age_ms=1995 cellcbs=45 fb_fg=1 importance=125 transport=CELL
+1796733263227 2078436558 CELLCB n=18 reg_ts_age_ms=13
+1796733263230 2078436560 REQ seq=86 lat_ms=48 n=18 reg_ts_age_ms=16
+1796733264022 2078437352 FIX age_ms=88 acc_m=7 provider=fused
+1796733264209 2078437539 AGE seq=87 fix_age_ms=269 fixes=11 cellcb_age_ms=976 cellcbs=46 fb_fg=1 importance=125 transport=CELL
+1796733264211 2078437541 REQ seq=87 lat_ms=15 n=18 reg_ts_age_ms=997
+1796733265226 2078438557 AGE seq=88 fix_age_ms=1286 fixes=11 cellcb_age_ms=1993 cellcbs=46 fb_fg=1 importance=125 transport=CELL
+1796733265250 2078438580 CELLCB n=19 reg_ts_age_ms=14
+1796733265252 2078438582 REQ seq=88 lat_ms=41 n=19 reg_ts_age_ms=16
+1796733266242 2078439572 AGE seq=89 fix_age_ms=2304 fixes=11 cellcb_age_ms=988 cellcbs=47 fb_fg=1 importance=125 transport=CELL
+1796733266244 2078439574 REQ seq=89 lat_ms=14 n=19 reg_ts_age_ms=1007
+1796733267256 2078440586 AGE seq=90 fix_age_ms=3318 fixes=11 cellcb_age_ms=2002 cellcbs=47 fb_fg=1 importance=125 transport=CELL
+1796733267278 2078440608 CELLCB n=15 reg_ts_age_ms=15
+1796733267280 2078440611 REQ seq=90 lat_ms=36 n=15 reg_ts_age_ms=17
+1796733268275 2078441605 AGE seq=91 fix_age_ms=4337 fixes=11 cellcb_age_ms=993 cellcbs=48 fb_fg=1 importance=125 transport=CELL
+1796733268277 2078441607 REQ seq=91 lat_ms=19 n=15 reg_ts_age_ms=1014
+1796733269295 2078442625 AGE seq=92 fix_age_ms=5353 fixes=11 cellcb_age_ms=2009 cellcbs=48 fb_fg=1 importance=125 transport=CELL
+1796733269308 2078442638 CELLCB n=15 reg_ts_age_ms=9
+1796733269310 2078442640 REQ seq=92 lat_ms=32 n=15 reg_ts_age_ms=10
+1796733270308 2078443638 AGE seq=93 fix_age_ms=6370 fixes=11 cellcb_age_ms=996 cellcbs=49 fb_fg=1 importance=125 transport=CELL
+1796733270310 2078443640 REQ seq=93 lat_ms=14 n=15 reg_ts_age_ms=1011
+1796733271326 2078444657 AGE seq=94 fix_age_ms=7390 fixes=11 cellcb_age_ms=2016 cellcbs=49 fb_fg=1 importance=125 transport=CELL
+1796733271349 2078444680 CELLCB n=17 reg_ts_age_ms=15
+1796733271352 2078444683 REQ seq=94 lat_ms=42 n=17 reg_ts_age_ms=18
+1796733272339 2078445670 AGE seq=95 fix_age_ms=8402 fixes=11 cellcb_age_ms=987 cellcbs=50 fb_fg=1 importance=125 transport=CELL
+1796733272341 2078445671 REQ seq=95 lat_ms=13 n=17 reg_ts_age_ms=1007
+1796733272544 2078445875 FIX age_ms=97 acc_m=6 provider=fused
+1796733273356 2078446686 AGE seq=96 fix_age_ms=905 fixes=12 cellcb_age_ms=2003 cellcbs=50 fb_fg=1 importance=125 transport=CELL
+1796733273377 2078446707 REQ seq=96 lat_ms=36 n=16 reg_ts_age_ms=14
+1796733273378 2078446708 CELLCB n=16 reg_ts_age_ms=15
+1796733274378 2078447708 AGE seq=97 fix_age_ms=1922 fixes=12 cellcb_age_ms=991 cellcbs=51 fb_fg=1 importance=125 transport=CELL
+1796733274382 2078447712 REQ seq=97 lat_ms=24 n=16 reg_ts_age_ms=1019
+1796733275392 2078448723 AGE seq=98 fix_age_ms=2942 fixes=12 cellcb_age_ms=2011 cellcbs=51 fb_fg=1 importance=125 transport=CELL
+1796733275422 2078448752 CELLCB n=15 reg_ts_age_ms=16
+1796733275424 2078448754 REQ seq=98 lat_ms=44 n=15 reg_ts_age_ms=18
+1796733276413 2078449744 AGE seq=99 fix_age_ms=3963 fixes=12 cellcb_age_ms=988 cellcbs=52 fb_fg=1 importance=125 transport=CELL
+1796733276416 2078449746 REQ seq=99 lat_ms=21 n=15 reg_ts_age_ms=1010
+1796733277426 2078450756 AGE seq=100 fix_age_ms=4976 fixes=12 cellcb_age_ms=2001 cellcbs=52 fb_fg=1 importance=125 transport=CELL
+1796733277442 2078450773 CELLCB n=14 reg_ts_age_ms=10
+1796733277445 2078450775 REQ seq=100 lat_ms=29 n=14 reg_ts_age_ms=13
+1796733278436 2078451766 AGE seq=101 fix_age_ms=5988 fixes=12 cellcb_age_ms=993 cellcbs=53 fb_fg=1 importance=125 transport=CELL
+1796733278439 2078451769 REQ seq=101 lat_ms=12 n=14 reg_ts_age_ms=1007
+1796733279448 2078452778 AGE seq=102 fix_age_ms=6998 fixes=12 cellcb_age_ms=2003 cellcbs=53 fb_fg=1 importance=125 transport=CELL
+1796733279464 2078452795 CELLCB n=14 reg_ts_age_ms=9
+1796733279467 2078452797 REQ seq=102 lat_ms=28 n=14 reg_ts_age_ms=12
+1796733280457 2078453788 AGE seq=103 fix_age_ms=8009 fixes=12 cellcb_age_ms=992 cellcbs=54 fb_fg=1 importance=125 transport=CELL
+1796733280458 2078453788 REQ seq=103 lat_ms=9 n=14 reg_ts_age_ms=1003
+1796733281077 2078454407 FIX age_ms=117 acc_m=6 provider=fused
+1796733281471 2078454801 AGE seq=104 fix_age_ms=509 fixes=13 cellcb_age_ms=2005 cellcbs=54 fb_fg=1 importance=125 transport=CELL
+1796733281506 2078454836 CELLCB n=14 reg_ts_age_ms=14
+1796733281511 2078454842 REQ seq=104 lat_ms=49 n=14 reg_ts_age_ms=19
+1796733282479 2078455809 AGE seq=105 fix_age_ms=1516 fixes=13 cellcb_age_ms=970 cellcbs=55 fb_fg=1 importance=125 transport=CELL
+1796733282480 2078455810 REQ seq=105 lat_ms=8 n=14 reg_ts_age_ms=988
+1796733283493 2078456823 AGE seq=106 fix_age_ms=2529 fixes=13 cellcb_age_ms=1983 cellcbs=55 fb_fg=1 importance=125 transport=CELL
+1796733283528 2078456858 CELLCB n=17 reg_ts_age_ms=19
+1796733283529 2078456859 REQ seq=106 lat_ms=48 n=17 reg_ts_age_ms=20
+1796733284515 2078457845 AGE seq=107 fix_age_ms=3548 fixes=13 cellcb_age_ms=980 cellcbs=56 fb_fg=1 importance=125 transport=CELL
+1796733284516 2078457846 REQ seq=107 lat_ms=20 n=17 reg_ts_age_ms=1007
+1796733285537 2078458867 AGE seq=108 fix_age_ms=4573 fixes=13 cellcb_age_ms=2005 cellcbs=56 fb_fg=1 importance=125 transport=CELL
+1796733285551 2078458881 CELLCB n=15 reg_ts_age_ms=11
+1796733285552 2078458883 REQ seq=108 lat_ms=34 n=15 reg_ts_age_ms=12
+1796733286550 2078459880 AGE seq=109 fix_age_ms=5587 fixes=13 cellcb_age_ms=996 cellcbs=57 fb_fg=1 importance=125 transport=CELL
+1796733286551 2078459881 REQ seq=109 lat_ms=12 n=15 reg_ts_age_ms=1011
+1796733287569 2078460899 AGE seq=110 fix_age_ms=6603 fixes=13 cellcb_age_ms=2012 cellcbs=57 fb_fg=1 importance=125 transport=CELL
+1796733287597 2078460927 CELLCB n=15 reg_ts_age_ms=16
+1796733287600 2078460930 REQ seq=110 lat_ms=49 n=15 reg_ts_age_ms=19
+1796733288587 2078461918 AGE seq=111 fix_age_ms=7624 fixes=13 cellcb_age_ms=987 cellcbs=58 fb_fg=1 importance=125 transport=CELL
+1796733288589 2078461919 REQ seq=111 lat_ms=18 n=15 reg_ts_age_ms=1008
+1796733289581 2078462911 FIX age_ms=109 acc_m=6 provider=fused
+1796733289605 2078462936 AGE seq=112 fix_age_ms=127 fixes=14 cellcb_age_ms=2002 cellcbs=58 fb_fg=1 importance=125 transport=CELL
+1796733289670 2078463000 CELLCB n=17 reg_ts_age_ms=55
+1796733289671 2078463001 REQ seq=112 lat_ms=82 n=17 reg_ts_age_ms=56
+1796733290624 2078463954 AGE seq=113 fix_age_ms=1148 fixes=14 cellcb_age_ms=950 cellcbs=59 fb_fg=1 importance=125 transport=CELL
+1796733290626 2078463956 REQ seq=113 lat_ms=18 n=17 reg_ts_age_ms=1011
+1796733291637 2078464967 AGE seq=114 fix_age_ms=2160 fixes=14 cellcb_age_ms=1962 cellcbs=59 fb_fg=1 importance=125 transport=CELL
+1796733291659 2078464989 CELLCB n=17 reg_ts_age_ms=10
+1796733291661 2078464991 REQ seq=114 lat_ms=35 n=17 reg_ts_age_ms=12
+1796733292660 2078465990 AGE seq=115 fix_age_ms=3182 fixes=14 cellcb_age_ms=995 cellcbs=60 fb_fg=1 importance=125 transport=CELL
+1796733292665 2078465996 REQ seq=115 lat_ms=22 n=17 reg_ts_age_ms=1016
+1796733293676 2078467007 AGE seq=116 fix_age_ms=4201 fixes=14 cellcb_age_ms=2014 cellcbs=60 fb_fg=1 importance=125 transport=CELL
+1796733293700 2078467030 CELLCB n=15 reg_ts_age_ms=14
+1796733293702 2078467032 REQ seq=116 lat_ms=39 n=15 reg_ts_age_ms=16
+1796733294699 2078468029 AGE seq=117 fix_age_ms=5222 fixes=14 cellcb_age_ms=994 cellcbs=61 fb_fg=1 importance=125 transport=CELL
+1796733294701 2078468031 REQ seq=117 lat_ms=23 n=15 reg_ts_age_ms=1015
+1796733295715 2078469046 AGE seq=118 fix_age_ms=6239 fixes=14 cellcb_age_ms=2011 cellcbs=61 fb_fg=1 importance=125 transport=CELL
+1796733295741 2078469071 CELLCB n=16 reg_ts_age_ms=15
+1796733295744 2078469074 REQ seq=118 lat_ms=43 n=16 reg_ts_age_ms=18
+1796733296725 2078470055 AGE seq=119 fix_age_ms=7251 fixes=14 cellcb_age_ms=982 cellcbs=62 fb_fg=1 importance=125 transport=CELL
+1796733296726 2078470056 REQ seq=119 lat_ms=9 n=16 reg_ts_age_ms=1000
+1796733297733 2078471063 AGE seq=120 fix_age_ms=8259 fixes=14 cellcb_age_ms=1990 cellcbs=62 fb_fg=1 importance=125 transport=CELL
+1796733297753 2078471083 CELLCB n=18 reg_ts_age_ms=9
+1796733297754 2078471084 REQ seq=120 lat_ms=28 n=18 reg_ts_age_ms=11
+1796733298312 2078471643 FIX age_ms=83 acc_m=6 provider=fused
+1796733298741 2078472071 AGE seq=121 fix_age_ms=511 fixes=15 cellcb_age_ms=988 cellcbs=63 fb_fg=1 importance=125 transport=CELL
+1796733298742 2078472073 REQ seq=121 lat_ms=7 n=18 reg_ts_age_ms=999
+1796733299749 2078473079 AGE seq=122 fix_age_ms=1518 fixes=15 cellcb_age_ms=1995 cellcbs=63 fb_fg=1 importance=125 transport=CELL
+1796733299764 2078473094 CELLCB n=20 reg_ts_age_ms=8
+1796733299765 2078473096 REQ seq=122 lat_ms=23 n=20 reg_ts_age_ms=9
+1796733300755 2078474085 AGE seq=123 fix_age_ms=2525 fixes=15 cellcb_age_ms=990 cellcbs=64 fb_fg=1 importance=125 transport=CELL
+1796733300759 2078474089 REQ seq=123 lat_ms=8 n=20 reg_ts_age_ms=1002
+1796733301774 2078475104 AGE seq=124 fix_age_ms=3540 fixes=15 cellcb_age_ms=2005 cellcbs=64 fb_fg=1 importance=125 transport=CELL
+1796733301808 2078475139 REQ seq=124 lat_ms=51 n=19 reg_ts_age_ms=21
+1796733301810 2078475140 CELLCB n=19 reg_ts_age_ms=23
+1796733302792 2078476122 AGE seq=125 fix_age_ms=4559 fixes=15 cellcb_age_ms=978 cellcbs=65 fb_fg=1 importance=125 transport=CELL
+1796733302796 2078476126 REQ seq=125 lat_ms=18 n=19 reg_ts_age_ms=1007
+1796733303814 2078477144 AGE seq=126 fix_age_ms=5578 fixes=15 cellcb_age_ms=1997 cellcbs=65 fb_fg=1 importance=125 transport=CELL
+1796733303840 2078477170 REQ seq=126 lat_ms=46 n=20 reg_ts_age_ms=17
+1796733303842 2078477172 CELLCB n=20 reg_ts_age_ms=19
+1796733304825 2078478156 AGE seq=127 fix_age_ms=6594 fixes=15 cellcb_age_ms=981 cellcbs=66 fb_fg=1 importance=125 transport=CELL
+1796733304827 2078478157 REQ seq=127 lat_ms=11 n=20 reg_ts_age_ms=1004
+1796733305842 2078479173 AGE seq=128 fix_age_ms=7609 fixes=15 cellcb_age_ms=1996 cellcbs=66 fb_fg=1 importance=125 transport=CELL
+1796733305882 2078479212 CELLCB n=19 reg_ts_age_ms=24
+1796733305887 2078479218 REQ seq=128 lat_ms=59 n=19 reg_ts_age_ms=29
+1796733306384 2078479714 CELLCB n=19 reg_ts_age_ms=16
+1796733306559 2078479889 FIX age_ms=61 acc_m=6 provider=fused
+1796733306865 2078480196 AGE seq=129 fix_age_ms=358 fixes=16 cellcb_age_ms=472 cellcbs=68 fb_fg=1 importance=125 transport=CELL
+1796733306872 2078480202 REQ seq=129 lat_ms=27 n=19 reg_ts_age_ms=504
+1796733307883 2078481213 AGE seq=130 fix_age_ms=1380 fixes=16 cellcb_age_ms=1494 cellcbs=68 fb_fg=1 importance=125 transport=CELL
+1796733307903 2078481233 CELLCB n=15 reg_ts_age_ms=13
+1796733307904 2078481235 REQ seq=130 lat_ms=34 n=15 reg_ts_age_ms=14
+1796733308898 2078482228 AGE seq=131 fix_age_ms=2396 fixes=16 cellcb_age_ms=991 cellcbs=69 fb_fg=1 importance=125 transport=CELL
+1796733308900 2078482230 REQ seq=131 lat_ms=15 n=15 reg_ts_age_ms=1010
+1796733309914 2078483244 AGE seq=132 fix_age_ms=3414 fixes=16 cellcb_age_ms=2009 cellcbs=69 fb_fg=1 importance=125 transport=CELL
+1796733309932 2078483262 CELLCB n=17 reg_ts_age_ms=12
+1796733309934 2078483264 REQ seq=132 lat_ms=34 n=17 reg_ts_age_ms=14
+1796733310922 2078484252 AGE seq=133 fix_age_ms=4422 fixes=16 cellcb_age_ms=988 cellcbs=70 fb_fg=1 importance=125 transport=CELL
+1796733310923 2078484253 REQ seq=133 lat_ms=8 n=17 reg_ts_age_ms=1003
+1796733311930 2078485260 AGE seq=134 fix_age_ms=5430 fixes=16 cellcb_age_ms=1996 cellcbs=70 fb_fg=1 importance=125 transport=CELL
+1796733311970 2078485300 CELLCB n=17 reg_ts_age_ms=28
+1796733311974 2078485304 REQ seq=134 lat_ms=50 n=17 reg_ts_age_ms=33
+1796733312945 2078486275 AGE seq=135 fix_age_ms=6444 fixes=16 cellcb_age_ms=973 cellcbs=71 fb_fg=1 importance=125 transport=CELL
+1796733312946 2078486276 REQ seq=135 lat_ms=14 n=17 reg_ts_age_ms=1005
+1796733313960 2078487291 AGE seq=136 fix_age_ms=7456 fixes=16 cellcb_age_ms=1985 cellcbs=71 fb_fg=1 importance=125 transport=CELL
+1796733313974 2078487305 CELLCB n=15 reg_ts_age_ms=9
+1796733313982 2078487312 REQ seq=136 lat_ms=36 n=15 reg_ts_age_ms=17
+1796733314981 2078488311 AGE seq=137 fix_age_ms=8480 fixes=16 cellcb_age_ms=1004 cellcbs=72 fb_fg=1 importance=125 transport=CELL
+1796733314982 2078488312 REQ seq=137 lat_ms=20 n=15 reg_ts_age_ms=1017
+1796733315158 2078488489 FIX age_ms=147 acc_m=5 provider=fused
+1796733315994 2078489324 AGE seq=138 fix_age_ms=979 fixes=17 cellcb_age_ms=2016 cellcbs=72 fb_fg=1 importance=125 transport=CELL
+1796733316019 2078489349 CELLCB n=15 reg_ts_age_ms=16
+1796733316022 2078489352 REQ seq=138 lat_ms=39 n=15 reg_ts_age_ms=19
+1796733317007 2078490337 AGE seq=139 fix_age_ms=1993 fixes=17 cellcb_age_ms=985 cellcbs=73 fb_fg=1 importance=125 transport=CELL
+1796733317008 2078490338 REQ seq=139 lat_ms=12 n=15 reg_ts_age_ms=1005
+1796733318024 2078491354 AGE seq=140 fix_age_ms=3004 fixes=17 cellcb_age_ms=1996 cellcbs=73 fb_fg=1 importance=125 transport=CELL
+1796733318042 2078491372 CELLCB n=13 reg_ts_age_ms=13
+1796733318043 2078491373 REQ seq=140 lat_ms=34 n=13 reg_ts_age_ms=15
+1796733319040 2078492371 AGE seq=141 fix_age_ms=4026 fixes=17 cellcb_age_ms=996 cellcbs=74 fb_fg=1 importance=125 transport=CELL
+1796733319042 2078492372 REQ seq=141 lat_ms=16 n=13 reg_ts_age_ms=1014
+1796733320053 2078493383 AGE seq=142 fix_age_ms=5040 fixes=17 cellcb_age_ms=2010 cellcbs=74 fb_fg=1 importance=125 transport=CELL
+1796733320077 2078493409 REQ seq=142 lat_ms=34 n=16 reg_ts_age_ms=13
+1796733320080 2078493410 CELLCB n=16 reg_ts_age_ms=17
+1796733321069 2078494400 AGE seq=143 fix_age_ms=6055 fixes=17 cellcb_age_ms=986 cellcbs=75 fb_fg=1 importance=125 transport=CELL
+1796733321071 2078494401 REQ seq=143 lat_ms=16 n=16 reg_ts_age_ms=1008
+1796733322088 2078495418 AGE seq=144 fix_age_ms=7067 fixes=17 cellcb_age_ms=1998 cellcbs=75 fb_fg=1 importance=125 transport=CELL
+1796733322107 2078495438 CELLCB n=13 reg_ts_age_ms=13
+1796733322118 2078495448 REQ seq=144 lat_ms=47 n=13 reg_ts_age_ms=24
+1796733323101 2078496432 AGE seq=145 fix_age_ms=8087 fixes=17 cellcb_age_ms=991 cellcbs=76 fb_fg=1 importance=125 transport=CELL
+1796733323103 2078496434 REQ seq=145 lat_ms=13 n=13 reg_ts_age_ms=1009
+1796733323593 2078496923 FIX age_ms=69 acc_m=5 provider=fused
+1796733324129 2078497459 AGE seq=146 fix_age_ms=599 fixes=18 cellcb_age_ms=2016 cellcbs=76 fb_fg=1 importance=125 transport=CELL
+1796733324150 2078497480 CELLCB n=15 reg_ts_age_ms=11
+1796733324151 2078497482 REQ seq=146 lat_ms=45 n=15 reg_ts_age_ms=12
+1796733325140 2078498470 AGE seq=147 fix_age_ms=1612 fixes=18 cellcb_age_ms=986 cellcbs=77 fb_fg=1 importance=125 transport=CELL
+1796733325141 2078498471 REQ seq=147 lat_ms=11 n=15 reg_ts_age_ms=1002
+1796733326155 2078499485 AGE seq=148 fix_age_ms=2627 fixes=18 cellcb_age_ms=2001 cellcbs=77 fb_fg=1 importance=125 transport=CELL
+1796733326193 2078499523 CELLCB n=15 reg_ts_age_ms=25
+1796733326202 2078499532 REQ seq=148 lat_ms=60 n=15 reg_ts_age_ms=34
+1796733327174 2078500504 AGE seq=149 fix_age_ms=3645 fixes=18 cellcb_age_ms=976 cellcbs=78 fb_fg=1 importance=125 transport=CELL
+1796733327176 2078500506 REQ seq=149 lat_ms=18 n=15 reg_ts_age_ms=1007
+1796733328195 2078501526 AGE seq=150 fix_age_ms=4664 fixes=18 cellcb_age_ms=1995 cellcbs=78 fb_fg=1 importance=125 transport=CELL
+1796733328222 2078501552 REQ seq=150 lat_ms=46 n=16 reg_ts_age_ms=17
+1796733328227 2078501558 CELLCB n=16 reg_ts_age_ms=22
+1796733329211 2078502542 AGE seq=151 fix_age_ms=5683 fixes=18 cellcb_age_ms=980 cellcbs=79 fb_fg=1 importance=125 transport=CELL
+1796733329214 2078502544 REQ seq=151 lat_ms=15 n=16 reg_ts_age_ms=1008
+1796733330237 2078503567 AGE seq=152 fix_age_ms=6708 fixes=18 cellcb_age_ms=2005 cellcbs=79 fb_fg=1 importance=125 transport=CELL
+1796733330259 2078503589 CELLCB n=15 reg_ts_age_ms=13
+1796733330261 2078503591 REQ seq=152 lat_ms=47 n=15 reg_ts_age_ms=16
+1796733331255 2078504585 AGE seq=153 fix_age_ms=7725 fixes=18 cellcb_age_ms=991 cellcbs=80 fb_fg=1 importance=125 transport=CELL
+1796733331257 2078504588 REQ seq=153 lat_ms=18 n=15 reg_ts_age_ms=1012
+1796733332056 2078505387 FIX age_ms=138 acc_m=5 provider=fused
+1796733332277 2078505607 AGE seq=154 fix_age_ms=350 fixes=19 cellcb_age_ms=2010 cellcbs=80 fb_fg=1 importance=125 transport=CELL
+1796733332308 2078505639 CELLCB n=17 reg_ts_age_ms=20
+1796733332310 2078505640 REQ seq=154 lat_ms=53 n=17 reg_ts_age_ms=22
+1796733333294 2078506624 AGE seq=155 fix_age_ms=1371 fixes=19 cellcb_age_ms=981 cellcbs=81 fb_fg=1 importance=125 transport=CELL
+1796733333295 2078506625 REQ seq=155 lat_ms=16 n=17 reg_ts_age_ms=1007
+1796733334305 2078507635 AGE seq=156 fix_age_ms=2383 fixes=19 cellcb_age_ms=1993 cellcbs=81 fb_fg=1 importance=125 transport=CELL
+1796733334331 2078507661 REQ seq=156 lat_ms=35 n=17 reg_ts_age_ms=19
+1796733334332 2078507662 CELLCB n=17 reg_ts_age_ms=21
+1796733335318 2078508648 AGE seq=157 fix_age_ms=3393 fixes=19 cellcb_age_ms=979 cellcbs=82 fb_fg=1 importance=125 transport=CELL
+1796733335320 2078508650 REQ seq=157 lat_ms=14 n=17 reg_ts_age_ms=1009
+1796733336327 2078509657 AGE seq=158 fix_age_ms=4407 fixes=19 cellcb_age_ms=1993 cellcbs=82 fb_fg=1 importance=125 transport=CELL
+1796733336348 2078509678 CELLCB n=19 reg_ts_age_ms=13
+1796733336350 2078509680 REQ seq=158 lat_ms=30 n=19 reg_ts_age_ms=15
+1796733337337 2078510667 AGE seq=159 fix_age_ms=5418 fixes=19 cellcb_age_ms=988 cellcbs=83 fb_fg=1 importance=125 transport=CELL
+1796733337338 2078510668 REQ seq=159 lat_ms=10 n=19 reg_ts_age_ms=1003
+1796733338345 2078511675 AGE seq=160 fix_age_ms=6425 fixes=19 cellcb_age_ms=1995 cellcbs=83 fb_fg=1 importance=125 transport=CELL
+1796733338359 2078511689 CELLCB n=21 reg_ts_age_ms=8
+1796733338363 2078511693 REQ seq=160 lat_ms=24 n=21 reg_ts_age_ms=12
+1796733339360 2078512690 AGE seq=161 fix_age_ms=7438 fixes=19 cellcb_age_ms=997 cellcbs=84 fb_fg=1 importance=125 transport=CELL
+1796733339361 2078512691 REQ seq=161 lat_ms=15 n=21 reg_ts_age_ms=1010
+1796733340381 2078513711 AGE seq=162 fix_age_ms=8458 fixes=19 cellcb_age_ms=2017 cellcbs=84 fb_fg=1 importance=125 transport=CELL
+1796733340415 2078513745 CELLCB n=14 reg_ts_age_ms=16
+1796733340416 2078513746 REQ seq=162 lat_ms=54 n=14 reg_ts_age_ms=18
+1796733340489 2078513819 FIX age_ms=58 acc_m=5 provider=fused
+1796733341398 2078514729 AGE seq=163 fix_age_ms=964 fixes=20 cellcb_age_ms=981 cellcbs=85 fb_fg=1 importance=125 transport=CELL
+1796733341400 2078514730 REQ seq=163 lat_ms=16 n=14 reg_ts_age_ms=1002
+1796733342417 2078515747 AGE seq=164 fix_age_ms=1981 fixes=20 cellcb_age_ms=1998 cellcbs=85 fb_fg=1 importance=125 transport=CELL
+1796733342437 2078515767 CELLCB n=16 reg_ts_age_ms=14
+1796733342447 2078515777 REQ seq=164 lat_ms=47 n=16 reg_ts_age_ms=24
+1796733343434 2078516764 AGE seq=165 fix_age_ms=2999 fixes=20 cellcb_age_ms=993 cellcbs=86 fb_fg=1 importance=125 transport=CELL
+1796733343435 2078516766 REQ seq=165 lat_ms=16 n=16 reg_ts_age_ms=1012
+1796733344447 2078517777 AGE seq=166 fix_age_ms=4013 fixes=20 cellcb_age_ms=2007 cellcbs=86 fb_fg=1 importance=125 transport=CELL
+1796733344465 2078517795 CELLCB n=17 reg_ts_age_ms=9
+1796733344466 2078517797 REQ seq=166 lat_ms=30 n=17 reg_ts_age_ms=10
+1796733345480 2078518810 AGE seq=167 fix_age_ms=5046 fixes=20 cellcb_age_ms=1012 cellcbs=87 fb_fg=1 importance=125 transport=CELL
+1796733345482 2078518812 REQ seq=167 lat_ms=32 n=17 reg_ts_age_ms=1025
+1796733346488 2078519818 AGE seq=168 fix_age_ms=6055 fixes=20 cellcb_age_ms=2021 cellcbs=87 fb_fg=1 importance=125 transport=CELL
+1796733346508 2078519838 CELLCB n=16 reg_ts_age_ms=11
+1796733346509 2078519840 REQ seq=168 lat_ms=28 n=16 reg_ts_age_ms=12
+1796733347506 2078520836 AGE seq=169 fix_age_ms=7072 fixes=20 cellcb_age_ms=995 cellcbs=88 fb_fg=1 importance=125 transport=CELL
+1796733347507 2078520838 REQ seq=169 lat_ms=18 n=16 reg_ts_age_ms=1010
+1796733348519 2078521849 AGE seq=170 fix_age_ms=8084 fixes=20 cellcb_age_ms=2007 cellcbs=88 fb_fg=1 importance=125 transport=CELL
+1796733348539 2078521870 CELLCB n=12 reg_ts_age_ms=13
+1796733348542 2078521872 REQ seq=170 lat_ms=33 n=12 reg_ts_age_ms=15
+1796733349028 2078522358 FIX age_ms=84 acc_m=5 provider=fused
+1796733349538 2078522868 AGE seq=171 fix_age_ms=591 fixes=21 cellcb_age_ms=996 cellcbs=89 fb_fg=1 importance=125 transport=CELL
+1796733349539 2078522870 REQ seq=171 lat_ms=14 n=12 reg_ts_age_ms=1013
+1796733350556 2078523886 AGE seq=172 fix_age_ms=1604 fixes=21 cellcb_age_ms=2009 cellcbs=89 fb_fg=1 importance=125 transport=CELL
+1796733350574 2078523904 CELLCB n=12 reg_ts_age_ms=15
+1796733350578 2078523908 REQ seq=172 lat_ms=38 n=12 reg_ts_age_ms=19
+1796733351570 2078524901 AGE seq=173 fix_age_ms=2622 fixes=21 cellcb_age_ms=992 cellcbs=90 fb_fg=1 importance=125 transport=CELL
+1796733351572 2078524902 REQ seq=173 lat_ms=14 n=12 reg_ts_age_ms=1013
+1796733352581 2078525911 AGE seq=174 fix_age_ms=3634 fixes=21 cellcb_age_ms=2004 cellcbs=90 fb_fg=1 importance=125 transport=CELL
+1796733352605 2078525935 CELLCB n=17 reg_ts_age_ms=11
+1796733352606 2078525936 REQ seq=174 lat_ms=34 n=17 reg_ts_age_ms=12
+1796733353589 2078526919 AGE seq=175 fix_age_ms=4642 fixes=21 cellcb_age_ms=981 cellcbs=91 fb_fg=1 importance=125 transport=CELL
+1796733353590 2078526920 REQ seq=175 lat_ms=8 n=17 reg_ts_age_ms=996
+1796733354598 2078527928 AGE seq=176 fix_age_ms=5652 fixes=21 cellcb_age_ms=1991 cellcbs=91 fb_fg=1 importance=125 transport=CELL
+1796733354618 2078527948 CELLCB n=18 reg_ts_age_ms=9
+1796733354621 2078527951 REQ seq=176 lat_ms=31 n=18 reg_ts_age_ms=12
+1796733355614 2078528944 AGE seq=177 fix_age_ms=6667 fixes=21 cellcb_age_ms=993 cellcbs=92 fb_fg=1 importance=125 transport=CELL
+1796733355615 2078528946 REQ seq=177 lat_ms=16 n=18 reg_ts_age_ms=1006
+1796733356631 2078529962 AGE seq=178 fix_age_ms=7679 fixes=21 cellcb_age_ms=2005 cellcbs=92 fb_fg=1 importance=125 transport=CELL
+1796733356647 2078529977 CELLCB n=17 reg_ts_age_ms=9
+1796733356649 2078529979 REQ seq=178 lat_ms=33 n=17 reg_ts_age_ms=11
+1796733357577 2078530908 FIX age_ms=120 acc_m=5 provider=fused
+1796733357643 2078530973 AGE seq=179 fix_age_ms=182 fixes=22 cellcb_age_ms=992 cellcbs=93 fb_fg=1 importance=125 transport=CELL
+1796733357647 2078530977 REQ seq=179 lat_ms=14 n=17 reg_ts_age_ms=1009
+1796733358680 2078532010 AGE seq=180 fix_age_ms=1219 fixes=22 cellcb_age_ms=2029 cellcbs=93 fb_fg=1 importance=125 transport=CELL
+1796733358692 2078532022 CELLCB n=16 reg_ts_age_ms=14
+1796733358695 2078532025 REQ seq=180 lat_ms=47 n=16 reg_ts_age_ms=17
+1796733359695 2078533025 AGE seq=181 fix_age_ms=2235 fixes=22 cellcb_age_ms=1000 cellcbs=94 fb_fg=1 importance=125 transport=CELL
+1796733359696 2078533026 REQ seq=181 lat_ms=12 n=16 reg_ts_age_ms=1018
+1796733360707 2078534037 AGE seq=182 fix_age_ms=3246 fixes=22 cellcb_age_ms=2011 cellcbs=94 fb_fg=1 importance=125 transport=CELL
+1796733360728 2078534059 CELLCB n=18 reg_ts_age_ms=13
+1796733360734 2078534064 REQ seq=182 lat_ms=38 n=18 reg_ts_age_ms=18
+1796733361720 2078535050 AGE seq=183 fix_age_ms=4260 fixes=22 cellcb_age_ms=988 cellcbs=95 fb_fg=1 importance=125 transport=CELL
+1796733361722 2078535052 REQ seq=183 lat_ms=14 n=18 reg_ts_age_ms=1006
+1796733362742 2078536072 AGE seq=184 fix_age_ms=5278 fixes=22 cellcb_age_ms=2006 cellcbs=95 fb_fg=1 importance=125 transport=CELL
+1796733362769 2078536099 CELLCB n=18 reg_ts_age_ms=13
+1796733362771 2078536101 REQ seq=184 lat_ms=49 n=18 reg_ts_age_ms=15
+1796733363751 2078537081 AGE seq=185 fix_age_ms=6292 fixes=22 cellcb_age_ms=980 cellcbs=96 fb_fg=1 importance=125 transport=CELL
+1796733363752 2078537082 REQ seq=185 lat_ms=8 n=18 reg_ts_age_ms=996
+1796733364760 2078538091 AGE seq=186 fix_age_ms=7302 fixes=22 cellcb_age_ms=1990 cellcbs=96 fb_fg=1 importance=125 transport=CELL
+1796733364778 2078538109 CELLCB n=17 reg_ts_age_ms=9
+1796733364780 2078538110 REQ seq=186 lat_ms=28 n=17 reg_ts_age_ms=11
+1796733365777 2078539107 AGE seq=187 fix_age_ms=8318 fixes=22 cellcb_age_ms=997 cellcbs=97 fb_fg=1 importance=125 transport=CELL
+1796733365778 2078539108 REQ seq=187 lat_ms=16 n=17 reg_ts_age_ms=1009
+1796733366051 2078539381 FIX age_ms=81 acc_m=5 provider=fused
+1796733366788 2078540118 AGE seq=188 fix_age_ms=815 fixes=23 cellcb_age_ms=2007 cellcbs=97 fb_fg=1 importance=125 transport=CELL
+1796733366806 2078540137 CELLCB n=14 reg_ts_age_ms=11
+1796733366809 2078540139 REQ seq=188 lat_ms=30 n=14 reg_ts_age_ms=14
+1796733367809 2078541139 AGE seq=189 fix_age_ms=1835 fixes=23 cellcb_age_ms=999 cellcbs=98 fb_fg=1 importance=125 transport=CELL
+1796733367810 2078541140 REQ seq=189 lat_ms=21 n=14 reg_ts_age_ms=1015
+1796733368825 2078542155 AGE seq=190 fix_age_ms=2848 fixes=23 cellcb_age_ms=2012 cellcbs=98 fb_fg=1 importance=125 transport=CELL
+1796733368846 2078542176 CELLCB n=15 reg_ts_age_ms=10
+1796733368851 2078542181 REQ seq=190 lat_ms=41 n=15 reg_ts_age_ms=15
+1796733369838 2078543169 AGE seq=191 fix_age_ms=3865 fixes=23 cellcb_age_ms=989 cellcbs=99 fb_fg=1 importance=125 transport=CELL
+1796733369840 2078543170 REQ seq=191 lat_ms=13 n=15 reg_ts_age_ms=1004
+1796733370854 2078544184 AGE seq=192 fix_age_ms=4881 fixes=23 cellcb_age_ms=2005 cellcbs=99 fb_fg=1 importance=125 transport=CELL
+1796733370872 2078544202 CELLCB n=14 reg_ts_age_ms=8
+1796733370875 2078544205 REQ seq=192 lat_ms=34 n=14 reg_ts_age_ms=11
+1796733371872 2078545202 AGE seq=193 fix_age_ms=5897 fixes=23 cellcb_age_ms=995 cellcbs=100 fb_fg=1 importance=125 transport=CELL
+1796733371874 2078545204 REQ seq=193 lat_ms=19 n=14 reg_ts_age_ms=1010
+1796733372900 2078546230 AGE seq=194 fix_age_ms=6924 fixes=23 cellcb_age_ms=2022 cellcbs=100 fb_fg=1 importance=125 transport=CELL
+1796733372914 2078546244 CELLCB n=14 reg_ts_age_ms=10
+1796733372918 2078546248 REQ seq=194 lat_ms=44 n=14 reg_ts_age_ms=14
+1796733373914 2078547244 AGE seq=195 fix_age_ms=7941 fixes=23 cellcb_age_ms=997 cellcbs=101 fb_fg=1 importance=125 transport=CELL
+1796733373916 2078547246 REQ seq=195 lat_ms=14 n=14 reg_ts_age_ms=1012
+1796733374679 2078548009 FIX age_ms=78 acc_m=4 provider=fused
+1796733374944 2078548274 AGE seq=196 fix_age_ms=328 fixes=24 cellcb_age_ms=2015 cellcbs=101 fb_fg=1 importance=125 transport=CELL
+1796733374964 2078548294 CELLCB n=16 reg_ts_age_ms=15
+1796733374969 2078548299 REQ seq=196 lat_ms=53 n=16 reg_ts_age_ms=20
+1796733375965 2078549295 AGE seq=197 fix_age_ms=1355 fixes=24 cellcb_age_ms=992 cellcbs=102 fb_fg=1 importance=125 transport=CELL
+1796733375966 2078549297 REQ seq=197 lat_ms=20 n=16 reg_ts_age_ms=1017
+1796733376975 2078550305 AGE seq=198 fix_age_ms=2371 fixes=24 cellcb_age_ms=2008 cellcbs=102 fb_fg=1 importance=125 transport=CELL
+1796733377006 2078550337 CELLCB n=19 reg_ts_age_ms=20
+1796733377015 2078550345 REQ seq=198 lat_ms=48 n=19 reg_ts_age_ms=29
+1796733377989 2078551319 AGE seq=199 fix_age_ms=3385 fixes=24 cellcb_age_ms=980 cellcbs=103 fb_fg=1 importance=125 transport=CELL
+1796733377990 2078551321 REQ seq=199 lat_ms=14 n=19 reg_ts_age_ms=1004
+1796733378999 2078552329 AGE seq=200 fix_age_ms=4395 fixes=24 cellcb_age_ms=1990 cellcbs=103 fb_fg=1 importance=125 transport=CELL
+1796733379023 2078552353 REQ seq=200 lat_ms=32 n=17 reg_ts_age_ms=16
+1796733379024 2078552354 CELLCB n=17 reg_ts_age_ms=17
+1796733380008 2078553338 AGE seq=201 fix_age_ms=5405 fixes=24 cellcb_age_ms=982 cellcbs=104 fb_fg=1 importance=125 transport=CELL
+1796733380009 2078553339 REQ seq=201 lat_ms=9 n=17 reg_ts_age_ms=1002
+1796733381021 2078554351 AGE seq=202 fix_age_ms=6416 fixes=24 cellcb_age_ms=1993 cellcbs=104 fb_fg=1 importance=125 transport=CELL
+1796733381043 2078554373 CELLCB n=18 reg_ts_age_ms=9
+1796733381049 2078554380 REQ seq=202 lat_ms=40 n=18 reg_ts_age_ms=15
+1796733382034 2078555364 AGE seq=203 fix_age_ms=7429 fixes=24 cellcb_age_ms=987 cellcbs=105 fb_fg=1 importance=125 transport=CELL
+1796733382035 2078555366 REQ seq=203 lat_ms=12 n=18 reg_ts_age_ms=1001
+1796733383050 2078556380 AGE seq=204 fix_age_ms=8443 fixes=24 cellcb_age_ms=2001 cellcbs=105 fb_fg=1 importance=125 transport=CELL
+1796733383071 2078556401 CELLCB n=16 reg_ts_age_ms=11
+1796733383079 2078556409 REQ seq=204 lat_ms=43 n=16 reg_ts_age_ms=19
+1796733383360 2078556691 FIX age_ms=129 acc_m=4 provider=fused
+1796733384074 2078557404 AGE seq=205 fix_age_ms=838 fixes=25 cellcb_age_ms=999 cellcbs=106 fb_fg=1 importance=125 transport=CELL
+1796733384075 2078557405 REQ seq=205 lat_ms=20 n=16 reg_ts_age_ms=1015
+1796733385094 2078558424 AGE seq=206 fix_age_ms=1857 fixes=25 cellcb_age_ms=2018 cellcbs=106 fb_fg=1 importance=125 transport=CELL
+1796733385114 2078558444 CELLCB n=16 reg_ts_age_ms=13
+1796733385117 2078558447 REQ seq=206 lat_ms=41 n=16 reg_ts_age_ms=16
+1796733386119 2078559449 AGE seq=207 fix_age_ms=2883 fixes=25 cellcb_age_ms=1001 cellcbs=107 fb_fg=1 importance=125 transport=CELL
+1796733386120 2078559450 REQ seq=207 lat_ms=24 n=16 reg_ts_age_ms=1019
+1796733387137 2078560467 AGE seq=208 fix_age_ms=3900 fixes=25 cellcb_age_ms=2018 cellcbs=107 fb_fg=1 importance=125 transport=CELL
+1796733387157 2078560487 CELLCB n=15 reg_ts_age_ms=11
+1796733387161 2078560491 REQ seq=208 lat_ms=40 n=15 reg_ts_age_ms=15
+1796733388155 2078561486 AGE seq=209 fix_age_ms=4918 fixes=25 cellcb_age_ms=993 cellcbs=108 fb_fg=1 importance=125 transport=CELL
+1796733388157 2078561487 REQ seq=209 lat_ms=18 n=15 reg_ts_age_ms=1011
+1796733389167 2078562497 AGE seq=210 fix_age_ms=5933 fixes=25 cellcb_age_ms=2008 cellcbs=108 fb_fg=1 importance=125 transport=CELL
+1796733389181 2078562511 CELLCB n=17 reg_ts_age_ms=9
+1796733389183 2078562513 REQ seq=210 lat_ms=26 n=17 reg_ts_age_ms=11
+1796733390175 2078563505 AGE seq=211 fix_age_ms=6941 fixes=25 cellcb_age_ms=992 cellcbs=109 fb_fg=1 importance=125 transport=CELL
+1796733390176 2078563506 REQ seq=211 lat_ms=7 n=17 reg_ts_age_ms=1004
+1796733391183 2078564514 AGE seq=212 fix_age_ms=7949 fixes=25 cellcb_age_ms=2000 cellcbs=109 fb_fg=1 importance=125 transport=CELL
+1796733391210 2078564541 CELLCB n=14 reg_ts_age_ms=16
+1796733391218 2078564548 REQ seq=212 lat_ms=42 n=14 reg_ts_age_ms=24
+1796733391849 2078565180 FIX age_ms=104 acc_m=4 provider=fused
+1796733392191 2078565522 AGE seq=213 fix_age_ms=445 fixes=26 cellcb_age_ms=980 cellcbs=110 fb_fg=1 importance=125 transport=CELL
+1796733392192 2078565522 REQ seq=213 lat_ms=7 n=14 reg_ts_age_ms=998
+1796733393211 2078566541 AGE seq=214 fix_age_ms=1457 fixes=26 cellcb_age_ms=1992 cellcbs=110 fb_fg=1 importance=125 transport=CELL
+1796733393228 2078566558 REQ seq=214 lat_ms=34 n=17 reg_ts_age_ms=12
+1796733393229 2078566560 CELLCB n=17 reg_ts_age_ms=13
+1796733394221 2078567551 AGE seq=215 fix_age_ms=2473 fixes=26 cellcb_age_ms=989 cellcbs=111 fb_fg=1 importance=125 transport=CELL
+1796733394228 2078567558 REQ seq=215 lat_ms=15 n=17 reg_ts_age_ms=1012
+1796733395235 2078568565 AGE seq=216 fix_age_ms=3487 fixes=26 cellcb_age_ms=2003 cellcbs=111 fb_fg=1 importance=125 transport=CELL
+1796733395248 2078568578 CELLCB n=19 reg_ts_age_ms=8
+1796733395251 2078568581 REQ seq=216 lat_ms=24 n=19 reg_ts_age_ms=11
+1796733396246 2078569576 AGE seq=217 fix_age_ms=4498 fixes=26 cellcb_age_ms=995 cellcbs=112 fb_fg=1 importance=125 transport=CELL
+1796733396247 2078569578 REQ seq=217 lat_ms=11 n=19 reg_ts_age_ms=1007
+1796733397259 2078570590 AGE seq=218 fix_age_ms=5511 fixes=26 cellcb_age_ms=2008 cellcbs=112 fb_fg=1 importance=125 transport=CELL
+1796733397278 2078570608 CELLCB n=22 reg_ts_age_ms=10
+1796733397279 2078570610 REQ seq=218 lat_ms=31 n=22 reg_ts_age_ms=11
+1796733398270 2078571601 AGE seq=219 fix_age_ms=6522 fixes=26 cellcb_age_ms=989 cellcbs=113 fb_fg=1 importance=125 transport=CELL
+1796733398272 2078571602 REQ seq=219 lat_ms=11 n=22 reg_ts_age_ms=1004
+1796733399284 2078572614 AGE seq=220 fix_age_ms=7535 fixes=26 cellcb_age_ms=2002 cellcbs=113 fb_fg=1 importance=125 transport=CELL
+1796733399305 2078572635 CELLCB n=20 reg_ts_age_ms=10
+1796733399310 2078572641 REQ seq=220 lat_ms=38 n=20 reg_ts_age_ms=15
+1796733400295 2078573625 AGE seq=221 fix_age_ms=8547 fixes=26 cellcb_age_ms=987 cellcbs=114 fb_fg=1 importance=125 transport=CELL
+1796733400295 2078573626 REQ seq=221 lat_ms=9 n=20 reg_ts_age_ms=1000
+1796733400576 2078573906 FIX age_ms=82 acc_m=4 provider=fused
+1796733401302 2078574632 AGE seq=222 fix_age_ms=806 fixes=27 cellcb_age_ms=1995 cellcbs=114 fb_fg=1 importance=125 transport=CELL
+1796733401320 2078574650 CELLCB n=17 reg_ts_age_ms=12
+1796733401321 2078574651 REQ seq=222 lat_ms=25 n=17 reg_ts_age_ms=13
+1796733402322 2078575652 AGE seq=223 fix_age_ms=1823 fixes=27 cellcb_age_ms=997 cellcbs=115 fb_fg=1 importance=125 transport=CELL
+1796733402323 2078575653 REQ seq=223 lat_ms=18 n=17 reg_ts_age_ms=1014
+1796733403337 2078576667 AGE seq=224 fix_age_ms=2841 fixes=27 cellcb_age_ms=2015 cellcbs=115 fb_fg=1 importance=125 transport=CELL
+1796733403356 2078576686 CELLCB n=16 reg_ts_age_ms=12
+1796733403357 2078576687 REQ seq=224 lat_ms=34 n=16 reg_ts_age_ms=13
+1796733404352 2078577682 AGE seq=225 fix_age_ms=3855 fixes=27 cellcb_age_ms=993 cellcbs=116 fb_fg=1 importance=125 transport=CELL
+1796733404353 2078577684 REQ seq=225 lat_ms=14 n=16 reg_ts_age_ms=1009
+1796733405362 2078578692 AGE seq=226 fix_age_ms=4865 fixes=27 cellcb_age_ms=2003 cellcbs=116 fb_fg=1 importance=125 transport=CELL
+1796733405367 2078578698 REQ seq=226 lat_ms=13 n=16 reg_ts_age_ms=16
+1796733405368 2078578699 CELLCB n=16 reg_ts_age_ms=17
+1796733406376 2078579706 AGE seq=227 fix_age_ms=5880 fixes=27 cellcb_age_ms=1006 cellcbs=117 fb_fg=1 importance=125 transport=CELL
+1796733406378 2078579708 REQ seq=227 lat_ms=12 n=16 reg_ts_age_ms=1027
+1796733407385 2078580715 AGE seq=228 fix_age_ms=6889 fixes=27 cellcb_age_ms=2015 cellcbs=117 fb_fg=1 importance=125 transport=CELL
+1796733407407 2078580737 REQ seq=228 lat_ms=29 n=16 reg_ts_age_ms=11
+1796733407410 2078580740 CELLCB n=16 reg_ts_age_ms=14
+1796733408396 2078581726 AGE seq=229 fix_age_ms=7898 fixes=27 cellcb_age_ms=982 cellcbs=118 fb_fg=1 importance=125 transport=CELL
+1796733408397 2078581728 REQ seq=229 lat_ms=11 n=16 reg_ts_age_ms=1001
+1796733409100 2078582430 FIX age_ms=94 acc_m=4 provider=fused
+1796733409408 2078582738 AGE seq=230 fix_age_ms=397 fixes=28 cellcb_age_ms=1993 cellcbs=118 fb_fg=1 importance=125 transport=CELL
+1796733409431 2078582761 CELLCB n=15 reg_ts_age_ms=13
+1796733409432 2078582763 REQ seq=230 lat_ms=34 n=15 reg_ts_age_ms=14
+1796733410428 2078583758 AGE seq=231 fix_age_ms=1417 fixes=28 cellcb_age_ms=992 cellcbs=119 fb_fg=1 importance=125 transport=CELL
+1796733410430 2078583761 REQ seq=231 lat_ms=21 n=15 reg_ts_age_ms=1012
+1796733411446 2078584777 AGE seq=232 fix_age_ms=2433 fixes=28 cellcb_age_ms=2008 cellcbs=119 fb_fg=1 importance=125 transport=CELL
+1796733411480 2078584810 CELLCB n=16 reg_ts_age_ms=19
+1796733411482 2078584812 REQ seq=232 lat_ms=52 n=16 reg_ts_age_ms=21
+1796733412461 2078585791 AGE seq=233 fix_age_ms=3451 fixes=28 cellcb_age_ms=977 cellcbs=120 fb_fg=1 importance=125 transport=CELL
+1796733412462 2078585792 REQ seq=233 lat_ms=14 n=16 reg_ts_age_ms=1001
+1796733413489 2078586820 AGE seq=234 fix_age_ms=4472 fixes=28 cellcb_age_ms=1998 cellcbs=120 fb_fg=1 importance=125 transport=CELL
+1796733413519 2078586850 CELLCB n=16 reg_ts_age_ms=17
+1796733413524 2078586854 REQ seq=234 lat_ms=61 n=16 reg_ts_age_ms=22
+1796733414503 2078587833 AGE seq=235 fix_age_ms=5494 fixes=28 cellcb_age_ms=981 cellcbs=121 fb_fg=1 importance=125 transport=CELL
+1796733414505 2078587835 REQ seq=235 lat_ms=14 n=16 reg_ts_age_ms=1003
+1796733415516 2078588846 AGE seq=236 fix_age_ms=6505 fixes=28 cellcb_age_ms=1992 cellcbs=121 fb_fg=1 importance=125 transport=CELL
+1796733415535 2078588866 CELLCB n=18 reg_ts_age_ms=10
+1796733415538 2078588868 REQ seq=236 lat_ms=33 n=18 reg_ts_age_ms=13
+1796733416541 2078589871 AGE seq=237 fix_age_ms=7531 fixes=28 cellcb_age_ms=1002 cellcbs=122 fb_fg=1 importance=125 transport=CELL
+1796733416543 2078589873 REQ seq=237 lat_ms=16 n=18 reg_ts_age_ms=1018
+1796733417473 2078590803 FIX age_ms=72 acc_m=4 provider=fused
+1796733417553 2078590883 AGE seq=238 fix_age_ms=149 fixes=29 cellcb_age_ms=2015 cellcbs=122 fb_fg=1 importance=125 transport=CELL
+1796733417571 2078590901 CELLCB n=15 reg_ts_age_ms=12
+1796733417575 2078590905 REQ seq=238 lat_ms=33 n=15 reg_ts_age_ms=16
+1796733418566 2078591896 AGE seq=239 fix_age_ms=1160 fixes=29 cellcb_age_ms=990 cellcbs=123 fb_fg=1 importance=125 transport=CELL
+1796733418568 2078591898 REQ seq=239 lat_ms=13 n=15 reg_ts_age_ms=1009
+1796733419580 2078592910 AGE seq=240 fix_age_ms=2176 fixes=29 cellcb_age_ms=2006 cellcbs=123 fb_fg=1 importance=125 transport=CELL
+1796733419603 2078592933 CELLCB n=15 reg_ts_age_ms=11
+1796733419605 2078592935 REQ seq=240 lat_ms=36 n=15 reg_ts_age_ms=12
+1796733420598 2078593928 AGE seq=241 fix_age_ms=3191 fixes=29 cellcb_age_ms=989 cellcbs=124 fb_fg=1 importance=125 transport=CELL
+1796733420600 2078593930 REQ seq=241 lat_ms=16 n=15 reg_ts_age_ms=1007
+1796733421610 2078594940 AGE seq=242 fix_age_ms=4206 fixes=29 cellcb_age_ms=2004 cellcbs=124 fb_fg=1 importance=125 transport=CELL
+1796733421631 2078594961 CELLCB n=15 reg_ts_age_ms=12
+1796733421636 2078594966 REQ seq=242 lat_ms=36 n=15 reg_ts_age_ms=17
+1796733422625 2078595955 AGE seq=243 fix_age_ms=5221 fixes=29 cellcb_age_ms=991 cellcbs=125 fb_fg=1 importance=125 transport=CELL
+1796733422627 2078595957 REQ seq=243 lat_ms=16 n=15 reg_ts_age_ms=1008
+1796733423642 2078596973 AGE seq=244 fix_age_ms=6237 fixes=29 cellcb_age_ms=2007 cellcbs=125 fb_fg=1 importance=125 transport=CELL
+1796733423667 2078596997 REQ seq=244 lat_ms=39 n=15 reg_ts_age_ms=15
+1796733423670 2078597000 CELLCB n=15 reg_ts_age_ms=18
+1796733424656 2078597986 AGE seq=245 fix_age_ms=7251 fixes=29 cellcb_age_ms=982 cellcbs=126 fb_fg=1 importance=125 transport=CELL
+1796733424658 2078597988 REQ seq=245 lat_ms=12 n=15 reg_ts_age_ms=1006
+1796733425670 2078599000 AGE seq=246 fix_age_ms=8265 fixes=29 cellcb_age_ms=1996 cellcbs=126 fb_fg=1 importance=125 transport=CELL
+1796733425690 2078599020 CELLCB n=15 reg_ts_age_ms=11
+1796733425696 2078599026 REQ seq=246 lat_ms=38 n=15 reg_ts_age_ms=17
+1796733426130 2078599461 FIX age_ms=98 acc_m=4 provider=fused
+1796733426683 2078600014 AGE seq=247 fix_age_ms=647 fixes=30 cellcb_age_ms=989 cellcbs=127 fb_fg=1 importance=125 transport=CELL
+1796733426686 2078600016 REQ seq=247 lat_ms=13 n=15 reg_ts_age_ms=1006
+1796733427700 2078601031 AGE seq=248 fix_age_ms=1661 fixes=30 cellcb_age_ms=2003 cellcbs=127 fb_fg=1 importance=125 transport=CELL
+1796733427724 2078601054 REQ seq=248 lat_ms=39 n=17 reg_ts_age_ms=16
+1796733427725 2078601056 CELLCB n=17 reg_ts_age_ms=17
+1796733428715 2078602045 AGE seq=249 fix_age_ms=2680 fixes=30 cellcb_age_ms=987 cellcbs=128 fb_fg=1 importance=125 transport=CELL
+1796733428716 2078602046 REQ seq=249 lat_ms=14 n=17 reg_ts_age_ms=1008
+1796733429733 2078603063 AGE seq=250 fix_age_ms=3693 fixes=30 cellcb_age_ms=2000 cellcbs=128 fb_fg=1 importance=125 transport=CELL
+1796733429752 2078603083 CELLCB n=17 reg_ts_age_ms=14
+1796733429757 2078603087 REQ seq=250 lat_ms=40 n=17 reg_ts_age_ms=19
+1796733430747 2078604077 AGE seq=251 fix_age_ms=4711 fixes=30 cellcb_age_ms=991 cellcbs=129 fb_fg=1 importance=125 transport=CELL
+1796733430749 2078604079 REQ seq=251 lat_ms=14 n=17 reg_ts_age_ms=1011
+1796733431763 2078605093 AGE seq=252 fix_age_ms=5727 fixes=30 cellcb_age_ms=2007 cellcbs=129 fb_fg=1 importance=125 transport=CELL
+1796733431782 2078605113 CELLCB n=14 reg_ts_age_ms=9
+1796733431787 2078605118 REQ seq=252 lat_ms=38 n=14 reg_ts_age_ms=13
+1796733432780 2078606111 AGE seq=253 fix_age_ms=6745 fixes=30 cellcb_age_ms=994 cellcbs=130 fb_fg=1 importance=125 transport=CELL
+1796733432782 2078606112 REQ seq=253 lat_ms=14 n=14 reg_ts_age_ms=1008
+1796733433794 2078607124 AGE seq=254 fix_age_ms=7759 fixes=30 cellcb_age_ms=2008 cellcbs=130 fb_fg=1 importance=125 transport=CELL
+1796733433812 2078607142 CELLCB n=16 reg_ts_age_ms=11
+1796733433814 2078607144 REQ seq=254 lat_ms=31 n=16 reg_ts_age_ms=12
+1796733434570 2078607900 FIX age_ms=144 acc_m=4 provider=fused
+1796733434815 2078608145 AGE seq=255 fix_age_ms=384 fixes=31 cellcb_age_ms=998 cellcbs=131 fb_fg=1 importance=125 transport=CELL
+1796733434816 2078608146 REQ seq=255 lat_ms=20 n=16 reg_ts_age_ms=1015
+1796733435831 2078609161 AGE seq=256 fix_age_ms=1401 fixes=31 cellcb_age_ms=2015 cellcbs=131 fb_fg=1 importance=125 transport=CELL
+1796733435849 2078609179 CELLCB n=15 reg_ts_age_ms=11
+1796733435852 2078609182 REQ seq=256 lat_ms=35 n=15 reg_ts_age_ms=14
+1796733436843 2078610173 AGE seq=257 fix_age_ms=2414 fixes=31 cellcb_age_ms=991 cellcbs=132 fb_fg=1 importance=125 transport=CELL
+1796733436845 2078610175 REQ seq=257 lat_ms=12 n=15 reg_ts_age_ms=1007
+1796733437856 2078611186 AGE seq=258 fix_age_ms=3426 fixes=31 cellcb_age_ms=2003 cellcbs=132 fb_fg=1 importance=125 transport=CELL
+1796733437871 2078611201 CELLCB n=14 reg_ts_age_ms=9
+1796733437872 2078611203 REQ seq=258 lat_ms=27 n=14 reg_ts_age_ms=10
+1796733438871 2078612201 AGE seq=259 fix_age_ms=4442 fixes=31 cellcb_age_ms=997 cellcbs=133 fb_fg=1 importance=125 transport=CELL
+1796733438872 2078612202 REQ seq=259 lat_ms=15 n=14 reg_ts_age_ms=1010
+1796733439892 2078613223 AGE seq=260 fix_age_ms=5458 fixes=31 cellcb_age_ms=2013 cellcbs=133 fb_fg=1 importance=125 transport=CELL
+1796733439911 2078613241 CELLCB n=17 reg_ts_age_ms=15
+1796733439920 2078613250 REQ seq=260 lat_ms=47 n=17 reg_ts_age_ms=24
+1796733440911 2078614242 AGE seq=261 fix_age_ms=6476 fixes=31 cellcb_age_ms=991 cellcbs=134 fb_fg=1 importance=125 transport=CELL
+1796733440913 2078614243 REQ seq=261 lat_ms=19 n=17 reg_ts_age_ms=1017
+1796733441922 2078615252 AGE seq=262 fix_age_ms=7493 fixes=31 cellcb_age_ms=2008 cellcbs=134 fb_fg=1 importance=125 transport=CELL
+1796733441946 2078615276 CELLCB n=19 reg_ts_age_ms=11
+1796733441949 2078615279 REQ seq=262 lat_ms=36 n=19 reg_ts_age_ms=14
+1796733442935 2078616266 AGE seq=263 fix_age_ms=8505 fixes=31 cellcb_age_ms=985 cellcbs=135 fb_fg=1 importance=125 transport=CELL
+1796733442937 2078616267 REQ seq=263 lat_ms=14 n=19 reg_ts_age_ms=1002
+1796733443352 2078616683 FIX age_ms=58 acc_m=4 provider=fused
+1796733443955 2078617285 AGE seq=264 fix_age_ms=657 fixes=32 cellcb_age_ms=2005 cellcbs=135 fb_fg=1 importance=125 transport=CELL
+1796733443970 2078617300 REQ seq=264 lat_ms=33 n=14 reg_ts_age_ms=13
+1796733443971 2078617301 CELLCB n=14 reg_ts_age_ms=14
+1796733444967 2078618297 AGE seq=265 fix_age_ms=1670 fixes=32 cellcb_age_ms=993 cellcbs=136 fb_fg=1 importance=125 transport=CELL
+1796733444970 2078618300 REQ seq=265 lat_ms=13 n=14 reg_ts_age_ms=1012
+1796733445979 2078619309 AGE seq=266 fix_age_ms=2682 fixes=32 cellcb_age_ms=2005 cellcbs=136 fb_fg=1 importance=125 transport=CELL
+1796733446000 2078619330 CELLCB n=13 reg_ts_age_ms=16
+1796733446001 2078619332 REQ seq=266 lat_ms=32 n=13 reg_ts_age_ms=17
+1796733446991 2078620321 AGE seq=267 fix_age_ms=3694 fixes=32 cellcb_age_ms=988 cellcbs=137 fb_fg=1 importance=125 transport=CELL
+1796733446992 2078620322 REQ seq=267 lat_ms=12 n=13 reg_ts_age_ms=1008
+1796733448007 2078621338 AGE seq=268 fix_age_ms=4709 fixes=32 cellcb_age_ms=2003 cellcbs=137 fb_fg=1 importance=125 transport=CELL
+1796733448039 2078621369 REQ seq=268 lat_ms=47 n=17 reg_ts_age_ms=22
+1796733448041 2078621371 CELLCB n=17 reg_ts_age_ms=24
+1796733449026 2078622356 AGE seq=269 fix_age_ms=5728 fixes=32 cellcb_age_ms=981 cellcbs=138 fb_fg=1 importance=125 transport=CELL
+1796733449028 2078622358 REQ seq=269 lat_ms=19 n=17 reg_ts_age_ms=1011
+1796733450042 2078623372 AGE seq=270 fix_age_ms=6743 fixes=32 cellcb_age_ms=1996 cellcbs=138 fb_fg=1 importance=125 transport=CELL
+1796733450056 2078623386 CELLCB n=18 reg_ts_age_ms=10
+1796733450058 2078623388 REQ seq=270 lat_ms=30 n=18 reg_ts_age_ms=12
+1796733451060 2078624390 AGE seq=271 fix_age_ms=7761 fixes=32 cellcb_age_ms=999 cellcbs=139 fb_fg=1 importance=125 transport=CELL
+1796733451062 2078624392 REQ seq=271 lat_ms=18 n=18 reg_ts_age_ms=1016
+1796733452079 2078625410 AGE seq=272 fix_age_ms=8774 fixes=32 cellcb_age_ms=2012 cellcbs=139 fb_fg=1 importance=125 transport=CELL
+1796733452096 2078625427 CELLCB n=21 reg_ts_age_ms=11
+1796733452098 2078625428 REQ seq=272 lat_ms=36 n=21 reg_ts_age_ms=13
+1796733452498 2078625828 FIX age_ms=100 acc_m=4 provider=fused
+1796733453089 2078626419 AGE seq=273 fix_age_ms=689 fixes=33 cellcb_age_ms=991 cellcbs=140 fb_fg=1 importance=125 transport=CELL
+1796733453092 2078626422 REQ seq=273 lat_ms=10 n=21 reg_ts_age_ms=1007
+1796733454102 2078627432 AGE seq=274 fix_age_ms=1701 fixes=33 cellcb_age_ms=2003 cellcbs=140 fb_fg=1 importance=125 transport=CELL
+1796733454129 2078627459 CELLCB n=20 reg_ts_age_ms=10
+1796733454131 2078627462 REQ seq=274 lat_ms=41 n=20 reg_ts_age_ms=12
+1796733455113 2078628443 AGE seq=275 fix_age_ms=2712 fixes=33 cellcb_age_ms=981 cellcbs=141 fb_fg=1 importance=125 transport=CELL
+1796733455114 2078628445 REQ seq=275 lat_ms=10 n=20 reg_ts_age_ms=995
+1796733456133 2078629463 AGE seq=276 fix_age_ms=3726 fixes=33 cellcb_age_ms=1995 cellcbs=141 fb_fg=1 importance=125 transport=CELL
+1796733456158 2078629488 CELLCB n=16 reg_ts_age_ms=12
+1796733456159 2078629490 REQ seq=276 lat_ms=43 n=16 reg_ts_age_ms=13
+1796733457153 2078630483 AGE seq=277 fix_age_ms=4747 fixes=33 cellcb_age_ms=987 cellcbs=142 fb_fg=1 importance=125 transport=CELL
+1796733457154 2078630485 REQ seq=277 lat_ms=19 n=16 reg_ts_age_ms=1008
+1796733458167 2078631497 AGE seq=278 fix_age_ms=5765 fixes=33 cellcb_age_ms=2005 cellcbs=142 fb_fg=1 importance=125 transport=CELL
+1796733458183 2078631513 CELLCB n=16 reg_ts_age_ms=9
+1796733458185 2078631516 REQ seq=278 lat_ms=30 n=16 reg_ts_age_ms=11
+1796733459180 2078632511 AGE seq=279 fix_age_ms=6779 fixes=33 cellcb_age_ms=994 cellcbs=143 fb_fg=1 importance=125 transport=CELL
+1796733459182 2078632512 REQ seq=279 lat_ms=14 n=16 reg_ts_age_ms=1008
+1796733460167 2078633497 FIX age_ms=84 acc_m=4 provider=fused
+1796733460189 2078633520 AGE seq=280 fix_age_ms=105 fixes=34 cellcb_age_ms=2005 cellcbs=143 fb_fg=1 importance=125 transport=CELL
+1796733460204 2078633535 CELLCB n=17 reg_ts_age_ms=8
+1796733460205 2078633536 REQ seq=280 lat_ms=23 n=17 reg_ts_age_ms=9
+1796733461201 2078634531 AGE seq=281 fix_age_ms=1113 fixes=34 cellcb_age_ms=992 cellcbs=144 fb_fg=1 importance=125 transport=CELL
+1796733461203 2078634533 REQ seq=281 lat_ms=12 n=17 reg_ts_age_ms=1006
+1796733462215 2078635545 AGE seq=282 fix_age_ms=2129 fixes=34 cellcb_age_ms=2008 cellcbs=144 fb_fg=1 importance=125 transport=CELL
+1796733462250 2078635580 CELLCB n=16 reg_ts_age_ms=24
+1796733462257 2078635587 REQ seq=282 lat_ms=54 n=16 reg_ts_age_ms=31
+1796733463227 2078636557 AGE seq=283 fix_age_ms=3140 fixes=34 cellcb_age_ms=973 cellcbs=145 fb_fg=1 importance=125 transport=CELL
+1796733463229 2078636559 REQ seq=283 lat_ms=12 n=16 reg_ts_age_ms=1003
+1796733464239 2078637569 AGE seq=284 fix_age_ms=4151 fixes=34 cellcb_age_ms=1984 cellcbs=145 fb_fg=1 importance=125 transport=CELL
+1796733464252 2078637582 CELLCB n=15 reg_ts_age_ms=8
+1796733464254 2078637584 REQ seq=284 lat_ms=25 n=15 reg_ts_age_ms=10
+1796733465246 2078638576 AGE seq=285 fix_age_ms=5161 fixes=34 cellcb_age_ms=992 cellcbs=146 fb_fg=1 importance=125 transport=CELL
+1796733465248 2078638578 REQ seq=285 lat_ms=8 n=15 reg_ts_age_ms=1004
+1796733466261 2078639592 AGE seq=286 fix_age_ms=6173 fixes=34 cellcb_age_ms=2004 cellcbs=146 fb_fg=1 importance=125 transport=CELL
+1796733466294 2078639625 CELLCB n=14 reg_ts_age_ms=23
+1796733466295 2078639626 REQ seq=286 lat_ms=48 n=14 reg_ts_age_ms=24
+1796733467287 2078640617 AGE seq=287 fix_age_ms=7199 fixes=34 cellcb_age_ms=988 cellcbs=147 fb_fg=1 importance=125 transport=CELL
+1796733467290 2078640620 REQ seq=287 lat_ms=26 n=14 reg_ts_age_ms=1019
+1796733468304 2078641634 AGE seq=288 fix_age_ms=8216 fixes=34 cellcb_age_ms=2005 cellcbs=147 fb_fg=1 importance=125 transport=CELL
+1796733468324 2078641655 CELLCB n=17 reg_ts_age_ms=14
+1796733468325 2078641656 REQ seq=288 lat_ms=35 n=17 reg_ts_age_ms=15
+1796733468715 2078642045 FIX age_ms=119 acc_m=4 provider=fused
+1796733469315 2078642645 AGE seq=289 fix_age_ms=716 fixes=35 cellcb_age_ms=988 cellcbs=148 fb_fg=1 importance=125 transport=CELL
+1796733469316 2078642646 REQ seq=289 lat_ms=11 n=17 reg_ts_age_ms=1006
+1796733470334 2078643664 AGE seq=290 fix_age_ms=1730 fixes=35 cellcb_age_ms=2002 cellcbs=148 fb_fg=1 importance=125 transport=CELL
+1796733470354 2078643685 REQ seq=290 lat_ms=37 n=16 reg_ts_age_ms=15
+1796733470355 2078643686 CELLCB n=16 reg_ts_age_ms=16
+1796733471358 2078644689 AGE seq=291 fix_age_ms=2757 fixes=35 cellcb_age_ms=998 cellcbs=149 fb_fg=1 importance=125 transport=CELL
+1796733471360 2078644690 REQ seq=291 lat_ms=24 n=16 reg_ts_age_ms=1021
+1796733472375 2078645706 AGE seq=292 fix_age_ms=3772 fixes=35 cellcb_age_ms=2013 cellcbs=149 fb_fg=1 importance=125 transport=CELL
+1796733472390 2078645721 CELLCB n=20 reg_ts_age_ms=9
+1796733472394 2078645724 REQ seq=292 lat_ms=34 n=20 reg_ts_age_ms=13
+1796733473388 2078646718 AGE seq=293 fix_age_ms=4789 fixes=35 cellcb_age_ms=995 cellcbs=150 fb_fg=1 importance=125 transport=CELL
+1796733473390 2078646720 REQ seq=293 lat_ms=13 n=20 reg_ts_age_ms=1009
+1796733474411 2078647741 AGE seq=294 fix_age_ms=5810 fixes=35 cellcb_age_ms=2016 cellcbs=150 fb_fg=1 importance=125 transport=CELL
+1796733474434 2078647764 CELLCB n=16 reg_ts_age_ms=14
+1796733474436 2078647766 REQ seq=294 lat_ms=46 n=16 reg_ts_age_ms=16
+1796733475420 2078648751 AGE seq=295 fix_age_ms=6823 fixes=35 cellcb_age_ms=985 cellcbs=151 fb_fg=1 importance=125 transport=CELL
+1796733475422 2078648752 REQ seq=295 lat_ms=8 n=16 reg_ts_age_ms=1002
+1796733476427 2078649757 AGE seq=296 fix_age_ms=7829 fixes=35 cellcb_age_ms=1991 cellcbs=151 fb_fg=1 importance=125 transport=CELL
+1796733476446 2078649777 CELLCB n=17 reg_ts_age_ms=10
+1796733476451 2078649781 REQ seq=296 lat_ms=29 n=17 reg_ts_age_ms=15
+1796733477178 2078650508 FIX age_ms=69 acc_m=4 provider=fused
+1796733477441 2078650772 AGE seq=297 fix_age_ms=324 fixes=36 cellcb_age_ms=987 cellcbs=152 fb_fg=1 importance=125 transport=CELL
+1796733477442 2078650772 REQ seq=297 lat_ms=14 n=17 reg_ts_age_ms=1006
+1796733478455 2078651785 AGE seq=298 fix_age_ms=1343 fixes=36 cellcb_age_ms=2006 cellcbs=152 fb_fg=1 importance=125 transport=CELL
+1796733478484 2078651815 CELLCB n=14 reg_ts_age_ms=15
+1796733478486 2078651816 REQ seq=298 lat_ms=43 n=14 reg_ts_age_ms=17
+1796733479473 2078652803 AGE seq=299 fix_age_ms=2358 fixes=36 cellcb_age_ms=983 cellcbs=153 fb_fg=1 importance=125 transport=CELL
+1796733479475 2078652805 REQ seq=299 lat_ms=18 n=14 reg_ts_age_ms=1006
+1796733480490 2078653820 AGE seq=300 fix_age_ms=3378 fixes=36 cellcb_age_ms=2003 cellcbs=153 fb_fg=1 importance=125 transport=CELL
+1796733480505 2078653835 CELLCB n=17 reg_ts_age_ms=12
+1796733480507 2078653837 REQ seq=300 lat_ms=32 n=17 reg_ts_age_ms=14
+1796733481510 2078654841 AGE seq=301 fix_age_ms=4394 fixes=36 cellcb_age_ms=998 cellcbs=154 fb_fg=1 importance=125 transport=CELL
+1796733481513 2078654843 REQ seq=301 lat_ms=20 n=17 reg_ts_age_ms=1019
+1796733482531 2078655861 AGE seq=302 fix_age_ms=5414 fixes=36 cellcb_age_ms=2018 cellcbs=154 fb_fg=1 importance=125 transport=CELL
+1796733482557 2078655887 CELLCB n=15 reg_ts_age_ms=20
+1796733482561 2078655891 REQ seq=302 lat_ms=48 n=15 reg_ts_age_ms=24
+1796733483554 2078656884 AGE seq=303 fix_age_ms=6441 fixes=36 cellcb_age_ms=993 cellcbs=155 fb_fg=1 importance=125 transport=CELL
+1796733483556 2078656886 REQ seq=303 lat_ms=23 n=15 reg_ts_age_ms=1019
+1796733484576 2078657907 AGE seq=304 fix_age_ms=7461 fixes=36 cellcb_age_ms=2013 cellcbs=155 fb_fg=1 importance=125 transport=CELL
+1796733484609 2078657939 CELLCB n=15 reg_ts_age_ms=22
+1796733484610 2078657941 REQ seq=304 lat_ms=54 n=15 reg_ts_age_ms=23
+1796733485592 2078658922 AGE seq=305 fix_age_ms=8479 fixes=36 cellcb_age_ms=979 cellcbs=156 fb_fg=1 importance=125 transport=CELL
+1796733485594 2078658924 REQ seq=305 lat_ms=16 n=15 reg_ts_age_ms=1007
+1796733485916 2078659246 FIX age_ms=176 acc_m=4 provider=fused
+1796733486608 2078659939 AGE seq=306 fix_age_ms=867 fixes=37 cellcb_age_ms=1998 cellcbs=156 fb_fg=1 importance=125 transport=CELL
+1796733486634 2078659964 CELLCB n=16 reg_ts_age_ms=13
+1796733486642 2078659973 REQ seq=306 lat_ms=48 n=16 reg_ts_age_ms=21
+1796733487622 2078660952 AGE seq=307 fix_age_ms=1879 fixes=37 cellcb_age_ms=985 cellcbs=157 fb_fg=1 importance=125 transport=CELL
+1796733487623 2078660953 REQ seq=307 lat_ms=13 n=16 reg_ts_age_ms=1002
+1796733488644 2078661974 AGE seq=308 fix_age_ms=2898 fixes=37 cellcb_age_ms=2004 cellcbs=157 fb_fg=1 importance=125 transport=CELL
+1796733488675 2078662005 CELLCB n=18 reg_ts_age_ms=17
+1796733488682 2078662012 REQ seq=308 lat_ms=59 n=18 reg_ts_age_ms=24
+1796733489666 2078662997 AGE seq=309 fix_age_ms=3921 fixes=37 cellcb_age_ms=986 cellcbs=158 fb_fg=1 importance=125 transport=CELL
+1796733489669 2078662999 REQ seq=309 lat_ms=21 n=18 reg_ts_age_ms=1010
+1796733490682 2078664012 AGE seq=310 fix_age_ms=4940 fixes=37 cellcb_age_ms=2005 cellcbs=158 fb_fg=1 importance=125 transport=CELL
+1796733490717 2078664047 CELLCB n=16 reg_ts_age_ms=24
+1796733490718 2078664048 REQ seq=310 lat_ms=49 n=16 reg_ts_age_ms=26
+1796733491693 2078665023 AGE seq=311 fix_age_ms=5951 fixes=37 cellcb_age_ms=975 cellcbs=159 fb_fg=1 importance=125 transport=CELL
+1796733491703 2078665034 REQ seq=311 lat_ms=17 n=16 reg_ts_age_ms=1011
+1796733492720 2078666050 AGE seq=312 fix_age_ms=6973 fixes=37 cellcb_age_ms=1997 cellcbs=159 fb_fg=1 importance=125 transport=CELL
+1796733492744 2078666074 CELLCB n=15 reg_ts_age_ms=8
+1796733492749 2078666079 REQ seq=312 lat_ms=55 n=15 reg_ts_age_ms=13
+1796733493727 2078667057 AGE seq=313 fix_age_ms=7986 fixes=37 cellcb_age_ms=982 cellcbs=160 fb_fg=1 importance=125 transport=CELL
+1796733493728 2078667058 REQ seq=313 lat_ms=7 n=15 reg_ts_age_ms=992
+1796733494503 2078667834 FIX age_ms=132 acc_m=4 provider=fused
+1796733494745 2078668075 AGE seq=314 fix_age_ms=369 fixes=38 cellcb_age_ms=1996 cellcbs=160 fb_fg=1 importance=125 transport=CELL
+1796733494761 2078668091 CELLCB n=12 reg_ts_age_ms=12
+1796733494762 2078668092 REQ seq=314 lat_ms=34 n=12 reg_ts_age_ms=13
+1796733495754 2078669085 AGE seq=315 fix_age_ms=1380 fixes=38 cellcb_age_ms=990 cellcbs=161 fb_fg=1 importance=125 transport=CELL
+1796733495756 2078669086 REQ seq=315 lat_ms=10 n=12 reg_ts_age_ms=1007
+1796733496327 2078669657 FIX age_ms=62 acc_m=4 provider=fused
+1796733496774 2078670104 AGE seq=316 fix_age_ms=504 fixes=39 cellcb_age_ms=2008 cellcbs=161 fb_fg=1 importance=125 transport=CELL
+1796733496796 2078670126 CELLCB n=16 reg_ts_age_ms=17
+1796733496799 2078670129 REQ seq=316 lat_ms=43 n=16 reg_ts_age_ms=20
+1796733497790 2078671120 AGE seq=317 fix_age_ms=1522 fixes=39 cellcb_age_ms=991 cellcbs=162 fb_fg=1 importance=125 transport=CELL
+1796733497792 2078671123 REQ seq=317 lat_ms=16 n=16 reg_ts_age_ms=1013
+1796733498808 2078672138 AGE seq=318 fix_age_ms=2535 fixes=39 cellcb_age_ms=2004 cellcbs=162 fb_fg=1 importance=125 transport=CELL
+1796733498842 2078672172 REQ seq=318 lat_ms=49 n=18 reg_ts_age_ms=18
+1796733498851 2078672181 CELLCB n=18 reg_ts_age_ms=28
+1796733499833 2078673163 AGE seq=319 fix_age_ms=3563 fixes=39 cellcb_age_ms=977 cellcbs=163 fb_fg=1 importance=125 transport=CELL
+1796733499834 2078673165 REQ seq=319 lat_ms=24 n=18 reg_ts_age_ms=1011
+1796733500853 2078674183 AGE seq=320 fix_age_ms=4585 fixes=39 cellcb_age_ms=1999 cellcbs=163 fb_fg=1 importance=125 transport=CELL
+1796733500869 2078674199 CELLCB n=14 reg_ts_age_ms=13
+1796733500879 2078674209 REQ seq=320 lat_ms=44 n=14 reg_ts_age_ms=24
+1796733501860 2078675190 AGE seq=321 fix_age_ms=5594 fixes=39 cellcb_age_ms=991 cellcbs=164 fb_fg=1 importance=125 transport=CELL
+1796733501861 2078675191 REQ seq=321 lat_ms=6 n=14 reg_ts_age_ms=1006
+1796733502869 2078676199 AGE seq=322 fix_age_ms=6601 fixes=39 cellcb_age_ms=1998 cellcbs=164 fb_fg=1 importance=125 transport=CELL
+1796733502870 2078676200 FIX age_ms=53 acc_m=6 provider=fused
+1796733502891 2078676221 REQ seq=322 lat_ms=29 n=15 reg_ts_age_ms=8
+1796733502894 2078676224 CELLCB n=15 reg_ts_age_ms=12
+1796733503878 2078677208 AGE seq=323 fix_age_ms=1059 fixes=40 cellcb_age_ms=982 cellcbs=165 fb_fg=1 importance=125 transport=CELL
+1796733503879 2078677209 REQ seq=323 lat_ms=9 n=15 reg_ts_age_ms=997
+1796733504894 2078678225 AGE seq=324 fix_age_ms=2075 fixes=40 cellcb_age_ms=1998 cellcbs=165 fb_fg=1 importance=125 transport=CELL
+1796733504912 2078678243 REQ seq=324 lat_ms=32 n=16 reg_ts_age_ms=14
+1796733504914 2078678244 CELLCB n=16 reg_ts_age_ms=16
+1796733505904 2078679234 AGE seq=325 fix_age_ms=3086 fixes=40 cellcb_age_ms=989 cellcbs=166 fb_fg=1 importance=125 transport=CELL
+1796733505906 2078679236 REQ seq=325 lat_ms=10 n=16 reg_ts_age_ms=1008
+1796733506913 2078680243 AGE seq=326 fix_age_ms=4094 fixes=40 cellcb_age_ms=1997 cellcbs=166 fb_fg=1 importance=125 transport=CELL
+1796733506928 2078680258 CELLCB n=14 reg_ts_age_ms=8
+1796733506934 2078680264 REQ seq=326 lat_ms=28 n=14 reg_ts_age_ms=14
+1796733507926 2078681256 AGE seq=327 fix_age_ms=5106 fixes=40 cellcb_age_ms=995 cellcbs=167 fb_fg=1 importance=125 transport=CELL
+1796733507927 2078681257 REQ seq=327 lat_ms=13 n=14 reg_ts_age_ms=1007
+1796733508937 2078682267 AGE seq=328 fix_age_ms=6118 fixes=40 cellcb_age_ms=2007 cellcbs=167 fb_fg=1 importance=125 transport=CELL
+1796733508953 2078682283 CELLCB n=14 reg_ts_age_ms=10
+1796733508954 2078682285 REQ seq=328 lat_ms=27 n=14 reg_ts_age_ms=11
+1796733509948 2078683278 AGE seq=329 fix_age_ms=7129 fixes=40 cellcb_age_ms=993 cellcbs=168 fb_fg=1 importance=125 transport=CELL
+1796733509949 2078683279 REQ seq=329 lat_ms=10 n=14 reg_ts_age_ms=1006
+1796733510956 2078684286 AGE seq=330 fix_age_ms=8136 fixes=40 cellcb_age_ms=2000 cellcbs=168 fb_fg=1 importance=125 transport=CELL
+1796733510967 2078684297 CELLCB n=16 reg_ts_age_ms=7
+1796733510975 2078684305 REQ seq=330 lat_ms=26 n=16 reg_ts_age_ms=15
+1796733511707 2078685037 FIX age_ms=74 acc_m=6 provider=fused
+1796733511971 2078685301 AGE seq=331 fix_age_ms=330 fixes=41 cellcb_age_ms=996 cellcbs=169 fb_fg=1 importance=125 transport=CELL
+1796733511972 2078685302 REQ seq=331 lat_ms=15 n=16 reg_ts_age_ms=1012
+1796733512992 2078686322 AGE seq=332 fix_age_ms=1347 fixes=41 cellcb_age_ms=2013 cellcbs=169 fb_fg=1 importance=125 transport=CELL
+1796733513010 2078686340 CELLCB n=15 reg_ts_age_ms=16
+1796733513017 2078686347 REQ seq=332 lat_ms=45 n=15 reg_ts_age_ms=23
+1796733514018 2078687348 AGE seq=333 fix_age_ms=2379 fixes=41 cellcb_age_ms=1002 cellcbs=170 fb_fg=1 importance=125 transport=CELL
+1796733514020 2078687350 REQ seq=333 lat_ms=25 n=15 reg_ts_age_ms=1026
+1796733515033 2078688363 AGE seq=334 fix_age_ms=3396 fixes=41 cellcb_age_ms=2019 cellcbs=170 fb_fg=1 importance=125 transport=CELL
+1796733515056 2078688387 CELLCB n=17 reg_ts_age_ms=12
+1796733515057 2078688388 REQ seq=334 lat_ms=37 n=17 reg_ts_age_ms=13
+1796733516061 2078689391 AGE seq=335 fix_age_ms=4415 fixes=41 cellcb_age_ms=992 cellcbs=171 fb_fg=1 importance=125 transport=CELL
+1796733516062 2078689393 REQ seq=335 lat_ms=27 n=17 reg_ts_age_ms=1018
+1796733517073 2078690403 AGE seq=336 fix_age_ms=5438 fixes=41 cellcb_age_ms=2015 cellcbs=171 fb_fg=1 importance=125 transport=CELL
+1796733517098 2078690428 CELLCB n=17 reg_ts_age_ms=8
+1796733517102 2078690432 REQ seq=336 lat_ms=39 n=17 reg_ts_age_ms=12
+1796733518082 2078691412 AGE seq=337 fix_age_ms=6447 fixes=41 cellcb_age_ms=982 cellcbs=172 fb_fg=1 importance=125 transport=CELL
+1796733518082 2078691412 REQ seq=337 lat_ms=8 n=17 reg_ts_age_ms=992
+1796733519092 2078692422 AGE seq=338 fix_age_ms=7458 fixes=41 cellcb_age_ms=1993 cellcbs=172 fb_fg=1 importance=125 transport=CELL
+1796733519104 2078692434 CELLCB n=16 reg_ts_age_ms=9
+1796733519107 2078692437 REQ seq=338 lat_ms=24 n=16 reg_ts_age_ms=12
+1796733520102 2078693432 AGE seq=339 fix_age_ms=8467 fixes=41 cellcb_age_ms=996 cellcbs=173 fb_fg=1 importance=125 transport=CELL
+1796733520103 2078693433 REQ seq=339 lat_ms=10 n=16 reg_ts_age_ms=1008
+1796733520212 2078693543 FIX age_ms=67 acc_m=6 provider=fused
+1796733521110 2078694440 AGE seq=340 fix_age_ms=962 fixes=42 cellcb_age_ms=2004 cellcbs=173 fb_fg=1 importance=125 transport=CELL
+1796733521130 2078694460 CELLCB n=12 reg_ts_age_ms=9
+1796733521134 2078694465 REQ seq=340 lat_ms=31 n=12 reg_ts_age_ms=13
+1796733522120 2078695450 AGE seq=341 fix_age_ms=1971 fixes=42 cellcb_age_ms=987 cellcbs=174 fb_fg=1 importance=125 transport=CELL
+1796733522121 2078695451 REQ seq=341 lat_ms=10 n=12 reg_ts_age_ms=1000
+1796733522308 2078695638 FIX age_ms=31 acc_m=6 provider=fused
+1796733523131 2078696461 AGE seq=342 fix_age_ms=851 fixes=43 cellcb_age_ms=1998 cellcbs=174 fb_fg=1 importance=125 transport=CELL
+1796733523163 2078696493 CELLCB n=18 reg_ts_age_ms=12
+1796733523166 2078696496 REQ seq=342 lat_ms=45 n=18 reg_ts_age_ms=15
+1796733523406 2078696736 FIX age_ms=26 acc_m=7 provider=fused
+1796733524156 2078697486 AGE seq=343 fix_age_ms=763 fixes=44 cellcb_age_ms=980 cellcbs=175 fb_fg=1 importance=125 transport=CELL
+1796733524158 2078697488 REQ seq=343 lat_ms=25 n=18 reg_ts_age_ms=1007
+1796733525167 2078698497 AGE seq=344 fix_age_ms=1784 fixes=44 cellcb_age_ms=2001 cellcbs=175 fb_fg=1 importance=125 transport=CELL
+1796733525187 2078698517 CELLCB n=16 reg_ts_age_ms=12
+1796733525188 2078698518 REQ seq=344 lat_ms=30 n=16 reg_ts_age_ms=13
+1796733526181 2078699511 AGE seq=345 fix_age_ms=2798 fixes=44 cellcb_age_ms=991 cellcbs=176 fb_fg=1 importance=125 transport=CELL
+1796733526182 2078699512 REQ seq=345 lat_ms=13 n=16 reg_ts_age_ms=1007
+1796733527195 2078700525 AGE seq=346 fix_age_ms=3811 fixes=44 cellcb_age_ms=2004 cellcbs=176 fb_fg=1 importance=125 transport=CELL
+1796733527211 2078700541 CELLCB n=19 reg_ts_age_ms=11
+1796733527217 2078700547 REQ seq=346 lat_ms=35 n=19 reg_ts_age_ms=17
+1796733528215 2078701545 AGE seq=347 fix_age_ms=4827 fixes=44 cellcb_age_ms=996 cellcbs=177 fb_fg=1 importance=125 transport=CELL
+1796733528216 2078701547 REQ seq=347 lat_ms=20 n=19 reg_ts_age_ms=1016
+1796733528742 2078702072 FIX age_ms=83 acc_m=9 provider=fused
+1796733529231 2078702561 AGE seq=348 fix_age_ms=567 fixes=45 cellcb_age_ms=2015 cellcbs=177 fb_fg=1 importance=125 transport=CELL
+1796733529254 2078702585 CELLCB n=19 reg_ts_age_ms=15
+1796733529255 2078702586 REQ seq=348 lat_ms=38 n=19 reg_ts_age_ms=16
+1796733530246 2078703576 AGE seq=349 fix_age_ms=1584 fixes=45 cellcb_age_ms=989 cellcbs=178 fb_fg=1 importance=125 transport=CELL
+1796733530247 2078703577 REQ seq=349 lat_ms=14 n=19 reg_ts_age_ms=1008
+1796733531265 2078704596 AGE seq=350 fix_age_ms=2598 fixes=45 cellcb_age_ms=2003 cellcbs=178 fb_fg=1 importance=125 transport=CELL
+1796733531277 2078704607 CELLCB n=13 reg_ts_age_ms=13
+1796733531281 2078704611 REQ seq=350 lat_ms=33 n=13 reg_ts_age_ms=17
+1796733532281 2078705611 AGE seq=351 fix_age_ms=3618 fixes=45 cellcb_age_ms=1000 cellcbs=179 fb_fg=1 importance=125 transport=CELL
+1796733532282 2078705613 REQ seq=351 lat_ms=14 n=13 reg_ts_age_ms=1018
+1796733533293 2078706624 AGE seq=352 fix_age_ms=4631 fixes=45 cellcb_age_ms=2013 cellcbs=179 fb_fg=1 importance=125 transport=CELL
+1796733533310 2078706640 CELLCB n=15 reg_ts_age_ms=10
+1796733533312 2078706642 REQ seq=352 lat_ms=29 n=15 reg_ts_age_ms=12
+1796733534305 2078707635 AGE seq=353 fix_age_ms=5644 fixes=45 cellcb_age_ms=993 cellcbs=180 fb_fg=1 importance=125 transport=CELL
+1796733534306 2078707637 REQ seq=353 lat_ms=11 n=15 reg_ts_age_ms=1006
+1796733535317 2078708648 AGE seq=354 fix_age_ms=6653 fixes=45 cellcb_age_ms=2002 cellcbs=180 fb_fg=1 importance=125 transport=CELL
+1796733535338 2078708669 CELLCB n=14 reg_ts_age_ms=15
+1796733535343 2078708674 REQ seq=354 lat_ms=36 n=14 reg_ts_age_ms=20
+1796733536330 2078709660 AGE seq=355 fix_age_ms=7666 fixes=45 cellcb_age_ms=987 cellcbs=181 fb_fg=1 importance=125 transport=CELL
+1796733536332 2078709662 REQ seq=355 lat_ms=13 n=14 reg_ts_age_ms=1009
+1796733537020 2078710350 FIX age_ms=85 acc_m=8 provider=fused
+1796733537344 2078710674 AGE seq=356 fix_age_ms=408 fixes=46 cellcb_age_ms=2005 cellcbs=181 fb_fg=1 importance=125 transport=CELL
+1796733537368 2078710698 CELLCB n=16 reg_ts_age_ms=11
+1796733537373 2078710703 REQ seq=356 lat_ms=39 n=16 reg_ts_age_ms=15
+1796733538353 2078711683 AGE seq=357 fix_age_ms=1417 fixes=46 cellcb_age_ms=984 cellcbs=182 fb_fg=1 importance=125 transport=CELL
+1796733538354 2078711684 REQ seq=357 lat_ms=8 n=16 reg_ts_age_ms=997
+1796733539362 2078712692 AGE seq=358 fix_age_ms=2425 fixes=46 cellcb_age_ms=1992 cellcbs=182 fb_fg=1 importance=125 transport=CELL
+1796733539382 2078712712 CELLCB n=18 reg_ts_age_ms=12
+1796733539383 2078712713 REQ seq=358 lat_ms=28 n=18 reg_ts_age_ms=14
+1796733540382 2078713712 AGE seq=359 fix_age_ms=3444 fixes=46 cellcb_age_ms=998 cellcbs=183 fb_fg=1 importance=125 transport=CELL
+1796733540383 2078713713 REQ seq=359 lat_ms=19 n=18 reg_ts_age_ms=1014
+1796733541399 2078714729 AGE seq=360 fix_age_ms=4458 fixes=46 cellcb_age_ms=2012 cellcbs=183 fb_fg=1 importance=125 transport=CELL
+1796733541428 2078714759 CELLCB n=19 reg_ts_age_ms=13
+1796733541430 2078714760 REQ seq=360 lat_ms=46 n=19 reg_ts_age_ms=15
+1796733542420 2078715750 AGE seq=361 fix_age_ms=5478 fixes=46 cellcb_age_ms=985 cellcbs=184 fb_fg=1 importance=125 transport=CELL
+1796733542421 2078715751 REQ seq=361 lat_ms=20 n=19 reg_ts_age_ms=1006
+1796733543434 2078716765 AGE seq=362 fix_age_ms=6494 fixes=46 cellcb_age_ms=2001 cellcbs=184 fb_fg=1 importance=125 transport=CELL
+1796733543461 2078716792 CELLCB n=17 reg_ts_age_ms=18
+1796733543463 2078716793 REQ seq=362 lat_ms=42 n=17 reg_ts_age_ms=20
+1796733544445 2078717775 AGE seq=363 fix_age_ms=7508 fixes=46 cellcb_age_ms=982 cellcbs=185 fb_fg=1 importance=125 transport=CELL
+1796733544446 2078717776 REQ seq=363 lat_ms=10 n=17 reg_ts_age_ms=1003
+1796733545460 2078718790 AGE seq=364 fix_age_ms=8518 fixes=46 cellcb_age_ms=1992 cellcbs=185 fb_fg=1 importance=125 transport=CELL
+1796733545479 2078718809 CELLCB n=16 reg_ts_age_ms=12
+1796733545491 2078718821 REQ seq=364 lat_ms=45 n=16 reg_ts_age_ms=24
+1796733545501 2078718831 FIX age_ms=171 acc_m=8 provider=fused
+1796733546470 2078719800 AGE seq=365 fix_age_ms=1138 fixes=47 cellcb_age_ms=989 cellcbs=186 fb_fg=1 importance=125 transport=CELL
+1796733546471 2078719802 REQ seq=365 lat_ms=10 n=16 reg_ts_age_ms=1004
+1796733547483 2078720813 AGE seq=366 fix_age_ms=2150 fixes=47 cellcb_age_ms=2001 cellcbs=186 fb_fg=1 importance=125 transport=CELL
+1796733547509 2078720840 REQ seq=366 lat_ms=37 n=15 reg_ts_age_ms=16
+1796733547511 2078720842 CELLCB n=15 reg_ts_age_ms=18
+1796733548495 2078721825 AGE seq=367 fix_age_ms=3163 fixes=47 cellcb_age_ms=982 cellcbs=187 fb_fg=1 importance=125 transport=CELL
+1796733548495 2078721825 REQ seq=367 lat_ms=11 n=15 reg_ts_age_ms=1002
+1796733549501 2078722831 AGE seq=368 fix_age_ms=4169 fixes=47 cellcb_age_ms=1988 cellcbs=187 fb_fg=1 importance=125 transport=CELL
+1796733549522 2078722852 CELLCB n=14 reg_ts_age_ms=14
+1796733549523 2078722853 REQ seq=368 lat_ms=27 n=14 reg_ts_age_ms=15
+1796733550508 2078723838 AGE seq=369 fix_age_ms=5176 fixes=47 cellcb_age_ms=984 cellcbs=188 fb_fg=1 importance=125 transport=CELL
+1796733550508 2078723838 REQ seq=369 lat_ms=6 n=14 reg_ts_age_ms=1000
+1796733551501 2078724832 FIX age_ms=42 acc_m=7 provider=fused
+1796733551517 2078724847 AGE seq=370 fix_age_ms=56 fixes=48 cellcb_age_ms=1993 cellcbs=188 fb_fg=1 importance=125 transport=CELL
+1796733551547 2078724878 CELLCB n=14 reg_ts_age_ms=12
+1796733551548 2078724879 REQ seq=370 lat_ms=39 n=14 reg_ts_age_ms=13
+1796733552507 2078725837 FIX age_ms=48 acc_m=10 provider=fused
+1796733552528 2078725858 AGE seq=371 fix_age_ms=67 fixes=49 cellcb_age_ms=979 cellcbs=189 fb_fg=1 importance=125 transport=CELL
+1796733552528 2078725859 REQ seq=371 lat_ms=10 n=14 reg_ts_age_ms=993
+1796733553479 2078726809 FIX age_ms=24 acc_m=15 provider=fused
+1796733553538 2078726868 AGE seq=372 fix_age_ms=80 fixes=50 cellcb_age_ms=1988 cellcbs=189 fb_fg=1 importance=125 transport=CELL
+1796733553553 2078726884 CELLCB n=17 reg_ts_age_ms=9
+1796733553555 2078726885 REQ seq=372 lat_ms=26 n=17 reg_ts_age_ms=11
+1796733554489 2078727820 FIX age_ms=35 acc_m=17 provider=fused
+1796733554547 2078727877 AGE seq=373 fix_age_ms=90 fixes=51 cellcb_age_ms=992 cellcbs=190 fb_fg=1 importance=125 transport=CELL
+1796733554554 2078727884 REQ seq=373 lat_ms=14 n=17 reg_ts_age_ms=1009
+1796733555494 2078728824 FIX age_ms=36 acc_m=17 provider=fused
+1796733555563 2078728893 AGE seq=374 fix_age_ms=100 fixes=52 cellcb_age_ms=2005 cellcbs=190 fb_fg=1 importance=125 transport=CELL
+1796733555586 2078728917 CELLCB n=20 reg_ts_age_ms=12
+1796733555589 2078728919 REQ seq=374 lat_ms=41 n=20 reg_ts_age_ms=15
+1796733556489 2078729819 FIX age_ms=29 acc_m=20 provider=fused
+1796733556575 2078729906 AGE seq=375 fix_age_ms=112 fixes=53 cellcb_age_ms=986 cellcbs=191 fb_fg=1 importance=125 transport=CELL
+1796733556577 2078729908 REQ seq=375 lat_ms=13 n=20 reg_ts_age_ms=1003
+1796733557497 2078730828 FIX age_ms=30 acc_m=23 provider=fused
+1796733557590 2078730920 AGE seq=376 fix_age_ms=119 fixes=54 cellcb_age_ms=2000 cellcbs=191 fb_fg=1 importance=125 transport=CELL
+1796733557609 2078730939 CELLCB n=17 reg_ts_age_ms=12
+1796733557613 2078730944 REQ seq=376 lat_ms=36 n=17 reg_ts_age_ms=17
+1796733558501 2078731831 FIX age_ms=37 acc_m=25 provider=fused
+1796733558611 2078731941 AGE seq=377 fix_age_ms=136 fixes=55 cellcb_age_ms=992 cellcbs=192 fb_fg=1 importance=125 transport=CELL
+1796733558612 2078731942 REQ seq=377 lat_ms=20 n=17 reg_ts_age_ms=1016
+1796733559501 2078732831 FIX age_ms=26 acc_m=30 provider=fused
+1796733559631 2078732962 AGE seq=378 fix_age_ms=153 fixes=56 cellcb_age_ms=2018 cellcbs=192 fb_fg=1 importance=125 transport=CELL
+1796733559668 2078732999 CELLCB n=17 reg_ts_age_ms=17
+1796733559670 2078733000 REQ seq=378 lat_ms=53 n=17 reg_ts_age_ms=18
+1796733560500 2078733830 FIX age_ms=39 acc_m=36 provider=fused
+1796733560659 2078733989 AGE seq=379 fix_age_ms=195 fixes=57 cellcb_age_ms=988 cellcbs=193 fb_fg=1 importance=125 transport=CELL
+1796733560660 2078733990 REQ seq=379 lat_ms=26 n=17 reg_ts_age_ms=1009
+1796733561477 2078734807 FIX age_ms=19 acc_m=39 provider=fused
+1796733561674 2078735004 AGE seq=380 fix_age_ms=213 fixes=58 cellcb_age_ms=2003 cellcbs=193 fb_fg=1 importance=125 transport=CELL
+1796733561700 2078735030 REQ seq=380 lat_ms=40 n=15 reg_ts_age_ms=20
+1796733561702 2078735032 CELLCB n=15 reg_ts_age_ms=22
+1796733562485 2078735815 FIX age_ms=26 acc_m=44 provider=fused
+1796733562685 2078736015 AGE seq=381 fix_age_ms=223 fixes=59 cellcb_age_ms=980 cellcbs=194 fb_fg=1 importance=125 transport=CELL
+1796733562686 2078736016 REQ seq=381 lat_ms=10 n=15 reg_ts_age_ms=1006
+1796733563501 2078736831 FIX age_ms=39 acc_m=44 provider=fused
+1796733563704 2078737035 AGE seq=382 fix_age_ms=235 fixes=60 cellcb_age_ms=1995 cellcbs=194 fb_fg=1 importance=125 transport=CELL
+1796733563732 2078737062 REQ seq=382 lat_ms=46 n=15 reg_ts_age_ms=20
+1796733563733 2078737064 CELLCB n=15 reg_ts_age_ms=21
+1796733564490 2078737821 FIX age_ms=32 acc_m=40 provider=fused
+1796733564714 2078738045 AGE seq=383 fix_age_ms=254 fixes=61 cellcb_age_ms=979 cellcbs=195 fb_fg=1 importance=125 transport=CELL
+1796733564716 2078738046 REQ seq=383 lat_ms=10 n=15 reg_ts_age_ms=1004
+1796733565493 2078738823 FIX age_ms=33 acc_m=37 provider=fused
+1796733565732 2078739063 AGE seq=384 fix_age_ms=266 fixes=62 cellcb_age_ms=1993 cellcbs=195 fb_fg=1 importance=125 transport=CELL
+1796733565752 2078739083 CELLCB n=14 reg_ts_age_ms=15
+1796733565754 2078739084 REQ seq=384 lat_ms=37 n=14 reg_ts_age_ms=17
+1796733566493 2078739823 FIX age_ms=28 acc_m=32 provider=fused
+1796733566756 2078740086 AGE seq=385 fix_age_ms=286 fixes=63 cellcb_age_ms=999 cellcbs=196 fb_fg=1 importance=125 transport=CELL
+1796733566758 2078740088 REQ seq=385 lat_ms=23 n=14 reg_ts_age_ms=1021
+1796733567503 2078740833 FIX age_ms=37 acc_m=29 provider=fused
+1796733567777 2078741107 AGE seq=386 fix_age_ms=304 fixes=64 cellcb_age_ms=2018 cellcbs=196 fb_fg=1 importance=125 transport=CELL
+1796733567803 2078741133 CELLCB n=14 reg_ts_age_ms=19
+1796733567804 2078741134 REQ seq=386 lat_ms=45 n=14 reg_ts_age_ms=20
+1796733568497 2078741827 FIX age_ms=35 acc_m=27 provider=fused
+1796733568789 2078742119 AGE seq=387 fix_age_ms=325 fixes=65 cellcb_age_ms=984 cellcbs=197 fb_fg=1 importance=125 transport=CELL
+1796733568790 2078742120 REQ seq=387 lat_ms=10 n=14 reg_ts_age_ms=1006
+1796733569499 2078742830 FIX age_ms=37 acc_m=29 provider=fused
+1796733569804 2078743135 AGE seq=388 fix_age_ms=337 fixes=66 cellcb_age_ms=1996 cellcbs=197 fb_fg=1 importance=125 transport=CELL
+1796733569824 2078743154 CELLCB n=17 reg_ts_age_ms=11
+1796733569829 2078743159 REQ seq=388 lat_ms=39 n=17 reg_ts_age_ms=18
+1796733570479 2078743809 FIX age_ms=21 acc_m=30 provider=fused
+1796733570817 2078744147 AGE seq=389 fix_age_ms=356 fixes=67 cellcb_age_ms=992 cellcbs=198 fb_fg=1 importance=125 transport=CELL
+1796733570819 2078744149 REQ seq=389 lat_ms=12 n=17 reg_ts_age_ms=1008
+1796733571493 2078744823 FIX age_ms=30 acc_m=29 provider=fused
+1796733571847 2078745178 AGE seq=390 fix_age_ms=374 fixes=68 cellcb_age_ms=2015 cellcbs=198 fb_fg=1 importance=125 transport=CELL
+1796733571868 2078745198 CELLCB n=18 reg_ts_age_ms=9
+1796733571870 2078745200 REQ seq=390 lat_ms=51 n=18 reg_ts_age_ms=11
+1796733572496 2078745826 FIX age_ms=34 acc_m=28 provider=fused
+1796733572866 2078746196 AGE seq=391 fix_age_ms=398 fixes=69 cellcb_age_ms=992 cellcbs=199 fb_fg=1 importance=125 transport=CELL
+1796733572868 2078746198 REQ seq=391 lat_ms=18 n=18 reg_ts_age_ms=1008
+1796733573508 2078746839 FIX age_ms=41 acc_m=26 provider=fused
+1796733573888 2078747218 AGE seq=392 fix_age_ms=414 fixes=70 cellcb_age_ms=2013 cellcbs=199 fb_fg=1 importance=125 transport=CELL
+1796733573915 2078747245 REQ seq=392 lat_ms=47 n=16 reg_ts_age_ms=13
+1796733573916 2078747246 CELLCB n=16 reg_ts_age_ms=14
+1796733574502 2078747832 FIX age_ms=39 acc_m=25 provider=fused
+1796733574906 2078748236 AGE seq=393 fix_age_ms=438 fixes=71 cellcb_age_ms=985 cellcbs=200 fb_fg=1 importance=125 transport=CELL
+1796733574907 2078748238 REQ seq=393 lat_ms=15 n=16 reg_ts_age_ms=1005
+1796733575499 2078748829 FIX age_ms=38 acc_m=24 provider=fused
+1796733575934 2078749264 AGE seq=394 fix_age_ms=455 fixes=72 cellcb_age_ms=2000 cellcbs=200 fb_fg=1 importance=125 transport=CELL
+1796733575941 2078749271 CELLCB n=13 reg_ts_age_ms=14
+1796733575942 2078749273 REQ seq=394 lat_ms=34 n=13 reg_ts_age_ms=15
+1796733576484 2078749815 FIX age_ms=24 acc_m=23 provider=fused
+1796733576953 2078750283 AGE seq=395 fix_age_ms=488 fixes=73 cellcb_age_ms=1007 cellcbs=201 fb_fg=1 importance=125 transport=CELL
+1796733576955 2078750285 REQ seq=395 lat_ms=19 n=13 reg_ts_age_ms=1028
+1796733577507 2078750837 FIX age_ms=51 acc_m=24 provider=fused
+1796733577971 2078751302 AGE seq=396 fix_age_ms=510 fixes=74 cellcb_age_ms=2025 cellcbs=201 fb_fg=1 importance=125 transport=CELL
+1796733577986 2078751316 CELLCB n=13 reg_ts_age_ms=9
+1796733577986 2078751316 REQ seq=396 lat_ms=31 n=13 reg_ts_age_ms=9
+1796733578495 2078751825 FIX age_ms=35 acc_m=25 provider=fused
+1796733578984 2078752315 AGE seq=397 fix_age_ms=521 fixes=75 cellcb_age_ms=995 cellcbs=202 fb_fg=1 importance=125 transport=CELL
+1796733578985 2078752315 REQ seq=397 lat_ms=12 n=13 reg_ts_age_ms=1008
+1796733579470 2078752800 FIX age_ms=14 acc_m=27 provider=fused
+1796733580016 2078753346 AGE seq=398 fix_age_ms=542 fixes=76 cellcb_age_ms=2012 cellcbs=202 fb_fg=1 importance=125 transport=CELL
+1796733580039 2078753369 CELLCB n=12 reg_ts_age_ms=29
+1796733580041 2078753371 REQ seq=398 lat_ms=55 n=12 reg_ts_age_ms=31
+1796733580484 2078753814 FIX age_ms=22 acc_m=27 provider=fused
+1796733581029 2078754359 AGE seq=399 fix_age_ms=565 fixes=77 cellcb_age_ms=988 cellcbs=203 fb_fg=1 importance=125 transport=CELL
+1796733581030 2078754360 REQ seq=399 lat_ms=11 n=12 reg_ts_age_ms=1020
+1796733581484 2078754815 FIX age_ms=27 acc_m=25 provider=fused
+1796733582043 2078755373 AGE seq=400 fix_age_ms=582 fixes=78 cellcb_age_ms=2000 cellcbs=203 fb_fg=1 importance=125 transport=CELL
+1796733582069 2078755399 CELLCB n=15 reg_ts_age_ms=10
+1796733582074 2078755404 REQ seq=400 lat_ms=44 n=15 reg_ts_age_ms=15
+1796733582485 2078755816 FIX age_ms=24 acc_m=23 provider=fused
+1796733583060 2078756390 AGE seq=401 fix_age_ms=596 fixes=79 cellcb_age_ms=988 cellcbs=204 fb_fg=1 importance=125 transport=CELL
+1796733583062 2078756392 REQ seq=401 lat_ms=16 n=15 reg_ts_age_ms=1002
+1796733583495 2078756825 FIX age_ms=29 acc_m=20 provider=fused
+1796733584094 2078757425 AGE seq=402 fix_age_ms=616 fixes=80 cellcb_age_ms=2013 cellcbs=204 fb_fg=1 importance=125 transport=CELL
+1796733584122 2078757452 CELLCB n=16 reg_ts_age_ms=19
+1796733584123 2078757453 REQ seq=402 lat_ms=61 n=16 reg_ts_age_ms=20
+1796733584497 2078757828 FIX age_ms=33 acc_m=18 provider=fused
+1796733585114 2078758444 AGE seq=403 fix_age_ms=645 fixes=81 cellcb_age_ms=987 cellcbs=205 fb_fg=1 importance=125 transport=CELL
+1796733585116 2078758446 REQ seq=403 lat_ms=19 n=16 reg_ts_age_ms=1013
+1796733585499 2078758829 FIX age_ms=40 acc_m=15 provider=fused
+1796733586132 2078759462 AGE seq=404 fix_age_ms=670 fixes=82 cellcb_age_ms=2007 cellcbs=205 fb_fg=1 importance=125 transport=CELL
+1796733586148 2078759478 CELLCB n=16 reg_ts_age_ms=10
+1796733586150 2078759480 REQ seq=404 lat_ms=34 n=16 reg_ts_age_ms=12
+1796733586492 2078759822 FIX age_ms=30 acc_m=14 provider=fused
+1796733587151 2078760482 AGE seq=405 fix_age_ms=685 fixes=83 cellcb_age_ms=999 cellcbs=206 fb_fg=1 importance=125 transport=CELL
+1796733587154 2078760484 REQ seq=405 lat_ms=20 n=16 reg_ts_age_ms=1016
+1796733587499 2078760829 FIX age_ms=37 acc_m=14 provider=fused
+1796733588172 2078761502 AGE seq=406 fix_age_ms=705 fixes=84 cellcb_age_ms=2019 cellcbs=206 fb_fg=1 importance=125 transport=CELL
+1796733588197 2078761528 REQ seq=406 lat_ms=43 n=13 reg_ts_age_ms=16
+1796733588198 2078761529 CELLCB n=13 reg_ts_age_ms=17
+1796733588471 2078761801 FIX age_ms=102 acc_m=14 provider=fused
+1796733589194 2078762524 AGE seq=407 fix_age_ms=821 fixes=85 cellcb_age_ms=992 cellcbs=207 fb_fg=1 importance=125 transport=CELL
+1796733589196 2078762526 REQ seq=407 lat_ms=22 n=13 reg_ts_age_ms=1015
+1796733589493 2078762823 FIX age_ms=26 acc_m=13 provider=fused
+1796733590209 2078763539 AGE seq=408 fix_age_ms=736 fixes=86 cellcb_age_ms=2005 cellcbs=207 fb_fg=1 importance=125 transport=CELL
+1796733590224 2078763554 CELLCB n=16 reg_ts_age_ms=9
+1796733590226 2078763557 REQ seq=408 lat_ms=30 n=16 reg_ts_age_ms=11
+1796733590494 2078763824 FIX age_ms=32 acc_m=12 provider=fused
+1796733591229 2078764560 AGE seq=409 fix_age_ms=761 fixes=87 cellcb_age_ms=999 cellcbs=208 fb_fg=1 importance=125 transport=CELL
+1796733591231 2078764562 REQ seq=409 lat_ms=20 n=16 reg_ts_age_ms=1016
+1796733591500 2078764830 FIX age_ms=29 acc_m=12 provider=fused
+1796733592247 2078765577 AGE seq=410 fix_age_ms=770 fixes=88 cellcb_age_ms=2017 cellcbs=208 fb_fg=1 importance=125 transport=CELL
+1796733592274 2078765604 CELLCB n=16 reg_ts_age_ms=16
+1796733592279 2078765609 REQ seq=410 lat_ms=47 n=16 reg_ts_age_ms=21
+1796733592512 2078765842 FIX age_ms=43 acc_m=11 provider=fused
+1796733593267 2078766597 AGE seq=411 fix_age_ms=797 fixes=89 cellcb_age_ms=990 cellcbs=209 fb_fg=1 importance=125 transport=CELL
+1796733593269 2078766599 REQ seq=411 lat_ms=19 n=16 reg_ts_age_ms=1011
+1796733593494 2078766824 FIX age_ms=36 acc_m=11 provider=fused
+1796733594282 2078767613 AGE seq=412 fix_age_ms=820 fixes=90 cellcb_age_ms=2004 cellcbs=209 fb_fg=1 importance=125 transport=CELL
+1796733594316 2078767646 CELLCB n=16 reg_ts_age_ms=19
+1796733594321 2078767652 REQ seq=412 lat_ms=52 n=16 reg_ts_age_ms=25
+1796733594493 2078767824 FIX age_ms=34 acc_m=11 provider=fused
+1796733595317 2078768648 AGE seq=413 fix_age_ms=850 fixes=91 cellcb_age_ms=994 cellcbs=210 fb_fg=1 importance=125 transport=CELL
+1796733595323 2078768653 REQ seq=413 lat_ms=36 n=16 reg_ts_age_ms=1027
+1796733595499 2078768829 FIX age_ms=38 acc_m=11 provider=fused
+1796733596343 2078769673 AGE seq=414 fix_age_ms=875 fixes=92 cellcb_age_ms=2021 cellcbs=210 fb_fg=1 importance=125 transport=CELL
+1796733596384 2078769714 REQ seq=414 lat_ms=60 n=17 reg_ts_age_ms=25
+1796733596385 2078769715 CELLCB n=17 reg_ts_age_ms=27
+1796733596484 2078769814 FIX age_ms=24 acc_m=11 provider=fused
+1796733597357 2078770687 AGE seq=415 fix_age_ms=894 fixes=93 cellcb_age_ms=969 cellcbs=211 fb_fg=1 importance=125 transport=CELL
+1796733597359 2078770689 REQ seq=415 lat_ms=14 n=17 reg_ts_age_ms=1001
+1796733597500 2078770830 FIX age_ms=36 acc_m=11 provider=fused
+1796733598378 2078771708 AGE seq=416 fix_age_ms=907 fixes=94 cellcb_age_ms=1986 cellcbs=211 fb_fg=1 importance=125 transport=CELL
+1796733598406 2078771736 CELLCB n=14 reg_ts_age_ms=20
+1796733598408 2078771738 REQ seq=416 lat_ms=48 n=14 reg_ts_age_ms=21
+1796733598491 2078771821 FIX age_ms=34 acc_m=12 provider=fused
+1796733599396 2078772726 AGE seq=417 fix_age_ms=934 fixes=95 cellcb_age_ms=985 cellcbs=212 fb_fg=1 importance=125 transport=CELL
+1796733599398 2078772728 REQ seq=417 lat_ms=18 n=14 reg_ts_age_ms=1012
+1796733599505 2078772835 FIX age_ms=33 acc_m=12 provider=fused
+1796733600424 2078773754 AGE seq=418 fix_age_ms=946 fixes=96 cellcb_age_ms=2012 cellcbs=212 fb_fg=1 importance=125 transport=CELL
+1796733600458 2078773788 REQ seq=418 lat_ms=54 n=15 reg_ts_age_ms=24
+1796733600459 2078773789 CELLCB n=15 reg_ts_age_ms=25
+1796733600484 2078773814 FIX age_ms=24 acc_m=12 provider=fused
+1796733601442 2078774772 AGE seq=419 fix_age_ms=979 fixes=97 cellcb_age_ms=980 cellcbs=213 fb_fg=1 importance=125 transport=CELL
+1796733601444 2078774774 REQ seq=419 lat_ms=15 n=15 reg_ts_age_ms=1010
+1796733601494 2078774825 FIX age_ms=35 acc_m=13 provider=fused
+1796733602463 2078775794 AGE seq=420 fix_age_ms=1001 fixes=98 cellcb_age_ms=2001 cellcbs=213 fb_fg=1 importance=125 transport=CELL
+1796733602486 2078775816 FIX age_ms=32 acc_m=14 provider=fused
+1796733602488 2078775818 CELLCB n=15 reg_ts_age_ms=19
+1796733602492 2078775822 REQ seq=420 lat_ms=48 n=15 reg_ts_age_ms=23
+1796733603478 2078776808 AGE seq=421 fix_age_ms=1020 fixes=99 cellcb_age_ms=986 cellcbs=214 fb_fg=1 importance=125 transport=CELL
+1796733603478 2078776808 REQ seq=421 lat_ms=11 n=15 reg_ts_age_ms=1009
+1796733603512 2078776842 FIX age_ms=53 acc_m=16 provider=fused
+1796733604505 2078777835 AGE seq=422 fix_age_ms=1038 fixes=100 cellcb_age_ms=2009 cellcbs=214 fb_fg=1 importance=125 transport=CELL
+1796733604505 2078777836 FIX age_ms=46 acc_m=16 provider=fused
+1796733604521 2078777852 CELLCB n=16 reg_ts_age_ms=8
+1796733604526 2078777857 REQ seq=422 lat_ms=46 n=16 reg_ts_age_ms=13
+1796733605474 2078778804 FIX age_ms=15 acc_m=18 provider=fused
+1796733605511 2078778841 AGE seq=423 fix_age_ms=51 fixes=102 cellcb_age_ms=989 cellcbs=215 fb_fg=1 importance=125 transport=CELL
+1796733605512 2078778842 REQ seq=423 lat_ms=6 n=16 reg_ts_age_ms=999
+1796733606473 2078779803 FIX age_ms=18 acc_m=19 provider=fused
+1796733606519 2078779849 AGE seq=424 fix_age_ms=62 fixes=103 cellcb_age_ms=1996 cellcbs=215 fb_fg=1 importance=125 transport=CELL
+1796733606536 2078779866 CELLCB n=15 reg_ts_age_ms=7
+1796733606537 2078779867 REQ seq=424 lat_ms=25 n=15 reg_ts_age_ms=8
+1796733607492 2078780822 FIX age_ms=32 acc_m=19 provider=fused
+1796733607529 2078780859 AGE seq=425 fix_age_ms=66 fixes=104 cellcb_age_ms=990 cellcbs=216 fb_fg=1 importance=125 transport=CELL
+1796733607531 2078780861 REQ seq=425 lat_ms=11 n=15 reg_ts_age_ms=1002
+1796733608476 2078781806 FIX age_ms=19 acc_m=19 provider=fused
+1796733608542 2078781872 AGE seq=426 fix_age_ms=81 fixes=105 cellcb_age_ms=2002 cellcbs=216 fb_fg=1 importance=125 transport=CELL
+1796733608564 2078781894 CELLCB n=15 reg_ts_age_ms=15
+1796733608565 2078781895 REQ seq=426 lat_ms=34 n=15 reg_ts_age_ms=16
+1796733609499 2078782829 FIX age_ms=34 acc_m=18 provider=fused
+1796733609556 2078782887 AGE seq=427 fix_age_ms=88 fixes=106 cellcb_age_ms=989 cellcbs=217 fb_fg=1 importance=125 transport=CELL
+1796733609558 2078782888 REQ seq=427 lat_ms=14 n=15 reg_ts_age_ms=1009
+1796733610488 2078783819 FIX age_ms=22 acc_m=18 provider=fused
+1796733610566 2078783896 AGE seq=428 fix_age_ms=97 fixes=107 cellcb_age_ms=1999 cellcbs=217 fb_fg=1 importance=125 transport=CELL
+1796733610592 2078783922 CELLCB n=14 reg_ts_age_ms=21
+1796733610597 2078783927 REQ seq=428 lat_ms=39 n=14 reg_ts_age_ms=26
+1796733611486 2078784816 FIX age_ms=29 acc_m=19 provider=fused
+1796733611580 2078784910 AGE seq=429 fix_age_ms=117 fixes=108 cellcb_age_ms=982 cellcbs=218 fb_fg=1 importance=125 transport=CELL
+1796733611582 2078784912 REQ seq=429 lat_ms=15 n=14 reg_ts_age_ms=1011
+1796733612485 2078785815 FIX age_ms=25 acc_m=20 provider=fused
+1796733612593 2078785923 AGE seq=430 fix_age_ms=129 fixes=109 cellcb_age_ms=1997 cellcbs=218 fb_fg=1 importance=125 transport=CELL
+1796733612612 2078785943 CELLCB n=16 reg_ts_age_ms=12
+1796733612614 2078785944 REQ seq=430 lat_ms=32 n=16 reg_ts_age_ms=14
+1796733613490 2078786821 FIX age_ms=33 acc_m=23 provider=fused
+1796733613605 2078786935 AGE seq=431 fix_age_ms=145 fixes=110 cellcb_age_ms=990 cellcbs=219 fb_fg=1 importance=125 transport=CELL
+1796733613608 2078786938 REQ seq=431 lat_ms=14 n=16 reg_ts_age_ms=1008
+1796733614490 2078787820 FIX age_ms=26 acc_m=24 provider=fused
+1796733614617 2078787947 AGE seq=432 fix_age_ms=149 fixes=111 cellcb_age_ms=2001 cellcbs=219 fb_fg=1 importance=125 transport=CELL
+1796733614634 2078787964 CELLCB n=20 reg_ts_age_ms=9
+1796733614636 2078787966 REQ seq=432 lat_ms=30 n=20 reg_ts_age_ms=11
+1796733615492 2078788822 FIX age_ms=30 acc_m=24 provider=fused
+1796733615632 2078788962 AGE seq=433 fix_age_ms=167 fixes=112 cellcb_age_ms=995 cellcbs=220 fb_fg=1 importance=125 transport=CELL
+1796733615634 2078788964 REQ seq=433 lat_ms=15 n=20 reg_ts_age_ms=1009
+1796733616501 2078789832 FIX age_ms=42 acc_m=25 provider=fused
+1796733616653 2078789983 AGE seq=434 fix_age_ms=183 fixes=113 cellcb_age_ms=2009 cellcbs=220 fb_fg=1 importance=125 transport=CELL
+1796733616684 2078790014 REQ seq=434 lat_ms=48 n=23 reg_ts_age_ms=15
+1796733616696 2078790026 CELLCB n=23 reg_ts_age_ms=28
+1796733617494 2078790824 FIX age_ms=36 acc_m=25 provider=fused
+1796733617665 2078790995 AGE seq=435 fix_age_ms=205 fixes=114 cellcb_age_ms=967 cellcbs=221 fb_fg=1 importance=125 transport=CELL
+1796733617666 2078790996 REQ seq=435 lat_ms=11 n=23 reg_ts_age_ms=998
+1796733618474 2078791804 FIX age_ms=16 acc_m=25 provider=fused
+1796733618675 2078792005 AGE seq=436 fix_age_ms=215 fixes=115 cellcb_age_ms=1977 cellcbs=221 fb_fg=1 importance=125 transport=CELL
+1796733618698 2078792028 CELLCB n=18 reg_ts_age_ms=8
+1796733618703 2078792033 REQ seq=436 lat_ms=36 n=18 reg_ts_age_ms=13
+1796733619484 2078792814 FIX age_ms=17 acc_m=26 provider=fused
+1796733619683 2078793013 AGE seq=437 fix_age_ms=215 fixes=116 cellcb_age_ms=984 cellcbs=222 fb_fg=1 importance=125 transport=CELL
+1796733619684 2078793014 REQ seq=437 lat_ms=7 n=18 reg_ts_age_ms=994
+1796733620492 2078793822 FIX age_ms=32 acc_m=28 provider=fused
+1796733620698 2078794028 AGE seq=438 fix_age_ms=235 fixes=117 cellcb_age_ms=1997 cellcbs=222 fb_fg=1 importance=125 transport=CELL
+1796733620718 2078794049 CELLCB n=20 reg_ts_age_ms=13
+1796733620728 2078794058 REQ seq=438 lat_ms=44 n=20 reg_ts_age_ms=23
+1796733621494 2078794824 FIX age_ms=30 acc_m=32 provider=fused
+1796733621714 2078795044 AGE seq=439 fix_age_ms=245 fixes=118 cellcb_age_ms=991 cellcbs=223 fb_fg=1 importance=125 transport=CELL
+1796733621716 2078795046 REQ seq=439 lat_ms=16 n=20 reg_ts_age_ms=1011
+1796733622501 2078795831 FIX age_ms=33 acc_m=34 provider=fused
+1796733622738 2078796068 AGE seq=440 fix_age_ms=257 fixes=119 cellcb_age_ms=2007 cellcbs=223 fb_fg=1 importance=125 transport=CELL
+1796733622761 2078796091 CELLCB n=18 reg_ts_age_ms=22
+1796733622762 2078796092 REQ seq=440 lat_ms=46 n=18 reg_ts_age_ms=23
+1796733623490 2078796820 FIX age_ms=30 acc_m=32 provider=fused
+1796733623757 2078797087 AGE seq=441 fix_age_ms=293 fixes=120 cellcb_age_ms=992 cellcbs=224 fb_fg=1 importance=125 transport=CELL
+1796733623758 2078797089 REQ seq=441 lat_ms=18 n=18 reg_ts_age_ms=1019
+1796733624497 2078797828 FIX age_ms=39 acc_m=31 provider=fused
+1796733624784 2078798115 AGE seq=442 fix_age_ms=321 fixes=121 cellcb_age_ms=2019 cellcbs=224 fb_fg=1 importance=125 transport=CELL
+1796733624802 2078798132 CELLCB n=15 reg_ts_age_ms=11
+1796733624805 2078798135 REQ seq=442 lat_ms=45 n=15 reg_ts_age_ms=14
+1796733625495 2078798825 FIX age_ms=23 acc_m=28 provider=fused
+1796733625794 2078799124 AGE seq=443 fix_age_ms=320 fixes=122 cellcb_age_ms=990 cellcbs=225 fb_fg=1 importance=125 transport=CELL
+1796733625795 2078799126 REQ seq=443 lat_ms=9 n=15 reg_ts_age_ms=1004
+1796733626488 2078799819 FIX age_ms=27 acc_m=28 provider=fused
+1796733626810 2078800140 AGE seq=444 fix_age_ms=345 fixes=123 cellcb_age_ms=2004 cellcbs=225 fb_fg=1 importance=125 transport=CELL
+1796733626828 2078800158 CELLCB n=19 reg_ts_age_ms=10
+1796733626831 2078800162 REQ seq=444 lat_ms=35 n=19 reg_ts_age_ms=13
+1796733627496 2078800826 FIX age_ms=33 acc_m=26 provider=fused
+1796733627821 2078801152 AGE seq=445 fix_age_ms=356 fixes=124 cellcb_age_ms=991 cellcbs=226 fb_fg=1 importance=125 transport=CELL
+1796733627823 2078801153 REQ seq=445 lat_ms=11 n=19 reg_ts_age_ms=1005
+1796733628492 2078801822 FIX age_ms=20 acc_m=26 provider=fused
+1796733628835 2078802165 AGE seq=446 fix_age_ms=358 fixes=125 cellcb_age_ms=2002 cellcbs=226 fb_fg=1 importance=125 transport=CELL
+1796733628855 2078802185 CELLCB n=13 reg_ts_age_ms=16
+1796733628857 2078802188 REQ seq=446 lat_ms=34 n=13 reg_ts_age_ms=18
+1796733629483 2078802814 FIX age_ms=26 acc_m=28 provider=fused
+1796733629851 2078803181 AGE seq=447 fix_age_ms=388 fixes=126 cellcb_age_ms=991 cellcbs=227 fb_fg=1 importance=125 transport=CELL
+1796733629853 2078803183 REQ seq=447 lat_ms=16 n=13 reg_ts_age_ms=1014
+1796733630496 2078803826 FIX age_ms=30 acc_m=31 provider=fused
+1796733630874 2078804204 AGE seq=448 fix_age_ms=404 fixes=127 cellcb_age_ms=2015 cellcbs=227 fb_fg=1 importance=125 transport=CELL
+1796733630897 2078804227 CELLCB n=17 reg_ts_age_ms=11
+1796733630900 2078804230 REQ seq=448 lat_ms=47 n=17 reg_ts_age_ms=14
+1796733631496 2078804826 FIX age_ms=25 acc_m=33 provider=fused
+1796733631886 2078805216 AGE seq=449 fix_age_ms=412 fixes=128 cellcb_age_ms=986 cellcbs=228 fb_fg=1 importance=125 transport=CELL
+1796733631887 2078805217 REQ seq=449 lat_ms=11 n=17 reg_ts_age_ms=1001
+1796733632496 2078805826 FIX age_ms=31 acc_m=32 provider=fused
+1796733632906 2078806236 AGE seq=450 fix_age_ms=432 fixes=129 cellcb_age_ms=2000 cellcbs=228 fb_fg=1 importance=125 transport=CELL
+1796733632944 2078806274 REQ seq=450 lat_ms=55 n=19 reg_ts_age_ms=19
+1796733632945 2078806275 CELLCB n=19 reg_ts_age_ms=21
+1796733633498 2078806828 FIX age_ms=23 acc_m=31 provider=fused
+1796733633932 2078807262 AGE seq=451 fix_age_ms=449 fixes=130 cellcb_age_ms=979 cellcbs=229 fb_fg=1 importance=125 transport=CELL
+1796733633936 2078807266 REQ seq=451 lat_ms=29 n=19 reg_ts_age_ms=1012
+1796733634486 2078807816 FIX age_ms=27 acc_m=29 provider=fused
+1796733634964 2078808294 AGE seq=452 fix_age_ms=499 fixes=131 cellcb_age_ms=2013 cellcbs=229 fb_fg=1 importance=125 transport=CELL
+1796733634985 2078808316 CELLCB n=21 reg_ts_age_ms=14
+1796733634987 2078808317 REQ seq=452 lat_ms=51 n=21 reg_ts_age_ms=16
+1796733635500 2078808830 FIX age_ms=41 acc_m=30 provider=fused
+1796733635976 2078809306 AGE seq=453 fix_age_ms=513 fixes=132 cellcb_age_ms=987 cellcbs=230 fb_fg=1 importance=125 transport=CELL
+1796733635977 2078809307 REQ seq=453 lat_ms=11 n=21 reg_ts_age_ms=1006
+1796733636491 2078809821 FIX age_ms=28 acc_m=26 provider=fused
+1796733636997 2078810327 AGE seq=454 fix_age_ms=528 fixes=133 cellcb_age_ms=2006 cellcbs=230 fb_fg=1 importance=125 transport=CELL
+1796733637015 2078810345 CELLCB n=17 reg_ts_age_ms=14
+1796733637017 2078810347 REQ seq=454 lat_ms=38 n=17 reg_ts_age_ms=16
+1796733637491 2078810821 FIX age_ms=31 acc_m=29 provider=fused
+1796733638015 2078811345 AGE seq=455 fix_age_ms=550 fixes=134 cellcb_age_ms=995 cellcbs=231 fb_fg=1 importance=125 transport=CELL
+1796733638016 2078811347 REQ seq=455 lat_ms=17 n=17 reg_ts_age_ms=1015
+1796733638490 2078811820 FIX age_ms=32 acc_m=32 provider=fused
+1796733639039 2078812369 AGE seq=456 fix_age_ms=570 fixes=135 cellcb_age_ms=2013 cellcbs=231 fb_fg=1 importance=125 transport=CELL
+1796733639053 2078812383 CELLCB n=17 reg_ts_age_ms=10
+1796733639056 2078812386 REQ seq=456 lat_ms=39 n=17 reg_ts_age_ms=13
+1796733639493 2078812823 FIX age_ms=25 acc_m=36 provider=fused
+1796733640052 2078813382 AGE seq=457 fix_age_ms=581 fixes=136 cellcb_age_ms=996 cellcbs=232 fb_fg=1 importance=125 transport=CELL
+1796733640053 2078813383 REQ seq=457 lat_ms=13 n=17 reg_ts_age_ms=1010
+1796733640489 2078813820 FIX age_ms=28 acc_m=36 provider=fused
+1796733641078 2078814408 AGE seq=458 fix_age_ms=609 fixes=137 cellcb_age_ms=2017 cellcbs=232 fb_fg=1 importance=125 transport=CELL
+1796733641094 2078814425 REQ seq=458 lat_ms=40 n=16 reg_ts_age_ms=16
+1796733641095 2078814426 CELLCB n=16 reg_ts_age_ms=18
+1796733641484 2078814814 FIX age_ms=22 acc_m=34 provider=fused
+1796733642089 2078815420 AGE seq=459 fix_age_ms=624 fixes=138 cellcb_age_ms=990 cellcbs=233 fb_fg=1 importance=125 transport=CELL
+1796733642091 2078815421 REQ seq=459 lat_ms=11 n=16 reg_ts_age_ms=1013
+1796733642486 2078815816 FIX age_ms=23 acc_m=33 provider=fused
+1796733643099 2078816429 AGE seq=460 fix_age_ms=633 fixes=139 cellcb_age_ms=2000 cellcbs=233 fb_fg=1 importance=125 transport=CELL
+1796733643114 2078816445 CELLCB n=16 reg_ts_age_ms=7
+1796733643116 2078816446 REQ seq=460 lat_ms=25 n=16 reg_ts_age_ms=9
+1796733643480 2078816810 FIX age_ms=14 acc_m=31 provider=fused
+1796733644107 2078817437 AGE seq=461 fix_age_ms=639 fixes=140 cellcb_age_ms=991 cellcbs=234 fb_fg=1 importance=125 transport=CELL
+1796733644109 2078817439 REQ seq=461 lat_ms=9 n=16 reg_ts_age_ms=1002
+1796733644472 2078817802 FIX age_ms=13 acc_m=31 provider=fused
+1796733645115 2078818445 AGE seq=462 fix_age_ms=654 fixes=141 cellcb_age_ms=1999 cellcbs=234 fb_fg=1 importance=125 transport=CELL
+1796733645135 2078818465 CELLCB n=17 reg_ts_age_ms=11
+1796733645136 2078818466 REQ seq=462 lat_ms=28 n=17 reg_ts_age_ms=12
+1796733645476 2078818806 FIX age_ms=20 acc_m=27 provider=fused
+1796733646127 2078819457 AGE seq=463 fix_age_ms=669 fixes=142 cellcb_age_ms=990 cellcbs=235 fb_fg=1 importance=125 transport=CELL
+1796733646128 2078819459 REQ seq=463 lat_ms=12 n=17 reg_ts_age_ms=1004
+1796733646493 2078819823 FIX age_ms=26 acc_m=31 provider=fused
+1796733647149 2078820480 AGE seq=464 fix_age_ms=673 fixes=143 cellcb_age_ms=2005 cellcbs=235 fb_fg=1 importance=125 transport=CELL
+1796733647162 2078820492 CELLCB n=14 reg_ts_age_ms=10
+1796733647165 2078820495 REQ seq=464 lat_ms=36 n=14 reg_ts_age_ms=13
+1796733647489 2078820819 FIX age_ms=30 acc_m=32 provider=fused
+1796733648166 2078821496 AGE seq=465 fix_age_ms=705 fixes=144 cellcb_age_ms=1002 cellcbs=236 fb_fg=1 importance=125 transport=CELL
+1796733648167 2078821497 REQ seq=465 lat_ms=13 n=14 reg_ts_age_ms=1015
+1796733648486 2078821816 FIX age_ms=23 acc_m=33 provider=fused
+1796733649189 2078822519 AGE seq=466 fix_age_ms=715 fixes=145 cellcb_age_ms=2016 cellcbs=236 fb_fg=1 importance=125 transport=CELL
+1796733649202 2078822532 CELLCB n=16 reg_ts_age_ms=10
+1796733649204 2078822534 REQ seq=466 lat_ms=36 n=16 reg_ts_age_ms=12
+1796733649499 2078822830 FIX age_ms=34 acc_m=32 provider=fused
+1796733650202 2078823533 AGE seq=467 fix_age_ms=733 fixes=146 cellcb_age_ms=997 cellcbs=237 fb_fg=1 importance=125 transport=CELL
+1796733650204 2078823535 REQ seq=467 lat_ms=14 n=16 reg_ts_age_ms=1012
+1796733650488 2078823818 FIX age_ms=33 acc_m=31 provider=fused
+1796733651219 2078824549 AGE seq=468 fix_age_ms=759 fixes=147 cellcb_age_ms=2012 cellcbs=237 fb_fg=1 importance=125 transport=CELL
+1796733651246 2078824576 CELLCB n=15 reg_ts_age_ms=15
+1796733651248 2078824578 REQ seq=468 lat_ms=43 n=15 reg_ts_age_ms=17
+1796733651493 2078824823 FIX age_ms=31 acc_m=30 provider=fused
+1796733652234 2078825564 AGE seq=469 fix_age_ms=769 fixes=148 cellcb_age_ms=985 cellcbs=238 fb_fg=1 importance=125 transport=CELL
+1796733652236 2078825566 REQ seq=469 lat_ms=14 n=15 reg_ts_age_ms=1005
+1796733652490 2078825820 FIX age_ms=31 acc_m=27 provider=fused
+1796733653249 2078826580 AGE seq=470 fix_age_ms=786 fixes=149 cellcb_age_ms=1999 cellcbs=238 fb_fg=1 importance=125 transport=CELL
+1796733653269 2078826599 CELLCB n=16 reg_ts_age_ms=12
+1796733653270 2078826601 REQ seq=470 lat_ms=34 n=16 reg_ts_age_ms=13
+1796733653484 2078826814 FIX age_ms=25 acc_m=25 provider=fused
+1796733654264 2078827594 AGE seq=471 fix_age_ms=800 fixes=150 cellcb_age_ms=990 cellcbs=239 fb_fg=1 importance=125 transport=CELL
+1796733654265 2078827596 REQ seq=471 lat_ms=14 n=16 reg_ts_age_ms=1008
+1796733654491 2078827821 FIX age_ms=32 acc_m=27 provider=fused
+1796733655288 2078828618 AGE seq=472 fix_age_ms=816 fixes=151 cellcb_age_ms=2006 cellcbs=239 fb_fg=1 importance=125 transport=CELL
+1796733655298 2078828629 CELLCB n=16 reg_ts_age_ms=10
+1796733655300 2078828630 REQ seq=472 lat_ms=34 n=16 reg_ts_age_ms=12
+1796733655485 2078828815 FIX age_ms=24 acc_m=31 provider=fused
+1796733656304 2078829634 AGE seq=473 fix_age_ms=837 fixes=152 cellcb_age_ms=1000 cellcbs=240 fb_fg=1 importance=125 transport=CELL
+1796733656306 2078829636 REQ seq=473 lat_ms=16 n=16 reg_ts_age_ms=1018
+1796733656489 2078829819 FIX age_ms=30 acc_m=31 provider=fused
+1796733657318 2078830649 AGE seq=474 fix_age_ms=856 fixes=153 cellcb_age_ms=2017 cellcbs=240 fb_fg=1 importance=125 transport=CELL
+1796733657338 2078830668 CELLCB n=15 reg_ts_age_ms=10
+1796733657341 2078830672 REQ seq=474 lat_ms=35 n=15 reg_ts_age_ms=13
+1796733657482 2078830812 FIX age_ms=26 acc_m=30 provider=fused
+1796733658333 2078831663 AGE seq=475 fix_age_ms=873 fixes=154 cellcb_age_ms=991 cellcbs=241 fb_fg=1 importance=125 transport=CELL
+1796733658335 2078831665 REQ seq=475 lat_ms=14 n=15 reg_ts_age_ms=1007
+1796733658489 2078831820 FIX age_ms=25 acc_m=29 provider=fused
+1796733659347 2078832677 AGE seq=476 fix_age_ms=878 fixes=155 cellcb_age_ms=2004 cellcbs=241 fb_fg=1 importance=125 transport=CELL
+1796733659367 2078832697 CELLCB n=15 reg_ts_age_ms=15
+1796733659368 2078832698 REQ seq=476 lat_ms=33 n=15 reg_ts_age_ms=16
+1796733659487 2078832817 FIX age_ms=32 acc_m=29 provider=fused
+1796733660363 2078833693 AGE seq=477 fix_age_ms=904 fixes=156 cellcb_age_ms=992 cellcbs=242 fb_fg=1 importance=125 transport=CELL
+1796733660364 2078833696 REQ seq=477 lat_ms=15 n=15 reg_ts_age_ms=1012
+1796733660483 2078833813 FIX age_ms=25 acc_m=28 provider=fused
+1796733661375 2078834705 AGE seq=478 fix_age_ms=912 fixes=157 cellcb_age_ms=2003 cellcbs=242 fb_fg=1 importance=125 transport=CELL
+1796733661392 2078834722 CELLCB n=14 reg_ts_age_ms=12
+1796733661395 2078834725 REQ seq=478 lat_ms=31 n=14 reg_ts_age_ms=15
+1796733661481 2078834811 FIX age_ms=14 acc_m=26 provider=fused
+1796733662388 2078835719 AGE seq=479 fix_age_ms=918 fixes=158 cellcb_age_ms=993 cellcbs=243 fb_fg=1 importance=125 transport=CELL
+1796733662392 2078835722 REQ seq=479 lat_ms=15 n=14 reg_ts_age_ms=1012
+1796733662493 2078835823 FIX age_ms=32 acc_m=29 provider=fused
+1796733663404 2078836734 AGE seq=480 fix_age_ms=938 fixes=159 cellcb_age_ms=2007 cellcbs=243 fb_fg=1 importance=125 transport=CELL
+1796733663427 2078836757 CELLCB n=16 reg_ts_age_ms=10
+1796733663431 2078836761 REQ seq=480 lat_ms=39 n=16 reg_ts_age_ms=14
+1796733663479 2078836810 FIX age_ms=24 acc_m=30 provider=fused
+1796733664417 2078837747 AGE seq=481 fix_age_ms=959 fixes=160 cellcb_age_ms=988 cellcbs=244 fb_fg=1 importance=125 transport=CELL
+1796733664417 2078837747 REQ seq=481 lat_ms=6 n=16 reg_ts_age_ms=1000
+1796733664474 2078837805 FIX age_ms=16 acc_m=34 provider=fused
+1796733665426 2078838756 AGE seq=482 fix_age_ms=965 fixes=161 cellcb_age_ms=1996 cellcbs=244 fb_fg=1 importance=125 transport=CELL
+1796733665441 2078838771 CELLCB n=14 reg_ts_age_ms=10
+1796733665443 2078838773 REQ seq=482 lat_ms=25 n=14 reg_ts_age_ms=12
+1796733665480 2078838810 FIX age_ms=25 acc_m=32 provider=fused
+1796733666448 2078839778 AGE seq=483 fix_age_ms=983 fixes=162 cellcb_age_ms=997 cellcbs=245 fb_fg=1 importance=125 transport=CELL
+1796733666451 2078839781 REQ seq=483 lat_ms=23 n=14 reg_ts_age_ms=1020
+1796733666488 2078839818 FIX age_ms=27 acc_m=31 provider=fused
+1796733667476 2078840807 AGE seq=484 fix_age_ms=1010 fixes=163 cellcb_age_ms=2030 cellcbs=245 fb_fg=1 importance=125 transport=CELL
+1796733667495 2078840826 FIX age_ms=30 acc_m=29 provider=fused
+1796733667496 2078840826 CELLCB n=18 reg_ts_age_ms=10
+1796733667499 2078840829 REQ seq=484 lat_ms=48 n=18 reg_ts_age_ms=13
+1796733668495 2078841826 AGE seq=485 fix_age_ms=1028 fixes=164 cellcb_age_ms=997 cellcbs=246 fb_fg=1 importance=125 transport=CELL
+1796733668497 2078841827 REQ seq=485 lat_ms=19 n=18 reg_ts_age_ms=1011
+1796733668513 2078841844 FIX age_ms=51 acc_m=27 provider=fused
+1796733669496 2078842826 FIX age_ms=26 acc_m=25 provider=fused
+1796733669508 2078842838 AGE seq=486 fix_age_ms=35 fixes=166 cellcb_age_ms=2009 cellcbs=246 fb_fg=1 importance=125 transport=CELL
+1796733669527 2078842857 REQ seq=486 lat_ms=30 n=17 reg_ts_age_ms=13
+1796733669529 2078842859 CELLCB n=17 reg_ts_age_ms=15
+1796733670504 2078843835 FIX age_ms=44 acc_m=24 provider=fused
+1796733670518 2078843848 AGE seq=487 fix_age_ms=56 fixes=167 cellcb_age_ms=987 cellcbs=247 fb_fg=1 importance=125 transport=CELL
+1796733670519 2078843849 REQ seq=487 lat_ms=9 n=17 reg_ts_age_ms=1005
+1796733671508 2078844839 FIX age_ms=36 acc_m=26 provider=fused
+1796733671534 2078844864 AGE seq=488 fix_age_ms=57 fixes=168 cellcb_age_ms=2000 cellcbs=247 fb_fg=1 importance=125 transport=CELL
+1796733671551 2078844882 CELLCB n=15 reg_ts_age_ms=9
+1796733671553 2078844883 REQ seq=488 lat_ms=34 n=15 reg_ts_age_ms=11
+1796733672482 2078845813 FIX age_ms=23 acc_m=28 provider=fused
+1796733672552 2078845882 AGE seq=489 fix_age_ms=88 fixes=169 cellcb_age_ms=997 cellcbs=248 fb_fg=1 importance=125 transport=CELL
+1796733672554 2078845884 REQ seq=489 lat_ms=18 n=15 reg_ts_age_ms=1012
+1796733673494 2078846824 FIX age_ms=29 acc_m=29 provider=fused
+1796733673570 2078846901 AGE seq=490 fix_age_ms=100 fixes=170 cellcb_age_ms=2014 cellcbs=248 fb_fg=1 importance=125 transport=CELL
+1796733673602 2078846932 REQ seq=490 lat_ms=48 n=16 reg_ts_age_ms=23
+1796733673603 2078846933 CELLCB n=16 reg_ts_age_ms=24
+1796733674494 2078847824 FIX age_ms=25 acc_m=27 provider=fused
+1796733674596 2078847926 AGE seq=491 fix_age_ms=121 fixes=171 cellcb_age_ms=987 cellcbs=249 fb_fg=1 importance=125 transport=CELL
+1796733674598 2078847928 REQ seq=491 lat_ms=25 n=16 reg_ts_age_ms=1019
+1796733675501 2078848832 FIX age_ms=36 acc_m=26 provider=fused
+1796733675618 2078848948 AGE seq=492 fix_age_ms=148 fixes=172 cellcb_age_ms=2010 cellcbs=249 fb_fg=1 importance=125 transport=CELL
+1796733675639 2078848969 CELLCB n=18 reg_ts_age_ms=14
+1796733675640 2078848970 REQ seq=492 lat_ms=41 n=18 reg_ts_age_ms=15
+1796733676495 2078849826 FIX age_ms=31 acc_m=25 provider=fused
+1796733676628 2078849958 AGE seq=493 fix_age_ms=162 fixes=173 cellcb_age_ms=987 cellcbs=250 fb_fg=1 importance=125 transport=CELL
+1796733676629 2078849959 REQ seq=493 lat_ms=9 n=18 reg_ts_age_ms=1004
+1796733677491 2078850822 FIX age_ms=30 acc_m=22 provider=fused
+1796733677644 2078850975 AGE seq=494 fix_age_ms=176 fixes=174 cellcb_age_ms=1998 cellcbs=250 fb_fg=1 importance=125 transport=CELL
+1796733677668 2078850998 CELLCB n=17 reg_ts_age_ms=18
+1796733677673 2078851003 REQ seq=494 lat_ms=43 n=17 reg_ts_age_ms=23
+1796733678497 2078851827 FIX age_ms=27 acc_m=21 provider=fused
+1796733678664 2078851995 AGE seq=495 fix_age_ms=189 fixes=175 cellcb_age_ms=991 cellcbs=251 fb_fg=1 importance=125 transport=CELL
+1796733678666 2078851996 REQ seq=495 lat_ms=19 n=17 reg_ts_age_ms=1016
+1796733679489 2078852819 FIX age_ms=25 acc_m=22 provider=fused
+1796733679700 2078853030 AGE seq=496 fix_age_ms=213 fixes=176 cellcb_age_ms=2009 cellcbs=251 fb_fg=1 importance=125 transport=CELL
+1796733679721 2078853051 CELLCB n=21 reg_ts_age_ms=13
+1796733679722 2078853053 REQ seq=496 lat_ms=55 n=21 reg_ts_age_ms=14
+1796733680494 2078853824 FIX age_ms=25 acc_m=24 provider=fused
+1796733680711 2078854042 AGE seq=497 fix_age_ms=239 fixes=177 cellcb_age_ms=987 cellcbs=252 fb_fg=1 importance=125 transport=CELL
+1796733680713 2078854043 REQ seq=497 lat_ms=11 n=21 reg_ts_age_ms=1005
+1796733681490 2078854820 FIX age_ms=30 acc_m=24 provider=fused
+1796733681730 2078855060 AGE seq=498 fix_age_ms=261 fixes=178 cellcb_age_ms=2000 cellcbs=252 fb_fg=1 importance=125 transport=CELL
+1796733681747 2078855078 REQ seq=498 lat_ms=34 n=20 reg_ts_age_ms=12
+1796733681748 2078855079 CELLCB n=20 reg_ts_age_ms=14
+1796733682502 2078855833 FIX age_ms=38 acc_m=24 provider=fused
+1796733682751 2078856082 AGE seq=499 fix_age_ms=282 fixes=179 cellcb_age_ms=997 cellcbs=253 fb_fg=1 importance=125 transport=CELL
+1796733682753 2078856084 REQ seq=499 lat_ms=21 n=20 reg_ts_age_ms=1018
+1796733683498 2078856828 FIX age_ms=33 acc_m=23 provider=fused
+1796733683768 2078857098 AGE seq=500 fix_age_ms=297 fixes=180 cellcb_age_ms=2013 cellcbs=253 fb_fg=1 importance=125 transport=CELL
+1796733683797 2078857127 CELLCB n=16 reg_ts_age_ms=18
+1796733683799 2078857130 REQ seq=500 lat_ms=45 n=16 reg_ts_age_ms=20
+1796733684505 2078857835 FIX age_ms=45 acc_m=22 provider=fused
+1796733684779 2078858109 AGE seq=501 fix_age_ms=317 fixes=181 cellcb_age_ms=980 cellcbs=254 fb_fg=1 importance=125 transport=CELL
+1796733684779 2078858109 REQ seq=501 lat_ms=9 n=16 reg_ts_age_ms=1000
+1796733685504 2078858834 FIX age_ms=44 acc_m=21 provider=fused
+1796733685789 2078859119 AGE seq=502 fix_age_ms=325 fixes=182 cellcb_age_ms=1988 cellcbs=254 fb_fg=1 importance=125 transport=CELL
+1796733685807 2078859137 CELLCB n=17 reg_ts_age_ms=13
+1796733685808 2078859139 REQ seq=502 lat_ms=28 n=17 reg_ts_age_ms=14
+1796733686480 2078859810 FIX age_ms=19 acc_m=20 provider=fused
+1796733686797 2078860127 AGE seq=503 fix_age_ms=334 fixes=183 cellcb_age_ms=988 cellcbs=255 fb_fg=1 importance=125 transport=CELL
+1796733686798 2078860128 REQ seq=503 lat_ms=8 n=17 reg_ts_age_ms=1004
+1796733687493 2078860823 FIX age_ms=27 acc_m=21 provider=fused
+1796733687816 2078861146 AGE seq=504 fix_age_ms=344 fixes=184 cellcb_age_ms=2003 cellcbs=255 fb_fg=1 importance=125 transport=CELL
+1796733687854 2078861184 CELLCB n=15 reg_ts_age_ms=28
+1796733687855 2078861185 REQ seq=504 lat_ms=57 n=15 reg_ts_age_ms=30
+1796733688490 2078861820 FIX age_ms=27 acc_m=22 provider=fused
+1796733688835 2078862165 AGE seq=505 fix_age_ms=364 fixes=185 cellcb_age_ms=974 cellcbs=256 fb_fg=1 importance=125 transport=CELL
+1796733688836 2078862167 REQ seq=505 lat_ms=19 n=15 reg_ts_age_ms=1011
+1796733689481 2078862811 FIX age_ms=25 acc_m=24 provider=fused
+1796733689853 2078863183 AGE seq=506 fix_age_ms=391 fixes=186 cellcb_age_ms=1994 cellcbs=256 fb_fg=1 importance=125 transport=CELL
+1796733689875 2078863205 CELLCB n=17 reg_ts_age_ms=11
+1796733689876 2078863206 REQ seq=506 lat_ms=39 n=17 reg_ts_age_ms=13
+1796733690480 2078863811 FIX age_ms=21 acc_m=25 provider=fused
+1796733690870 2078864200 AGE seq=507 fix_age_ms=405 fixes=187 cellcb_age_ms=991 cellcbs=257 fb_fg=1 importance=125 transport=CELL
+1796733690872 2078864202 REQ seq=507 lat_ms=16 n=17 reg_ts_age_ms=1009
+1796733691491 2078864821 FIX age_ms=25 acc_m=24 provider=fused
+1796733691889 2078865220 AGE seq=508 fix_age_ms=415 fixes=188 cellcb_age_ms=2007 cellcbs=257 fb_fg=1 importance=125 transport=CELL
+1796733691912 2078865242 REQ seq=508 lat_ms=40 n=19 reg_ts_age_ms=17
+1796733691913 2078865243 CELLCB n=19 reg_ts_age_ms=18
+1796733692483 2078865814 FIX age_ms=24 acc_m=24 provider=fused
+1796733692908 2078866238 AGE seq=509 fix_age_ms=444 fixes=189 cellcb_age_ms=990 cellcbs=258 fb_fg=1 importance=125 transport=CELL
+1796733692909 2078866239 REQ seq=509 lat_ms=18 n=19 reg_ts_age_ms=1014
+1796733693493 2078866823 FIX age_ms=36 acc_m=24 provider=fused
+1796733693929 2078867259 AGE seq=510 fix_age_ms=465 fixes=190 cellcb_age_ms=2009 cellcbs=258 fb_fg=1 importance=125 transport=CELL
+1796733693960 2078867290 CELLCB n=15 reg_ts_age_ms=24
+1796733693962 2078867292 REQ seq=510 lat_ms=49 n=15 reg_ts_age_ms=26
+1796733694487 2078867818 FIX age_ms=29 acc_m=22 provider=fused
+1796733694941 2078868272 AGE seq=511 fix_age_ms=480 fixes=191 cellcb_age_ms=978 cellcbs=259 fb_fg=1 importance=125 transport=CELL
+1796733694943 2078868273 REQ seq=511 lat_ms=11 n=15 reg_ts_age_ms=1007
+1796733695490 2078868820 FIX age_ms=28 acc_m=23 provider=fused
+1796733695956 2078869286 AGE seq=512 fix_age_ms=490 fixes=192 cellcb_age_ms=1992 cellcbs=259 fb_fg=1 importance=125 transport=CELL
+1796733695977 2078869308 CELLCB n=16 reg_ts_age_ms=12
+1796733695978 2078869309 REQ seq=512 lat_ms=34 n=16 reg_ts_age_ms=13
+1796733696480 2078869810 FIX age_ms=21 acc_m=24 provider=fused
+1796733696974 2078870304 AGE seq=513 fix_age_ms=509 fixes=193 cellcb_age_ms=991 cellcbs=260 fb_fg=1 importance=125 transport=CELL
+1796733696976 2078870306 REQ seq=513 lat_ms=18 n=16 reg_ts_age_ms=1011
+1796733697488 2078870819 FIX age_ms=32 acc_m=26 provider=fused
+1796733697987 2078871317 AGE seq=514 fix_age_ms=527 fixes=194 cellcb_age_ms=2007 cellcbs=260 fb_fg=1 importance=125 transport=CELL
+1796733698015 2078871345 CELLCB n=18 reg_ts_age_ms=20
+1796733698016 2078871346 REQ seq=514 lat_ms=40 n=18 reg_ts_age_ms=21
+1796733698477 2078871808 FIX age_ms=20 acc_m=30 provider=fused
+1796733699010 2078872340 AGE seq=515 fix_age_ms=541 fixes=195 cellcb_age_ms=983 cellcbs=261 fb_fg=1 importance=125 transport=CELL
+1796733699011 2078872342 REQ seq=515 lat_ms=22 n=18 reg_ts_age_ms=1016
+1796733699496 2078872826 FIX age_ms=33 acc_m=29 provider=fused
+1796733700023 2078873353 AGE seq=516 fix_age_ms=555 fixes=196 cellcb_age_ms=2003 cellcbs=261 fb_fg=1 importance=125 transport=CELL
+1796733700039 2078873369 CELLCB n=16 reg_ts_age_ms=10
+1796733700041 2078873371 REQ seq=516 lat_ms=29 n=16 reg_ts_age_ms=12
+1796733700498 2078873828 FIX age_ms=35 acc_m=28 provider=fused
+1796733701038 2078874368 AGE seq=517 fix_age_ms=570 fixes=197 cellcb_age_ms=994 cellcbs=262 fb_fg=1 importance=125 transport=CELL
+1796733701039 2078874369 REQ seq=517 lat_ms=14 n=16 reg_ts_age_ms=1010
+1796733701502 2078874832 FIX age_ms=45 acc_m=27 provider=fused
+1796733702053 2078875383 AGE seq=518 fix_age_ms=593 fixes=198 cellcb_age_ms=2011 cellcbs=262 fb_fg=1 importance=125 transport=CELL
+1796733702070 2078875400 REQ seq=518 lat_ms=31 n=15 reg_ts_age_ms=8
+1796733702071 2078875401 CELLCB n=15 reg_ts_age_ms=9
+1796733702477 2078875807 FIX age_ms=18 acc_m=24 provider=fused
+1796733703070 2078876400 AGE seq=519 fix_age_ms=608 fixes=199 cellcb_age_ms=996 cellcbs=263 fb_fg=1 importance=125 transport=CELL
+1796733703071 2078876401 REQ seq=519 lat_ms=15 n=15 reg_ts_age_ms=1009
+1796733703479 2078876809 FIX age_ms=23 acc_m=24 provider=fused
+1796733704091 2078877421 AGE seq=520 fix_age_ms=627 fixes=200 cellcb_age_ms=2012 cellcbs=263 fb_fg=1 importance=125 transport=CELL
+1796733704110 2078877440 CELLCB n=19 reg_ts_age_ms=10
+1796733704115 2078877446 REQ seq=520 lat_ms=43 n=19 reg_ts_age_ms=15
+1796733704500 2078877830 FIX age_ms=33 acc_m=21 provider=fused
+1796733705107 2078878437 AGE seq=521 fix_age_ms=638 fixes=201 cellcb_age_ms=995 cellcbs=264 fb_fg=1 importance=125 transport=CELL
+1796733705108 2078878438 REQ seq=521 lat_ms=15 n=19 reg_ts_age_ms=1008
+1796733705481 2078878811 FIX age_ms=22 acc_m=22 provider=fused
+1796733706119 2078879449 AGE seq=522 fix_age_ms=657 fixes=202 cellcb_age_ms=2006 cellcbs=264 fb_fg=1 importance=125 transport=CELL
+1796733706134 2078879464 CELLCB n=15 reg_ts_age_ms=9
+1796733706136 2078879467 REQ seq=522 lat_ms=27 n=15 reg_ts_age_ms=11
+1796733706498 2078879828 FIX age_ms=30 acc_m=25 provider=fused
+1796733707142 2078880472 AGE seq=523 fix_age_ms=669 fixes=203 cellcb_age_ms=1003 cellcbs=265 fb_fg=1 importance=125 transport=CELL
+1796733707143 2078880474 REQ seq=523 lat_ms=22 n=15 reg_ts_age_ms=1018
+1796733707503 2078880833 FIX age_ms=34 acc_m=25 provider=fused
+1796733708153 2078881483 AGE seq=524 fix_age_ms=681 fixes=204 cellcb_age_ms=2016 cellcbs=265 fb_fg=1 importance=125 transport=CELL
+1796733708175 2078881505 CELLCB n=13 reg_ts_age_ms=16
+1796733708176 2078881506 REQ seq=524 lat_ms=32 n=13 reg_ts_age_ms=17
+1796733708501 2078881831 FIX age_ms=33 acc_m=24 provider=fused
+1796733709166 2078882497 AGE seq=525 fix_age_ms=695 fixes=205 cellcb_age_ms=988 cellcbs=266 fb_fg=1 importance=125 transport=CELL
+1796733709168 2078882499 REQ seq=525 lat_ms=14 n=13 reg_ts_age_ms=1009
+1796733709492 2078882823 FIX age_ms=29 acc_m=23 provider=fused
+1796733710184 2078883514 AGE seq=526 fix_age_ms=715 fixes=206 cellcb_age_ms=2003 cellcbs=266 fb_fg=1 importance=125 transport=CELL
+1796733710205 2078883535 CELLCB n=13 reg_ts_age_ms=14
+1796733710214 2078883544 REQ seq=526 lat_ms=45 n=13 reg_ts_age_ms=23
+1796733710502 2078883832 FIX age_ms=33 acc_m=21 provider=fused
+1796733711200 2078884530 AGE seq=527 fix_age_ms=728 fixes=207 cellcb_age_ms=992 cellcbs=267 fb_fg=1 importance=125 transport=CELL
+1796733711202 2078884532 REQ seq=527 lat_ms=16 n=13 reg_ts_age_ms=1011
+1796733711496 2078884827 FIX age_ms=33 acc_m=21 provider=fused
+1796733712215 2078885546 AGE seq=528 fix_age_ms=748 fixes=208 cellcb_age_ms=2006 cellcbs=267 fb_fg=1 importance=125 transport=CELL
+1796733712248 2078885579 REQ seq=528 lat_ms=46 n=14 reg_ts_age_ms=25
+1796733712251 2078885581 CELLCB n=14 reg_ts_age_ms=28
+1796733712494 2078885824 FIX age_ms=35 acc_m=18 provider=fused
+1796733713235 2078886565 AGE seq=529 fix_age_ms=772 fixes=209 cellcb_age_ms=980 cellcbs=268 fb_fg=1 importance=125 transport=CELL
+1796733713236 2078886567 REQ seq=529 lat_ms=19 n=14 reg_ts_age_ms=1013
+1796733713487 2078886817 FIX age_ms=29 acc_m=20 provider=fused
+1796733714245 2078887576 AGE seq=530 fix_age_ms=785 fixes=210 cellcb_age_ms=1992 cellcbs=268 fb_fg=1 importance=125 transport=CELL
+1796733714272 2078887602 CELLCB n=16 reg_ts_age_ms=13
+1796733714273 2078887604 REQ seq=530 lat_ms=36 n=16 reg_ts_age_ms=14
+1796733714511 2078887841 FIX age_ms=43 acc_m=22 provider=fused
+1796733715262 2078888592 AGE seq=531 fix_age_ms=791 fixes=211 cellcb_age_ms=987 cellcbs=269 fb_fg=1 importance=125 transport=CELL
+1796733715280 2078888610 REQ seq=531 lat_ms=30 n=16 reg_ts_age_ms=1021
+1796733715500 2078888830 FIX age_ms=37 acc_m=23 provider=fused
+1796733716290 2078889620 AGE seq=532 fix_age_ms=815 fixes=212 cellcb_age_ms=2006 cellcbs=269 fb_fg=1 importance=125 transport=CELL
+1796733716297 2078889627 CELLCB n=17 reg_ts_age_ms=11
+1796733716298 2078889628 REQ seq=532 lat_ms=33 n=17 reg_ts_age_ms=12
+1796733716499 2078889829 FIX age_ms=31 acc_m=24 provider=fused
+1796733717309 2078890640 AGE seq=533 fix_age_ms=834 fixes=213 cellcb_age_ms=1005 cellcbs=270 fb_fg=1 importance=125 transport=CELL
+1796733717313 2078890643 REQ seq=533 lat_ms=21 n=17 reg_ts_age_ms=1027
+1796733717487 2078890817 FIX age_ms=30 acc_m=23 provider=fused
+1796733718328 2078891658 AGE seq=534 fix_age_ms=865 fixes=214 cellcb_age_ms=2025 cellcbs=270 fb_fg=1 importance=125 transport=CELL
+1796733718356 2078891686 CELLCB n=16 reg_ts_age_ms=21
+1796733718357 2078891687 REQ seq=534 lat_ms=45 n=16 reg_ts_age_ms=22
+1796733718485 2078891815 FIX age_ms=26 acc_m=22 provider=fused
+1796733719345 2078892675 AGE seq=535 fix_age_ms=881 fixes=215 cellcb_age_ms=984 cellcbs=271 fb_fg=1 importance=125 transport=CELL
+1796733719347 2078892677 REQ seq=535 lat_ms=18 n=16 reg_ts_age_ms=1012
+1796733719501 2078892831 FIX age_ms=34 acc_m=21 provider=fused
+1796733720373 2078893703 AGE seq=536 fix_age_ms=902 fixes=216 cellcb_age_ms=2013 cellcbs=271 fb_fg=1 importance=125 transport=CELL
+1796733720394 2078893724 CELLCB n=14 reg_ts_age_ms=15
+1796733720395 2078893725 REQ seq=536 lat_ms=48 n=14 reg_ts_age_ms=16
+1796733720478 2078893808 FIX age_ms=19 acc_m=20 provider=fused
+1796733721395 2078894725 AGE seq=537 fix_age_ms=931 fixes=217 cellcb_age_ms=996 cellcbs=272 fb_fg=1 importance=125 transport=CELL
+1796733721396 2078894726 REQ seq=537 lat_ms=21 n=14 reg_ts_age_ms=1017
+1796733721495 2078894825 FIX age_ms=28 acc_m=18 provider=fused
+1796733722416 2078895746 AGE seq=538 fix_age_ms=940 fixes=218 cellcb_age_ms=2013 cellcbs=272 fb_fg=1 importance=125 transport=CELL
+1796733722444 2078895774 CELLCB n=20 reg_ts_age_ms=15
+1796733722447 2078895777 REQ seq=538 lat_ms=49 n=20 reg_ts_age_ms=20
+1796733722483 2078895813 FIX age_ms=21 acc_m=20 provider=fused
+1796733723428 2078896759 AGE seq=539 fix_age_ms=963 fixes=219 cellcb_age_ms=984 cellcbs=273 fb_fg=1 importance=125 transport=CELL
+1796733723430 2078896761 REQ seq=539 lat_ms=12 n=20 reg_ts_age_ms=1004
+1796733723489 2078896819 FIX age_ms=29 acc_m=22 provider=fused
+1796733724447 2078897778 AGE seq=540 fix_age_ms=982 fixes=220 cellcb_age_ms=2001 cellcbs=273 fb_fg=1 importance=125 transport=CELL
+1796733724476 2078897806 CELLCB n=19 reg_ts_age_ms=13
+1796733724482 2078897812 REQ seq=540 lat_ms=52 n=19 reg_ts_age_ms=19
+1796733724498 2078897828 FIX age_ms=39 acc_m=23 provider=fused
+1796733725475 2078898805 AGE seq=541 fix_age_ms=1008 fixes=221 cellcb_age_ms=991 cellcbs=274 fb_fg=1 importance=125 transport=CELL
+1796733725477 2078898807 REQ seq=541 lat_ms=28 n=19 reg_ts_age_ms=1014
+1796733725495 2078898825 FIX age_ms=33 acc_m=24 provider=fused
+1796733726486 2078899816 AGE seq=542 fix_age_ms=1022 fixes=222 cellcb_age_ms=2008 cellcbs=274 fb_fg=1 importance=125 transport=CELL
+1796733726487 2078899817 FIX age_ms=26 acc_m=23 provider=fused
+1796733726508 2078899838 REQ seq=542 lat_ms=30 n=18 reg_ts_age_ms=11
+1796733726509 2078899839 CELLCB n=18 reg_ts_age_ms=12
+1796733727498 2078900829 AGE seq=543 fix_age_ms=1033 fixes=223 cellcb_age_ms=985 cellcbs=275 fb_fg=1 importance=125 transport=CELL
+1796733727500 2078900830 FIX age_ms=37 acc_m=22 provider=fused
+1796733727501 2078900831 REQ seq=543 lat_ms=13 n=18 reg_ts_age_ms=1004
+1796733728485 2078901815 FIX age_ms=26 acc_m=21 provider=fused
+1796733728509 2078901839 AGE seq=544 fix_age_ms=47 fixes=225 cellcb_age_ms=1997 cellcbs=275 fb_fg=1 importance=125 transport=CELL
+1796733728527 2078901857 CELLCB n=17 reg_ts_age_ms=11
+1796733728529 2078901859 REQ seq=544 lat_ms=29 n=17 reg_ts_age_ms=13
+1796733729505 2078902835 FIX age_ms=42 acc_m=19 provider=fused
+1796733729519 2078902849 AGE seq=545 fix_age_ms=54 fixes=226 cellcb_age_ms=990 cellcbs=276 fb_fg=1 importance=125 transport=CELL
+1796733729520 2078902850 REQ seq=545 lat_ms=9 n=17 reg_ts_age_ms=1004
+1796733730498 2078903828 FIX age_ms=32 acc_m=21 provider=fused
+1796733730531 2078903862 AGE seq=546 fix_age_ms=62 fixes=227 cellcb_age_ms=2001 cellcbs=276 fb_fg=1 importance=125 transport=CELL
+1796733730552 2078903882 CELLCB n=15 reg_ts_age_ms=11
+1796733730554 2078903884 REQ seq=546 lat_ms=32 n=15 reg_ts_age_ms=12
+1796733731506 2078904836 FIX age_ms=37 acc_m=23 provider=fused
+1796733731543 2078904873 AGE seq=547 fix_age_ms=70 fixes=228 cellcb_age_ms=987 cellcbs=277 fb_fg=1 importance=125 transport=CELL
+1796733731545 2078904875 REQ seq=547 lat_ms=12 n=15 reg_ts_age_ms=1004
+1796733732496 2078905826 FIX age_ms=35 acc_m=24 provider=fused
+1796733732559 2078905889 AGE seq=548 fix_age_ms=94 fixes=229 cellcb_age_ms=2003 cellcbs=277 fb_fg=1 importance=125 transport=CELL
+1796733732578 2078905908 CELLCB n=14 reg_ts_age_ms=14
+1796733732583 2078905913 REQ seq=548 lat_ms=38 n=14 reg_ts_age_ms=19
+1796733733502 2078906832 FIX age_ms=40 acc_m=25 provider=fused
+1796733733572 2078906902 AGE seq=549 fix_age_ms=107 fixes=230 cellcb_age_ms=991 cellcbs=278 fb_fg=1 importance=125 transport=CELL
+1796733733574 2078906904 REQ seq=549 lat_ms=14 n=14 reg_ts_age_ms=1010
+1796733734482 2078907812 FIX age_ms=19 acc_m=24 provider=fused
+1796733734589 2078907919 AGE seq=550 fix_age_ms=122 fixes=231 cellcb_age_ms=2007 cellcbs=278 fb_fg=1 importance=125 transport=CELL
+1796733734600 2078907930 CELLCB n=17 reg_ts_age_ms=9
+1796733734601 2078907931 REQ seq=550 lat_ms=27 n=17 reg_ts_age_ms=10
+1796733735500 2078908830 FIX age_ms=38 acc_m=23 provider=fused
+1796733735604 2078908934 AGE seq=551 fix_age_ms=140 fixes=232 cellcb_age_ms=1002 cellcbs=279 fb_fg=1 importance=125 transport=CELL
+1796733735605 2078908935 REQ seq=551 lat_ms=9 n=17 reg_ts_age_ms=1014
+1796733736488 2078909818 FIX age_ms=29 acc_m=23 provider=fused
+1796733736614 2078909944 AGE seq=552 fix_age_ms=153 fixes=233 cellcb_age_ms=2012 cellcbs=279 fb_fg=1 importance=125 transport=CELL
+1796733736635 2078909965 REQ seq=552 lat_ms=30 n=16 reg_ts_age_ms=16
+1796733736638 2078909968 CELLCB n=16 reg_ts_age_ms=19
+1796733737526 2078910856 FIX age_ms=46 acc_m=21 provider=fused
+1796733737638 2078910969 AGE seq=553 fix_age_ms=150 fixes=234 cellcb_age_ms=992 cellcbs=280 fb_fg=1 importance=125 transport=CELL
+1796733737639 2078910969 REQ seq=553 lat_ms=23 n=16 reg_ts_age_ms=1020
+1796733738480 2078911810 FIX age_ms=19 acc_m=21 provider=fused
+1796733738657 2078911987 AGE seq=554 fix_age_ms=189 fixes=235 cellcb_age_ms=2012 cellcbs=280 fb_fg=1 importance=125 transport=CELL
+1796733738675 2078912006 CELLCB n=14 reg_ts_age_ms=15
+1796733738676 2078912007 REQ seq=554 lat_ms=36 n=14 reg_ts_age_ms=16
+1796733739480 2078912810 FIX age_ms=23 acc_m=22 provider=fused
+1796733739681 2078913011 AGE seq=555 fix_age_ms=218 fixes=236 cellcb_age_ms=1000 cellcbs=281 fb_fg=1 importance=125 transport=CELL
+1796733739684 2078913014 REQ seq=555 lat_ms=25 n=14 reg_ts_age_ms=1024
+1796733740485 2078913815 FIX age_ms=22 acc_m=24 provider=fused
+1796733740694 2078914024 AGE seq=556 fix_age_ms=226 fixes=237 cellcb_age_ms=2014 cellcbs=281 fb_fg=1 importance=125 transport=CELL
+1796733740717 2078914047 CELLCB n=17 reg_ts_age_ms=13
+1796733740719 2078914049 REQ seq=556 lat_ms=36 n=17 reg_ts_age_ms=15
+1796733741488 2078914818 FIX age_ms=27 acc_m=25 provider=fused
+1796733741713 2078915043 AGE seq=557 fix_age_ms=249 fixes=238 cellcb_age_ms=993 cellcbs=282 fb_fg=1 importance=125 transport=CELL
+1796733741714 2078915045 REQ seq=557 lat_ms=11 n=17 reg_ts_age_ms=1010
+1796733742494 2078915824 FIX age_ms=36 acc_m=24 provider=fused
+1796733742732 2078916062 AGE seq=558 fix_age_ms=265 fixes=239 cellcb_age_ms=2006 cellcbs=282 fb_fg=1 importance=125 transport=CELL
+1796733742746 2078916076 CELLCB n=15 reg_ts_age_ms=9
+1796733742747 2078916077 REQ seq=558 lat_ms=32 n=15 reg_ts_age_ms=11
+1796733743495 2078916825 FIX age_ms=34 acc_m=24 provider=fused
+1796733743751 2078917081 AGE seq=559 fix_age_ms=287 fixes=240 cellcb_age_ms=1003 cellcbs=283 fb_fg=1 importance=125 transport=CELL
+1796733743753 2078917083 REQ seq=559 lat_ms=11 n=15 reg_ts_age_ms=1017
+1796733744494 2078917824 FIX age_ms=34 acc_m=23 provider=fused
+1796733744764 2078918095 AGE seq=560 fix_age_ms=300 fixes=241 cellcb_age_ms=2015 cellcbs=283 fb_fg=1 importance=125 transport=CELL
+1796733744788 2078918119 CELLCB n=13 reg_ts_age_ms=13
+1796733744793 2078918123 REQ seq=560 lat_ms=39 n=13 reg_ts_age_ms=17
+1796733745475 2078918805 FIX age_ms=19 acc_m=24 provider=fused
+1796733745774 2078919104 AGE seq=561 fix_age_ms=316 fixes=242 cellcb_age_ms=984 cellcbs=284 fb_fg=1 importance=125 transport=CELL
+1796733745775 2078919105 REQ seq=561 lat_ms=8 n=13 reg_ts_age_ms=1000
+1796733746473 2078919803 FIX age_ms=16 acc_m=23 provider=fused
+1796733746784 2078920114 AGE seq=562 fix_age_ms=325 fixes=243 cellcb_age_ms=1994 cellcbs=284 fb_fg=1 importance=125 transport=CELL
+1796733746802 2078920132 CELLCB n=18 reg_ts_age_ms=9
+1796733746803 2078920133 REQ seq=562 lat_ms=28 n=18 reg_ts_age_ms=10
+1796733747491 2078920821 FIX age_ms=28 acc_m=25 provider=fused
+1796733747798 2078921128 AGE seq=563 fix_age_ms=333 fixes=244 cellcb_age_ms=994 cellcbs=285 fb_fg=1 importance=125 transport=CELL
+1796733747799 2078921130 REQ seq=563 lat_ms=14 n=18 reg_ts_age_ms=1006
+1796733748496 2078921826 FIX age_ms=30 acc_m=27 provider=fused
+1796733748814 2078922144 AGE seq=564 fix_age_ms=346 fixes=245 cellcb_age_ms=2010 cellcbs=285 fb_fg=1 importance=125 transport=CELL
+1796733748835 2078922165 CELLCB n=15 reg_ts_age_ms=10
+1796733748836 2078922166 REQ seq=564 lat_ms=36 n=15 reg_ts_age_ms=12
+1796733749485 2078922815 FIX age_ms=27 acc_m=26 provider=fused
+1796733749826 2078923156 AGE seq=565 fix_age_ms=365 fixes=246 cellcb_age_ms=989 cellcbs=286 fb_fg=1 importance=125 transport=CELL
+1796733749828 2078923158 REQ seq=565 lat_ms=11 n=15 reg_ts_age_ms=1003
+1796733750489 2078923819 FIX age_ms=26 acc_m=26 provider=fused
+1796733750838 2078924168 AGE seq=566 fix_age_ms=372 fixes=247 cellcb_age_ms=2001 cellcbs=286 fb_fg=1 importance=125 transport=CELL
+1796733750861 2078924191 CELLCB n=15 reg_ts_age_ms=18
+1796733750863 2078924194 REQ seq=566 lat_ms=35 n=15 reg_ts_age_ms=20
+1796733751485 2078924815 FIX age_ms=28 acc_m=25 provider=fused
+1796733751852 2078925182 AGE seq=567 fix_age_ms=390 fixes=248 cellcb_age_ms=986 cellcbs=287 fb_fg=1 importance=125 transport=CELL
+1796733751854 2078925185 REQ seq=567 lat_ms=15 n=15 reg_ts_age_ms=1011
+1796733752486 2078925816 FIX age_ms=22 acc_m=23 provider=fused
+1796733752873 2078926203 AGE seq=568 fix_age_ms=403 fixes=249 cellcb_age_ms=2006 cellcbs=287 fb_fg=1 importance=125 transport=CELL
+1796733752894 2078926224 CELLCB n=15 reg_ts_age_ms=17
+1796733752897 2078926227 REQ seq=568 lat_ms=42 n=15 reg_ts_age_ms=19
+1796733753502 2078926833 FIX age_ms=34 acc_m=21 provider=fused
+1796733753887 2078927217 AGE seq=569 fix_age_ms=416 fixes=250 cellcb_age_ms=990 cellcbs=288 fb_fg=1 importance=125 transport=CELL
+1796733753889 2078927219 REQ seq=569 lat_ms=14 n=15 reg_ts_age_ms=1012
+1796733754496 2078927827 FIX age_ms=29 acc_m=20 provider=fused
+1796733754903 2078928233 AGE seq=570 fix_age_ms=431 fixes=251 cellcb_age_ms=2004 cellcbs=288 fb_fg=1 importance=125 transport=CELL
+1796733754922 2078928252 CELLCB n=14 reg_ts_age_ms=11
+1796733754923 2078928253 REQ seq=570 lat_ms=34 n=14 reg_ts_age_ms=13
+1796733755493 2078928823 FIX age_ms=26 acc_m=22 provider=fused
+1796733755920 2078929250 AGE seq=571 fix_age_ms=450 fixes=252 cellcb_age_ms=996 cellcbs=289 fb_fg=1 importance=125 transport=CELL
+1796733755921 2078929251 REQ seq=571 lat_ms=16 n=14 reg_ts_age_ms=1011
+1796733756480 2078929811 FIX age_ms=20 acc_m=24 provider=fused
+1796733756942 2078930273 AGE seq=572 fix_age_ms=473 fixes=253 cellcb_age_ms=2012 cellcbs=289 fb_fg=1 importance=125 transport=CELL
+1796733756960 2078930290 CELLCB n=14 reg_ts_age_ms=14
+1796733756961 2078930292 REQ seq=572 lat_ms=39 n=14 reg_ts_age_ms=15
+1796733757484 2078930815 FIX age_ms=26 acc_m=25 provider=fused
+1796733757958 2078931288 AGE seq=573 fix_age_ms=496 fixes=254 cellcb_age_ms=994 cellcbs=290 fb_fg=1 importance=125 transport=CELL
+1796733757959 2078931289 REQ seq=573 lat_ms=15 n=14 reg_ts_age_ms=1013
+1796733758485 2078931815 FIX age_ms=27 acc_m=25 provider=fused
+1796733758969 2078932299 AGE seq=574 fix_age_ms=508 fixes=255 cellcb_age_ms=2006 cellcbs=290 fb_fg=1 importance=125 transport=CELL
+1796733759000 2078932330 CELLCB n=17 reg_ts_age_ms=22
+1796733759001 2078932331 REQ seq=574 lat_ms=41 n=17 reg_ts_age_ms=23
+1796733759490 2078932820 FIX age_ms=26 acc_m=25 provider=fused
+1796733759983 2078933313 AGE seq=575 fix_age_ms=516 fixes=256 cellcb_age_ms=980 cellcbs=291 fb_fg=1 importance=125 transport=CELL
+1796733759984 2078933314 REQ seq=575 lat_ms=13 n=17 reg_ts_age_ms=1006
+1796733760501 2078933832 FIX age_ms=43 acc_m=24 provider=fused
+1796733761000 2078934331 AGE seq=576 fix_age_ms=539 fixes=257 cellcb_age_ms=1997 cellcbs=291 fb_fg=1 importance=125 transport=CELL
+1796733761019 2078934350 CELLCB n=15 reg_ts_age_ms=12
+1796733761022 2078934352 REQ seq=576 lat_ms=37 n=15 reg_ts_age_ms=15
+1796733761491 2078934821 FIX age_ms=31 acc_m=23 provider=fused
+1796733762013 2078935343 AGE seq=577 fix_age_ms=551 fixes=258 cellcb_age_ms=992 cellcbs=292 fb_fg=1 importance=125 transport=CELL
+1796733762014 2078935344 REQ seq=577 lat_ms=12 n=15 reg_ts_age_ms=1007
+1796733762501 2078935831 FIX age_ms=37 acc_m=22 provider=fused
+1796733763025 2078936356 AGE seq=578 fix_age_ms=557 fixes=259 cellcb_age_ms=2002 cellcbs=292 fb_fg=1 importance=125 transport=CELL
+1796733763042 2078936372 CELLCB n=15 reg_ts_age_ms=10
+1796733763045 2078936376 REQ seq=578 lat_ms=31 n=15 reg_ts_age_ms=13
+1796733763488 2078936818 FIX age_ms=24 acc_m=22 provider=fused
+1796733764039 2078937369 AGE seq=579 fix_age_ms=570 fixes=260 cellcb_age_ms=992 cellcbs=293 fb_fg=1 importance=125 transport=CELL
+1796733764041 2078937372 REQ seq=579 lat_ms=14 n=15 reg_ts_age_ms=1009
+1796733764484 2078937815 FIX age_ms=24 acc_m=23 provider=fused
+1796733765056 2078938386 AGE seq=580 fix_age_ms=592 fixes=261 cellcb_age_ms=2010 cellcbs=293 fb_fg=1 importance=125 transport=CELL
+1796733765081 2078938412 CELLCB n=17 reg_ts_age_ms=13
+1796733765088 2078938418 REQ seq=580 lat_ms=46 n=17 reg_ts_age_ms=20
+1796733765487 2078938817 FIX age_ms=29 acc_m=25 provider=fused
+1796733766071 2078939401 AGE seq=581 fix_age_ms=610 fixes=262 cellcb_age_ms=987 cellcbs=294 fb_fg=1 importance=125 transport=CELL
+1796733766073 2078939403 REQ seq=581 lat_ms=16 n=17 reg_ts_age_ms=1005
+1796733766490 2078939820 FIX age_ms=34 acc_m=27 provider=fused
+1796733767087 2078940417 AGE seq=582 fix_age_ms=623 fixes=263 cellcb_age_ms=1998 cellcbs=294 fb_fg=1 importance=125 transport=CELL
+1796733767098 2078940428 CELLCB n=16 reg_ts_age_ms=9
+1796733767102 2078940432 REQ seq=582 lat_ms=29 n=16 reg_ts_age_ms=13
+1796733767494 2078940825 FIX age_ms=29 acc_m=26 provider=fused
+1796733768099 2078941429 AGE seq=583 fix_age_ms=631 fixes=264 cellcb_age_ms=998 cellcbs=295 fb_fg=1 importance=125 transport=CELL
+1796733768101 2078941431 REQ seq=583 lat_ms=13 n=16 reg_ts_age_ms=1012
+1796733768479 2078941810 FIX age_ms=23 acc_m=25 provider=fused
+1796733769115 2078942445 AGE seq=584 fix_age_ms=654 fixes=265 cellcb_age_ms=2012 cellcbs=295 fb_fg=1 importance=125 transport=CELL
+1796733769135 2078942466 CELLCB n=14 reg_ts_age_ms=13
+1796733769137 2078942467 REQ seq=584 lat_ms=36 n=14 reg_ts_age_ms=15
+1796733769484 2078942815 FIX age_ms=25 acc_m=24 provider=fused
+1796733770131 2078943461 AGE seq=585 fix_age_ms=668 fixes=266 cellcb_age_ms=992 cellcbs=296 fb_fg=1 importance=125 transport=CELL
+1796733770132 2078943462 REQ seq=585 lat_ms=15 n=14 reg_ts_age_ms=1010
+1796733770498 2078943828 FIX age_ms=32 acc_m=21 provider=fused
+1796733771142 2078944473 AGE seq=586 fix_age_ms=673 fixes=267 cellcb_age_ms=2004 cellcbs=296 fb_fg=1 importance=125 transport=CELL
+1796733771158 2078944488 CELLCB n=20 reg_ts_age_ms=9
+1796733771160 2078944490 REQ seq=586 lat_ms=28 n=20 reg_ts_age_ms=11
+1796733771487 2078944818 FIX age_ms=28 acc_m=19 provider=fused
+1796733772156 2078945486 AGE seq=587 fix_age_ms=692 fixes=268 cellcb_age_ms=994 cellcbs=297 fb_fg=1 importance=125 transport=CELL
+1796733772158 2078945488 REQ seq=587 lat_ms=14 n=20 reg_ts_age_ms=1009
+1796733772483 2078945813 FIX age_ms=23 acc_m=20 provider=fused
+1796733773171 2078946502 AGE seq=588 fix_age_ms=706 fixes=269 cellcb_age_ms=2008 cellcbs=297 fb_fg=1 importance=125 transport=CELL
+1796733773191 2078946521 CELLCB n=18 reg_ts_age_ms=13
+1796733773198 2078946529 REQ seq=588 lat_ms=40 n=18 reg_ts_age_ms=20
+1796733773492 2078946822 FIX age_ms=31 acc_m=22 provider=fused
+1796733774190 2078947521 AGE seq=589 fix_age_ms=723 fixes=270 cellcb_age_ms=993 cellcbs=298 fb_fg=1 importance=125 transport=CELL
+1796733774192 2078947522 REQ seq=589 lat_ms=18 n=18 reg_ts_age_ms=1014
+1796733774480 2078947810 FIX age_ms=22 acc_m=23 provider=fused
+1796733775207 2078948537 AGE seq=590 fix_age_ms=742 fixes=271 cellcb_age_ms=2009 cellcbs=298 fb_fg=1 importance=125 transport=CELL
+1796733775228 2078948559 CELLCB n=21 reg_ts_age_ms=11
+1796733775231 2078948561 REQ seq=590 lat_ms=38 n=21 reg_ts_age_ms=14
+1796733775492 2078948822 FIX age_ms=22 acc_m=24 provider=fused
+1796733776225 2078949555 AGE seq=591 fix_age_ms=751 fixes=272 cellcb_age_ms=993 cellcbs=299 fb_fg=1 importance=125 transport=CELL
+1796733776226 2078949556 REQ seq=591 lat_ms=14 n=21 reg_ts_age_ms=1009
+1796733776490 2078949821 FIX age_ms=30 acc_m=23 provider=fused
+1796733777232 2078950562 AGE seq=592 fix_age_ms=771 fixes=273 cellcb_age_ms=2003 cellcbs=299 fb_fg=1 importance=125 transport=CELL
+1796733777248 2078950578 REQ seq=592 lat_ms=21 n=13 reg_ts_age_ms=9
+1796733777249 2078950580 CELLCB n=13 reg_ts_age_ms=11
+1796733777508 2078950838 FIX age_ms=48 acc_m=22 provider=fused
+1796733778241 2078951571 AGE seq=593 fix_age_ms=779 fixes=274 cellcb_age_ms=990 cellcbs=300 fb_fg=1 importance=125 transport=CELL
+1796733778241 2078951572 REQ seq=593 lat_ms=7 n=13 reg_ts_age_ms=1003
+1796733778481 2078951811 FIX age_ms=25 acc_m=22 provider=fused
+1796733779254 2078952584 AGE seq=594 fix_age_ms=796 fixes=275 cellcb_age_ms=2003 cellcbs=300 fb_fg=1 importance=125 transport=CELL
+1796733779269 2078952599 CELLCB n=13 reg_ts_age_ms=7
+1796733779270 2078952600 REQ seq=594 lat_ms=28 n=13 reg_ts_age_ms=8
+1796733779478 2078952808 FIX age_ms=21 acc_m=21 provider=fused
+1796733780279 2078953609 AGE seq=595 fix_age_ms=817 fixes=276 cellcb_age_ms=1005 cellcbs=301 fb_fg=1 importance=125 transport=CELL
+1796733780280 2078953610 REQ seq=595 lat_ms=25 n=13 reg_ts_age_ms=1018
+1796733780475 2078953805 FIX age_ms=20 acc_m=20 provider=fused
+1796733781299 2078954630 AGE seq=596 fix_age_ms=838 fixes=277 cellcb_age_ms=2024 cellcbs=301 fb_fg=1 importance=125 transport=CELL
+1796733781313 2078954643 CELLCB n=15 reg_ts_age_ms=11
+1796733781314 2078954644 REQ seq=596 lat_ms=34 n=15 reg_ts_age_ms=13
+1796733781490 2078954820 FIX age_ms=29 acc_m=22 provider=fused
+1796733782313 2078955644 AGE seq=597 fix_age_ms=848 fixes=278 cellcb_age_ms=997 cellcbs=302 fb_fg=1 importance=125 transport=CELL
+1796733782316 2078955646 REQ seq=597 lat_ms=14 n=15 reg_ts_age_ms=1014
+1796733782487 2078955817 FIX age_ms=29 acc_m=23 provider=fused
+1796733783333 2078956663 AGE seq=598 fix_age_ms=867 fixes=279 cellcb_age_ms=2013 cellcbs=302 fb_fg=1 importance=125 transport=CELL
+1796733783348 2078956678 CELLCB n=15 reg_ts_age_ms=9
+1796733783349 2078956679 REQ seq=598 lat_ms=33 n=15 reg_ts_age_ms=11
+1796733783490 2078956820 FIX age_ms=29 acc_m=25 provider=fused
+1796733784350 2078957680 EV pkg=OTHER type=RESUMED ev_ms=1796733783953
+1796733784353 2078957683 AGE seq=599 fix_age_ms=890 fixes=280 cellcb_age_ms=1004 cellcbs=303 fb_fg=0 importance=125 transport=CELL
+1796733784354 2078957684 REQ seq=599 lat_ms=19 n=15 reg_ts_age_ms=1016
+1796733784485 2078957815 FIX age_ms=25 acc_m=26 provider=fused
+1796733785361 2078958691 EV pkg=com.facebook.katana type=PAUSED ev_ms=1796733785020
+1796733785365 2078958695 EV pkg=com.facebook.katana type=STOPPED ev_ms=1796733785215
+1796733785370 2078958701 AGE seq=600 fix_age_ms=905 fixes=281 cellcb_age_ms=2018 cellcbs=303 fb_fg=0 importance=125 transport=CELL
+1796733785374 2078958705 CELLCB n=13 reg_ts_age_ms=6
+1796733785387 2078958717 REQ seq=600 lat_ms=33 n=13 reg_ts_age_ms=19
+1796733785481 2078958812 FIX age_ms=22 acc_m=26 provider=fused
+1796733786386 2078959716 AGE seq=601 fix_age_ms=924 fixes=282 cellcb_age_ms=1009 cellcbs=304 fb_fg=0 importance=125 transport=CELL
+1796733786388 2078959718 REQ seq=601 lat_ms=15 n=13 reg_ts_age_ms=1019
+1796733786490 2078959820 FIX age_ms=26 acc_m=26 provider=fused
+1796733787422 2078960753 AGE seq=602 fix_age_ms=954 fixes=283 cellcb_age_ms=2044 cellcbs=304 fb_fg=0 importance=125 transport=CELL
+1796733787433 2078960763 CELLCB n=17 reg_ts_age_ms=12
+1796733787436 2078960766 REQ seq=602 lat_ms=48 n=17 reg_ts_age_ms=15
+1796733787479 2078960809 FIX age_ms=24 acc_m=26 provider=fused
+1796733788447 2078961778 AGE seq=603 fix_age_ms=986 fixes=284 cellcb_age_ms=1008 cellcbs=305 fb_fg=0 importance=125 transport=CELL
+1796733788451 2078961781 REQ seq=603 lat_ms=26 n=17 reg_ts_age_ms=1029
+1796733788496 2078961827 FIX age_ms=28 acc_m=25 provider=fused
+1796733789485 2078962815 AGE seq=604 fix_age_ms=1012 fixes=285 cellcb_age_ms=2047 cellcbs=305 fb_fg=0 importance=125 transport=CELL
+1796733789501 2078962831 CELLCB n=12 reg_ts_age_ms=10
+1796733789502 2078962832 FIX age_ms=38 acc_m=27 provider=fused
+1796733789510 2078962840 REQ seq=604 lat_ms=59 n=12 reg_ts_age_ms=19
+1796733790497 2078963827 AGE seq=605 fix_age_ms=1030 fixes=286 cellcb_age_ms=993 cellcbs=306 fb_fg=0 importance=125 transport=CELL
+1796733790497 2078963827 REQ seq=605 lat_ms=10 n=12 reg_ts_age_ms=1006
+1796733790498 2078963828 FIX age_ms=39 acc_m=27 provider=fused
+1796733791487 2078964818 FIX age_ms=28 acc_m=29 provider=fused
+1796733791519 2078964849 AGE seq=606 fix_age_ms=54 fixes=288 cellcb_age_ms=2012 cellcbs=306 fb_fg=0 importance=125 transport=CELL
+1796733791544 2078964875 CELLCB n=10 reg_ts_age_ms=21
+1796733791550 2078964881 REQ seq=606 lat_ms=52 n=10 reg_ts_age_ms=27
+1796733792492 2078965822 FIX age_ms=32 acc_m=29 provider=fused
+1796733792532 2078965862 AGE seq=607 fix_age_ms=69 fixes=289 cellcb_age_ms=985 cellcbs=307 fb_fg=0 importance=125 transport=CELL
+1796733792533 2078965863 REQ seq=607 lat_ms=12 n=10 reg_ts_age_ms=1010
+1796733793490 2078966821 FIX age_ms=31 acc_m=28 provider=fused
+1796733793548 2078966878 AGE seq=608 fix_age_ms=84 fixes=290 cellcb_age_ms=2000 cellcbs=307 fb_fg=0 importance=125 transport=CELL
+1796733793566 2078966896 CELLCB n=16 reg_ts_age_ms=12
+1796733793569 2078966899 REQ seq=608 lat_ms=35 n=16 reg_ts_age_ms=15
+1796733794486 2078967816 FIX age_ms=21 acc_m=26 provider=fused
+1796733794566 2078967897 AGE seq=609 fix_age_ms=97 fixes=291 cellcb_age_ms=996 cellcbs=308 fb_fg=0 importance=125 transport=CELL
+1796733794568 2078967898 REQ seq=609 lat_ms=18 n=16 reg_ts_age_ms=1014
+1796733795510 2078968840 FIX age_ms=34 acc_m=24 provider=fused
+1796733795586 2078968916 AGE seq=610 fix_age_ms=104 fixes=292 cellcb_age_ms=2014 cellcbs=308 fb_fg=0 importance=125 transport=CELL
+1796733795618 2078968948 CELLCB n=17 reg_ts_age_ms=22
+1796733795619 2078968950 REQ seq=610 lat_ms=51 n=17 reg_ts_age_ms=23
+1796733796495 2078969826 FIX age_ms=29 acc_m=23 provider=fused
+1796733796609 2078969940 AGE seq=611 fix_age_ms=136 fixes=293 cellcb_age_ms=984 cellcbs=309 fb_fg=0 importance=125 transport=CELL
+1796733796612 2078969942 REQ seq=611 lat_ms=23 n=17 reg_ts_age_ms=1016
+1796733797490 2078970820 FIX age_ms=32 acc_m=21 provider=fused
+1796733797638 2078970969 AGE seq=612 fix_age_ms=171 fixes=294 cellcb_age_ms=2011 cellcbs=309 fb_fg=0 importance=125 transport=CELL
+1796733797659 2078970989 REQ seq=612 lat_ms=47 n=20 reg_ts_age_ms=15
+1796733797660 2078970990 CELLCB n=20 reg_ts_age_ms=16
+1796733798501 2078971831 FIX age_ms=29 acc_m=23 provider=fused
+1796733798659 2078971990 AGE seq=613 fix_age_ms=182 fixes=295 cellcb_age_ms=994 cellcbs=310 fb_fg=0 importance=125 transport=CELL
+1796733798662 2078971992 REQ seq=613 lat_ms=21 n=20 reg_ts_age_ms=1018
+1796733799498 2078972828 FIX age_ms=27 acc_m=24 provider=fused
+1796733799684 2078973014 AGE seq=614 fix_age_ms=202 fixes=296 cellcb_age_ms=2013 cellcbs=310 fb_fg=0 importance=125 transport=CELL
+1796733799720 2078973050 CELLCB n=19 reg_ts_age_ms=17
+1796733799727 2078973057 REQ seq=614 lat_ms=65 n=19 reg_ts_age_ms=24
+1796733800493 2078973823 FIX age_ms=30 acc_m=25 provider=fused
+1796733800707 2078974037 AGE seq=615 fix_age_ms=238 fixes=297 cellcb_age_ms=981 cellcbs=311 fb_fg=0 importance=125 transport=CELL
+1796733800711 2078974041 REQ seq=615 lat_ms=23 n=19 reg_ts_age_ms=1008
+1796733801498 2078974828 FIX age_ms=34 acc_m=24 provider=fused
+1796733801735 2078975065 AGE seq=616 fix_age_ms=264 fixes=298 cellcb_age_ms=2008 cellcbs=311 fb_fg=0 importance=125 transport=CELL
+1796733801768 2078975098 REQ seq=616 lat_ms=58 n=17 reg_ts_age_ms=23
+1796733801770 2078975101 CELLCB n=17 reg_ts_age_ms=25
+1796733802500 2078975830 FIX age_ms=33 acc_m=24 provider=fused
+1796733802758 2078976088 AGE seq=617 fix_age_ms=285 fixes=299 cellcb_age_ms=982 cellcbs=312 fb_fg=0 importance=125 transport=CELL
+1796733802760 2078976090 REQ seq=617 lat_ms=22 n=17 reg_ts_age_ms=1015
+1796733803517 2078976847 FIX age_ms=41 acc_m=23 provider=fused
+1796733803783 2078977114 AGE seq=618 fix_age_ms=301 fixes=300 cellcb_age_ms=2007 cellcbs=312 fb_fg=0 importance=125 transport=CELL
+1796733803820 2078977151 CELLCB n=19 reg_ts_age_ms=19
+1796733803826 2078977157 REQ seq=618 lat_ms=65 n=19 reg_ts_age_ms=25
+1796733804501 2078977831 FIX age_ms=33 acc_m=22 provider=fused
+1796733804806 2078978137 AGE seq=619 fix_age_ms=331 fixes=301 cellcb_age_ms=979 cellcbs=313 fb_fg=0 importance=125 transport=CELL
+1796733804809 2078978140 REQ seq=619 lat_ms=22 n=19 reg_ts_age_ms=1008
+1796733805492 2078978822 FIX age_ms=32 acc_m=21 provider=fused
+1796733805820 2078979150 AGE seq=620 fix_age_ms=357 fixes=302 cellcb_age_ms=1997 cellcbs=313 fb_fg=0 importance=125 transport=CELL
+1796733805843 2078979173 CELLCB n=20 reg_ts_age_ms=9
+1796733805846 2078979176 REQ seq=620 lat_ms=35 n=20 reg_ts_age_ms=11
+1796733806493 2078979824 FIX age_ms=30 acc_m=19 provider=fused
+1796733806841 2078980171 AGE seq=621 fix_age_ms=373 fixes=303 cellcb_age_ms=993 cellcbs=314 fb_fg=0 importance=125 transport=CELL
+1796733806844 2078980174 REQ seq=621 lat_ms=21 n=20 reg_ts_age_ms=1010
+1796733807496 2078980827 FIX age_ms=26 acc_m=21 provider=fused
+1796733807853 2078981184 AGE seq=622 fix_age_ms=381 fixes=304 cellcb_age_ms=2008 cellcbs=314 fb_fg=0 importance=125 transport=CELL
+1796733807872 2078981202 CELLCB n=19 reg_ts_age_ms=11
+1796733807874 2078981204 REQ seq=622 lat_ms=30 n=19 reg_ts_age_ms=13
+1796733808496 2078981826 FIX age_ms=29 acc_m=22 provider=fused
+1796733808875 2078982205 AGE seq=623 fix_age_ms=404 fixes=305 cellcb_age_ms=999 cellcbs=315 fb_fg=0 importance=125 transport=CELL
+1796733808877 2078982207 REQ seq=623 lat_ms=21 n=19 reg_ts_age_ms=1016
+1796733809515 2078982846 FIX age_ms=37 acc_m=22 provider=fused
+1796733809900 2078983230 AGE seq=624 fix_age_ms=416 fixes=306 cellcb_age_ms=2022 cellcbs=315 fb_fg=0 importance=125 transport=CELL
+1796733809950 2078983280 CELLCB n=18 reg_ts_age_ms=26
+1796733809953 2078983283 REQ seq=624 lat_ms=75 n=18 reg_ts_age_ms=30
+1796733810498 2078983828 FIX age_ms=36 acc_m=21 provider=fused
+1796733810928 2078984258 AGE seq=625 fix_age_ms=457 fixes=307 cellcb_age_ms=970 cellcbs=316 fb_fg=0 importance=125 transport=CELL
+1796733810931 2078984261 REQ seq=625 lat_ms=25 n=18 reg_ts_age_ms=1008
+1796733811495 2078984825 FIX age_ms=27 acc_m=19 provider=fused
+1796733811957 2078985287 AGE seq=626 fix_age_ms=479 fixes=308 cellcb_age_ms=1998 cellcbs=316 fb_fg=0 importance=125 transport=CELL
+1796733811992 2078985323 CELLCB n=16 reg_ts_age_ms=22
+1796733811994 2078985325 REQ seq=626 lat_ms=62 n=16 reg_ts_age_ms=24
+1796733812499 2078985829 FIX age_ms=30 acc_m=19 provider=fused
+1796733812984 2078986314 AGE seq=627 fix_age_ms=507 fixes=309 cellcb_age_ms=984 cellcbs=317 fb_fg=0 importance=125 transport=CELL
+1796733812988 2078986318 REQ seq=627 lat_ms=28 n=16 reg_ts_age_ms=1018
+1796733813500 2078986830 FIX age_ms=31 acc_m=17 provider=fused
+1796733814008 2078987339 AGE seq=628 fix_age_ms=531 fixes=310 cellcb_age_ms=2008 cellcbs=317 fb_fg=0 importance=125 transport=CELL
+1796733814036 2078987366 CELLCB n=19 reg_ts_age_ms=15
+1796733814040 2078987370 REQ seq=628 lat_ms=53 n=19 reg_ts_age_ms=19
+1796733814494 2078987825 FIX age_ms=28 acc_m=16 provider=fused
+1796733815032 2078988362 AGE seq=629 fix_age_ms=560 fixes=311 cellcb_age_ms=990 cellcbs=318 fb_fg=0 importance=125 transport=CELL
+1796733815035 2078988365 REQ seq=629 lat_ms=23 n=19 reg_ts_age_ms=1014
+1796733815503 2078988833 FIX age_ms=27 acc_m=18 provider=fused
+1796733816054 2078989385 AGE seq=630 fix_age_ms=572 fixes=312 cellcb_age_ms=2012 cellcbs=318 fb_fg=0 importance=125 transport=CELL
+1796733816077 2078989408 CELLCB n=18 reg_ts_age_ms=12
+1796733816080 2078989411 REQ seq=630 lat_ms=45 n=18 reg_ts_age_ms=15
+1796733816486 2078989817 FIX age_ms=25 acc_m=18 provider=fused
+1796733817077 2078990408 AGE seq=631 fix_age_ms=611 fixes=313 cellcb_age_ms=995 cellcbs=319 fb_fg=0 importance=125 transport=CELL
+1796733817080 2078990410 REQ seq=631 lat_ms=22 n=18 reg_ts_age_ms=1015
+1796733817503 2078990833 FIX age_ms=27 acc_m=19 provider=fused
+1796733818101 2078991431 AGE seq=632 fix_age_ms=618 fixes=314 cellcb_age_ms=2017 cellcbs=319 fb_fg=0 importance=125 transport=CELL
+1796733818133 2078991463 REQ seq=632 lat_ms=52 n=17 reg_ts_age_ms=17
+1796733818134 2078991464 CELLCB n=17 reg_ts_age_ms=18
+1796733818500 2078991830 FIX age_ms=30 acc_m=19 provider=fused
+1796733819126 2078992457 AGE seq=633 fix_age_ms=649 fixes=315 cellcb_age_ms=985 cellcbs=320 fb_fg=0 importance=125 transport=CELL
+1796733819130 2078992460 REQ seq=633 lat_ms=25 n=17 reg_ts_age_ms=1013
+1796733819507 2078992838 FIX age_ms=45 acc_m=18 provider=fused
+1796733820152 2078993483 AGE seq=634 fix_age_ms=680 fixes=316 cellcb_age_ms=2008 cellcbs=320 fb_fg=0 importance=125 transport=CELL
+1796733820189 2078993519 REQ seq=634 lat_ms=59 n=13 reg_ts_age_ms=21
+1796733820194 2078993524 CELLCB n=13 reg_ts_age_ms=27
+1796733820506 2078993837 FIX age_ms=35 acc_m=18 provider=fused
+1796733821176 2078994506 AGE seq=635 fix_age_ms=699 fixes=317 cellcb_age_ms=976 cellcbs=321 fb_fg=0 importance=125 transport=CELL
+1796733821179 2078994509 REQ seq=635 lat_ms=23 n=13 reg_ts_age_ms=1012
+1796733821499 2078994829 FIX age_ms=34 acc_m=16 provider=fused
+1796733822197 2078995527 AGE seq=636 fix_age_ms=727 fixes=318 cellcb_age_ms=1998 cellcbs=321 fb_fg=0 importance=125 transport=CELL
+1796733822234 2078995564 CELLCB n=14 reg_ts_age_ms=17
+1796733822235 2078995565 REQ seq=636 lat_ms=56 n=14 reg_ts_age_ms=18
+1796733822499 2078995830 FIX age_ms=32 acc_m=16 provider=fused
+1796733823221 2078996552 AGE seq=637 fix_age_ms=749 fixes=319 cellcb_age_ms=982 cellcbs=322 fb_fg=0 importance=125 transport=CELL
+1796733823226 2078996556 REQ seq=637 lat_ms=26 n=14 reg_ts_age_ms=1009
+1796733823503 2078996834 FIX age_ms=26 acc_m=16 provider=fused
+1796733824235 2078997565 AGE seq=638 fix_age_ms=755 fixes=320 cellcb_age_ms=1998 cellcbs=322 fb_fg=0 importance=125 transport=CELL
+1796733824255 2078997585 CELLCB n=15 reg_ts_age_ms=13
+1796733824256 2078997586 REQ seq=638 lat_ms=31 n=15 reg_ts_age_ms=14
+1796733824498 2078997828 FIX age_ms=34 acc_m=17 provider=fused
+1796733825255 2078998585 AGE seq=639 fix_age_ms=787 fixes=321 cellcb_age_ms=996 cellcbs=323 fb_fg=0 importance=125 transport=CELL
+1796733825256 2078998587 REQ seq=639 lat_ms=19 n=15 reg_ts_age_ms=1014
+1796733825504 2078998834 FIX age_ms=35 acc_m=17 provider=fused
+1796733826280 2078999610 AGE seq=640 fix_age_ms=804 fixes=322 cellcb_age_ms=2018 cellcbs=323 fb_fg=0 importance=125 transport=CELL
+1796733826312 2078999642 REQ seq=640 lat_ms=54 n=18 reg_ts_age_ms=17
+1796733826313 2078999644 CELLCB n=18 reg_ts_age_ms=19
+1796733826501 2078999831 FIX age_ms=31 acc_m=17 provider=fused
+1796733827300 2079000630 AGE seq=641 fix_age_ms=826 fixes=323 cellcb_age_ms=982 cellcbs=324 fb_fg=0 importance=125 transport=CELL
+1796733827301 2079000632 REQ seq=641 lat_ms=17 n=18 reg_ts_age_ms=1006
+1796733827492 2079000822 FIX age_ms=25 acc_m=17 provider=fused
+1796733828313 2079001643 AGE seq=642 fix_age_ms=843 fixes=324 cellcb_age_ms=1996 cellcbs=324 fb_fg=0 importance=125 transport=CELL
+1796733828341 2079001672 CELLCB n=17 reg_ts_age_ms=14
+1796733828343 2079001673 REQ seq=642 lat_ms=41 n=17 reg_ts_age_ms=16
+1796733828497 2079001827 FIX age_ms=33 acc_m=16 provider=fused
+1796733829327 2079002657 AGE seq=643 fix_age_ms=860 fixes=325 cellcb_age_ms=983 cellcbs=325 fb_fg=0 importance=125 transport=CELL
+1796733829328 2079002658 REQ seq=643 lat_ms=13 n=17 reg_ts_age_ms=1001
+1796733829507 2079002837 FIX age_ms=40 acc_m=16 provider=fused
+1796733830338 2079003668 AGE seq=644 fix_age_ms=868 fixes=326 cellcb_age_ms=1994 cellcbs=325 fb_fg=0 importance=125 transport=CELL
+1796733830367 2079003697 CELLCB n=15 reg_ts_age_ms=19
+1796733830370 2079003700 REQ seq=644 lat_ms=42 n=15 reg_ts_age_ms=22
+1796733830496 2079003826 FIX age_ms=32 acc_m=16 provider=fused
+1796733831357 2079004687 AGE seq=645 fix_age_ms=887 fixes=327 cellcb_age_ms=984 cellcbs=326 fb_fg=0 importance=125 transport=CELL
+1796733831360 2079004690 REQ seq=645 lat_ms=20 n=15 reg_ts_age_ms=1012
+1796733831496 2079004826 FIX age_ms=31 acc_m=15 provider=fused
+1796733832375 2079005706 AGE seq=646 fix_age_ms=906 fixes=328 cellcb_age_ms=2004 cellcbs=326 fb_fg=0 importance=125 transport=CELL
+1796733832414 2079005744 CELLCB n=17 reg_ts_age_ms=25
+1796733832417 2079005748 REQ seq=646 lat_ms=57 n=17 reg_ts_age_ms=28
+1796733832495 2079005825 FIX age_ms=34 acc_m=15 provider=fused
+1796733833398 2079006729 AGE seq=647 fix_age_ms=932 fixes=329 cellcb_age_ms=978 cellcbs=327 fb_fg=0 importance=125 transport=CELL
+1796733833400 2079006730 REQ seq=647 lat_ms=22 n=17 reg_ts_age_ms=1011
+1796733833495 2079006826 FIX age_ms=31 acc_m=16 provider=fused
+1796733834436 2079007766 AGE seq=648 fix_age_ms=965 fixes=330 cellcb_age_ms=2015 cellcbs=327 fb_fg=0 importance=125 transport=CELL
+1796733834481 2079007811 CELLCB n=16 reg_ts_age_ms=33
+1796733834484 2079007814 REQ seq=648 lat_ms=83 n=16 reg_ts_age_ms=36
+1796733834514 2079007844 FIX age_ms=28 acc_m=16 provider=fused
+1796733835461 2079008792 AGE seq=649 fix_age_ms=966 fixes=331 cellcb_age_ms=971 cellcbs=328 fb_fg=0 importance=125 transport=CELL
+1796733835467 2079008797 REQ seq=649 lat_ms=28 n=16 reg_ts_age_ms=1019
+1796733835499 2079008829 FIX age_ms=26 acc_m=16 provider=fused
+1796733836484 2079009814 AGE seq=650 fix_age_ms=1005 fixes=332 cellcb_age_ms=1997 cellcbs=328 fb_fg=0 importance=125 transport=CELL
+1796733836512 2079009843 CELLCB n=15 reg_ts_age_ms=15
+1796733836514 2079009844 FIX age_ms=33 acc_m=16 provider=fused
+1796733836516 2079009846 REQ seq=650 lat_ms=52 n=15 reg_ts_age_ms=19
+1796733837496 2079010826 AGE seq=651 fix_age_ms=1013 fixes=333 cellcb_age_ms=982 cellcbs=329 fb_fg=0 importance=125 transport=CELL
+1796733837497 2079010828 REQ seq=651 lat_ms=11 n=15 reg_ts_age_ms=1000
+1796733837501 2079010832 FIX age_ms=29 acc_m=16 provider=fused
+1796733838516 2079011846 AGE seq=652 fix_age_ms=1040 fixes=334 cellcb_age_ms=2000 cellcbs=329 fb_fg=0 importance=125 transport=CELL
+1796733838517 2079011848 FIX age_ms=54 acc_m=16 provider=fused
+1796733838538 2079011868 CELLCB n=20 reg_ts_age_ms=11
+1796733838539 2079011869 REQ seq=652 lat_ms=41 n=20 reg_ts_age_ms=12
+1796733839501 2079012832 FIX age_ms=32 acc_m=15 provider=fused
+1796733839527 2079012857 AGE seq=653 fix_age_ms=55 fixes=336 cellcb_age_ms=986 cellcbs=330 fb_fg=0 importance=125 transport=CELL
+1796733839529 2079012859 REQ seq=653 lat_ms=11 n=20 reg_ts_age_ms=1002
+1796733840497 2079013828 FIX age_ms=28 acc_m=16 provider=fused
+1796733840547 2079013877 AGE seq=654 fix_age_ms=70 fixes=337 cellcb_age_ms=2001 cellcbs=330 fb_fg=0 importance=125 transport=CELL
+1796733840572 2079013902 CELLCB n=15 reg_ts_age_ms=18
+1796733840582 2079013912 REQ seq=654 lat_ms=52 n=15 reg_ts_age_ms=27
+1796733841500 2079014830 FIX age_ms=28 acc_m=17 provider=fused
+1796733841568 2079014898 AGE seq=655 fix_age_ms=91 fixes=338 cellcb_age_ms=991 cellcbs=331 fb_fg=0 importance=125 transport=CELL
+1796733841571 2079014901 REQ seq=655 lat_ms=20 n=15 reg_ts_age_ms=1016
+1796733842510 2079015840 FIX age_ms=47 acc_m=17 provider=fused
+1796733842578 2079015908 AGE seq=656 fix_age_ms=112 fixes=339 cellcb_age_ms=2003 cellcbs=331 fb_fg=0 importance=125 transport=CELL
+1796733842581 2079015912 REQ seq=656 lat_ms=10 n=15 reg_ts_age_ms=2027
+1796733843598 2079016928 AGE seq=657 fix_age_ms=1127 fixes=339 cellcb_age_ms=3018 cellcbs=331 fb_fg=0 importance=125 transport=CELL
+1796733843599 2079016929 REQ seq=657 lat_ms=20 n=15 reg_ts_age_ms=3045
+1796733844616 2079017946 AGE seq=658 fix_age_ms=2147 fixes=339 cellcb_age_ms=4038 cellcbs=331 fb_fg=0 importance=125 transport=CELL
+1796733844617 2079017948 REQ seq=658 lat_ms=18 n=15 reg_ts_age_ms=4063
+1796733845647 2079018977 AGE seq=659 fix_age_ms=3177 fixes=339 cellcb_age_ms=5068 cellcbs=331 fb_fg=0 importance=125 transport=CELL
+1796733845650 2079018980 REQ seq=659 lat_ms=32 n=15 reg_ts_age_ms=5096
+1796733846675 2079020005 AGE seq=660 fix_age_ms=4205 fixes=339 cellcb_age_ms=6096 cellcbs=331 fb_fg=0 importance=125 transport=CELL
+1796733846677 2079020007 REQ seq=660 lat_ms=27 n=15 reg_ts_age_ms=6123
+1796733847702 2079021032 AGE seq=661 fix_age_ms=5233 fixes=339 cellcb_age_ms=7124 cellcbs=331 fb_fg=0 importance=125 transport=CELL
+1796733847705 2079021035 REQ seq=661 lat_ms=26 n=15 reg_ts_age_ms=7150
+1796733848727 2079022058 AGE seq=662 fix_age_ms=6259 fixes=339 cellcb_age_ms=8150 cellcbs=331 fb_fg=0 importance=125 transport=CELL
+1796733848730 2079022061 REQ seq=662 lat_ms=24 n=15 reg_ts_age_ms=8176
+1796733849741 2079023071 AGE seq=663 fix_age_ms=7275 fixes=339 cellcb_age_ms=9166 cellcbs=331 fb_fg=0 importance=125 transport=CELL
+1796733849742 2079023072 REQ seq=663 lat_ms=12 n=15 reg_ts_age_ms=9188
+1796733850766 2079024097 AGE seq=664 fix_age_ms=8296 fixes=339 cellcb_age_ms=10187 cellcbs=331 fb_fg=0 importance=125 transport=CELL
+1796733850802 2079024132 CELLCB n=18 reg_ts_age_ms=22
+1796733850814 2079024144 REQ seq=664 lat_ms=71 n=18 reg_ts_age_ms=34
+1796733850927 2079024258 FIX age_ms=69 acc_m=28 provider=fused
+1796733851791 2079025121 AGE seq=665 fix_age_ms=927 fixes=340 cellcb_age_ms=983 cellcbs=332 fb_fg=0 importance=125 transport=CELL
+1796733851794 2079025124 REQ seq=665 lat_ms=24 n=18 reg_ts_age_ms=1013
+1796733852818 2079026148 AGE seq=666 fix_age_ms=1956 fixes=340 cellcb_age_ms=2012 cellcbs=332 fb_fg=0 importance=125 transport=CELL
+1796733852819 2079026150 REQ seq=666 lat_ms=25 n=18 reg_ts_age_ms=2039
+1796733853841 2079027172 AGE seq=667 fix_age_ms=2977 fixes=340 cellcb_age_ms=3033 cellcbs=332 fb_fg=0 importance=125 transport=CELL
+1796733853844 2079027174 REQ seq=667 lat_ms=24 n=18 reg_ts_age_ms=3064
+1796733854856 2079028186 AGE seq=668 fix_age_ms=3995 fixes=340 cellcb_age_ms=4051 cellcbs=332 fb_fg=0 importance=125 transport=CELL
+1796733854857 2079028187 REQ seq=668 lat_ms=13 n=18 reg_ts_age_ms=4077
+1796733855874 2079029205 AGE seq=669 fix_age_ms=5006 fixes=340 cellcb_age_ms=5062 cellcbs=332 fb_fg=0 importance=125 transport=CELL
+1796733855876 2079029206 REQ seq=669 lat_ms=18 n=18 reg_ts_age_ms=5096
+1796733856897 2079030228 AGE seq=670 fix_age_ms=6035 fixes=340 cellcb_age_ms=6091 cellcbs=332 fb_fg=0 importance=125 transport=CELL
+1796733856900 2079030230 REQ seq=670 lat_ms=22 n=18 reg_ts_age_ms=6120
+1796733857918 2079031248 AGE seq=671 fix_age_ms=7055 fixes=340 cellcb_age_ms=7111 cellcbs=332 fb_fg=0 importance=125 transport=CELL
+1796733857922 2079031252 REQ seq=671 lat_ms=22 n=18 reg_ts_age_ms=7142
+1796733858939 2079032270 AGE seq=672 fix_age_ms=8075 fixes=340 cellcb_age_ms=8131 cellcbs=332 fb_fg=0 importance=125 transport=CELL
+1796733858942 2079032272 REQ seq=672 lat_ms=22 n=18 reg_ts_age_ms=8162
+1796733859561 2079032891 FIX age_ms=73 acc_m=21 provider=fused
+1796733859950 2079033281 AGE seq=673 fix_age_ms=460 fixes=341 cellcb_age_ms=9146 cellcbs=332 fb_fg=0 importance=125 transport=CELL
+1796733859952 2079033282 REQ seq=673 lat_ms=10 n=18 reg_ts_age_ms=9172
+1796733860964 2079034294 AGE seq=674 fix_age_ms=1471 fixes=341 cellcb_age_ms=10157 cellcbs=332 fb_fg=0 importance=125 transport=CELL
+1796733860989 2079034319 CELLCB n=19 reg_ts_age_ms=13
+1796733860996 2079034326 REQ seq=674 lat_ms=44 n=19 reg_ts_age_ms=20
+1796733861988 2079035318 AGE seq=675 fix_age_ms=2492 fixes=341 cellcb_age_ms=991 cellcbs=333 fb_fg=0 importance=125 transport=CELL
+1796733861991 2079035321 REQ seq=675 lat_ms=24 n=19 reg_ts_age_ms=1014
+1796733863010 2079036340 AGE seq=676 fix_age_ms=3516 fixes=341 cellcb_age_ms=2015 cellcbs=333 fb_fg=0 importance=125 transport=CELL
+1796733863013 2079036343 REQ seq=676 lat_ms=22 n=19 reg_ts_age_ms=2037
+1796733864034 2079037364 AGE seq=677 fix_age_ms=4540 fixes=341 cellcb_age_ms=3039 cellcbs=333 fb_fg=0 importance=125 transport=CELL
+1796733864036 2079037366 REQ seq=677 lat_ms=23 n=19 reg_ts_age_ms=3060
+1796733865055 2079038385 AGE seq=678 fix_age_ms=5563 fixes=341 cellcb_age_ms=4062 cellcbs=333 fb_fg=0 importance=125 transport=CELL
+1796733865056 2079038386 REQ seq=678 lat_ms=20 n=19 reg_ts_age_ms=4080
+1796733866068 2079039399 AGE seq=679 fix_age_ms=6577 fixes=341 cellcb_age_ms=5076 cellcbs=333 fb_fg=0 importance=125 transport=CELL
+1796733866070 2079039400 REQ seq=679 lat_ms=14 n=19 reg_ts_age_ms=5094
+1796733867085 2079040415 AGE seq=680 fix_age_ms=7594 fixes=341 cellcb_age_ms=6093 cellcbs=333 fb_fg=0 importance=125 transport=CELL
+1796733867087 2079040417 REQ seq=680 lat_ms=16 n=19 reg_ts_age_ms=6111
+1796733868098 2079041428 AGE seq=681 fix_age_ms=8606 fixes=341 cellcb_age_ms=7105 cellcbs=333 fb_fg=0 importance=125 transport=CELL
+1796733868099 2079041429 REQ seq=681 lat_ms=12 n=19 reg_ts_age_ms=7123
+1796733868142 2079041472 FIX age_ms=141 acc_m=18 provider=fused
+1796733869112 2079042442 AGE seq=682 fix_age_ms=1109 fixes=342 cellcb_age_ms=8121 cellcbs=333 fb_fg=0 importance=125 transport=CELL
+1796733869114 2079042444 REQ seq=682 lat_ms=15 n=19 reg_ts_age_ms=8138
+1796733870128 2079043458 AGE seq=683 fix_age_ms=2125 fixes=342 cellcb_age_ms=9137 cellcbs=333 fb_fg=0 importance=125 transport=CELL
+1796733870129 2079043459 REQ seq=683 lat_ms=14 n=19 reg_ts_age_ms=9153
+1796733871144 2079044474 AGE seq=684 fix_age_ms=3137 fixes=342 cellcb_age_ms=10149 cellcbs=333 fb_fg=0 importance=125 transport=CELL
+1796733871172 2079044502 CELLCB n=17 reg_ts_age_ms=18
+1796733871173 2079044503 REQ seq=684 lat_ms=43 n=17 reg_ts_age_ms=19
+1796733872162 2079045493 AGE seq=685 fix_age_ms=4158 fixes=342 cellcb_age_ms=987 cellcbs=334 fb_fg=0 importance=125 transport=CELL
+1796733872164 2079045494 REQ seq=685 lat_ms=11 n=17 reg_ts_age_ms=1010
+1796733873174 2079046504 AGE seq=686 fix_age_ms=5170 fixes=342 cellcb_age_ms=1999 cellcbs=334 fb_fg=0 importance=125 transport=CELL
+1796733873175 2079046505 REQ seq=686 lat_ms=11 n=17 reg_ts_age_ms=2021
+1796733874203 2079047534 AGE seq=687 fix_age_ms=6199 fixes=342 cellcb_age_ms=3028 cellcbs=334 fb_fg=0 importance=125 transport=CELL
+1796733874205 2079047535 REQ seq=687 lat_ms=30 n=17 reg_ts_age_ms=3051
+1796733875214 2079048544 AGE seq=688 fix_age_ms=7211 fixes=342 cellcb_age_ms=4040 cellcbs=334 fb_fg=0 importance=125 transport=CELL
+1796733875215 2079048545 REQ seq=688 lat_ms=10 n=17 reg_ts_age_ms=4061
+1796733876228 2079049558 AGE seq=689 fix_age_ms=8225 fixes=342 cellcb_age_ms=5054 cellcbs=334 fb_fg=0 importance=125 transport=CELL
+1796733876232 2079049562 REQ seq=689 lat_ms=15 n=17 reg_ts_age_ms=5076
+1796733876809 2079050139 FIX age_ms=177 acc_m=13 provider=fused
+1796733877239 2079050569 AGE seq=690 fix_age_ms=605 fixes=343 cellcb_age_ms=6065 cellcbs=334 fb_fg=0 importance=125 transport=CELL
+1796733877240 2079050570 REQ seq=690 lat_ms=10 n=17 reg_ts_age_ms=6086
+1796733878254 2079051584 AGE seq=691 fix_age_ms=1617 fixes=343 cellcb_age_ms=7077 cellcbs=334 fb_fg=0 importance=125 transport=CELL
+1796733878255 2079051585 REQ seq=691 lat_ms=15 n=17 reg_ts_age_ms=7101
+1796733879278 2079052608 AGE seq=692 fix_age_ms=2641 fixes=343 cellcb_age_ms=8101 cellcbs=334 fb_fg=0 importance=125 transport=CELL
+1796733879279 2079052609 REQ seq=692 lat_ms=23 n=17 reg_ts_age_ms=8125
+1796733880295 2079053625 AGE seq=693 fix_age_ms=3657 fixes=343 cellcb_age_ms=9117 cellcbs=334 fb_fg=0 importance=125 transport=CELL
+1796733880296 2079053627 REQ seq=693 lat_ms=17 n=17 reg_ts_age_ms=9142
+1796733881307 2079054637 AGE seq=694 fix_age_ms=4671 fixes=343 cellcb_age_ms=10131 cellcbs=334 fb_fg=0 importance=125 transport=CELL
+1796733881333 2079054664 CELLCB n=13 reg_ts_age_ms=18
+1796733881335 2079054665 REQ seq=694 lat_ms=38 n=13 reg_ts_age_ms=20
+1796733882318 2079055648 AGE seq=695 fix_age_ms=5684 fixes=343 cellcb_age_ms=983 cellcbs=335 fb_fg=0 importance=125 transport=CELL
+1796733882320 2079055650 REQ seq=695 lat_ms=12 n=13 reg_ts_age_ms=1005
+1796733883331 2079056661 AGE seq=696 fix_age_ms=6696 fixes=343 cellcb_age_ms=1995 cellcbs=335 fb_fg=0 importance=125 transport=CELL
+1796733883332 2079056662 REQ seq=696 lat_ms=12 n=13 reg_ts_age_ms=2017
+1796733884341 2079057672 AGE seq=697 fix_age_ms=7707 fixes=343 cellcb_age_ms=3006 cellcbs=335 fb_fg=0 importance=125 transport=CELL
+1796733884343 2079057673 REQ seq=697 lat_ms=11 n=13 reg_ts_age_ms=3028
+1796733885352 2079058682 AGE seq=698 fix_age_ms=8716 fixes=343 cellcb_age_ms=4015 cellcbs=335 fb_fg=0 importance=125 transport=CELL
+1796733885353 2079058683 REQ seq=698 lat_ms=10 n=13 reg_ts_age_ms=4038
+1796733885357 2079058687 FIX age_ms=94 acc_m=11 provider=fused
+1796733886363 2079059693 AGE seq=699 fix_age_ms=1097 fixes=344 cellcb_age_ms=5027 cellcbs=335 fb_fg=0 importance=125 transport=CELL
+1796733886364 2079059695 REQ seq=699 lat_ms=11 n=13 reg_ts_age_ms=5049
+1796733887375 2079060705 AGE seq=700 fix_age_ms=2109 fixes=344 cellcb_age_ms=6039 cellcbs=335 fb_fg=0 importance=125 transport=CELL
+1796733887376 2079060706 REQ seq=700 lat_ms=11 n=13 reg_ts_age_ms=6061
+1796733888388 2079061718 AGE seq=701 fix_age_ms=3122 fixes=344 cellcb_age_ms=7052 cellcbs=335 fb_fg=0 importance=125 transport=CELL
+1796733888390 2079061720 REQ seq=701 lat_ms=13 n=13 reg_ts_age_ms=7074
+1796733889407 2079062738 AGE seq=702 fix_age_ms=4141 fixes=344 cellcb_age_ms=8071 cellcbs=335 fb_fg=0 importance=125 transport=CELL
+1796733889409 2079062739 REQ seq=702 lat_ms=19 n=13 reg_ts_age_ms=8094
+1796733890429 2079063759 AGE seq=703 fix_age_ms=5160 fixes=344 cellcb_age_ms=9090 cellcbs=335 fb_fg=0 importance=125 transport=CELL
+1796733890430 2079063760 REQ seq=703 lat_ms=21 n=13 reg_ts_age_ms=9115
+1796733891444 2079064774 AGE seq=704 fix_age_ms=6176 fixes=344 cellcb_age_ms=10106 cellcbs=335 fb_fg=0 importance=125 transport=CELL
+1796733891457 2079064787 CELLCB n=17 reg_ts_age_ms=9
+1796733891465 2079064795 REQ seq=704 lat_ms=34 n=17 reg_ts_age_ms=17
+1796733892458 2079065788 AGE seq=705 fix_age_ms=7192 fixes=344 cellcb_age_ms=998 cellcbs=336 fb_fg=0 importance=125 transport=CELL
+1796733892459 2079065789 REQ seq=705 lat_ms=13 n=17 reg_ts_age_ms=1011
+1796733893471 2079066801 AGE seq=706 fix_age_ms=8204 fixes=344 cellcb_age_ms=2010 cellcbs=336 fb_fg=0 importance=125 transport=CELL
+1796733893472 2079066802 REQ seq=706 lat_ms=13 n=17 reg_ts_age_ms=2024
+1796733893935 2079067265 FIX age_ms=160 acc_m=10 provider=fused
+1796733894490 2079067820 AGE seq=707 fix_age_ms=709 fixes=345 cellcb_age_ms=3027 cellcbs=336 fb_fg=0 importance=125 transport=CELL
+1796733894491 2079067822 REQ seq=707 lat_ms=18 n=17 reg_ts_age_ms=3043
+1796733895503 2079068833 AGE seq=708 fix_age_ms=1725 fixes=345 cellcb_age_ms=4043 cellcbs=336 fb_fg=0 importance=125 transport=CELL
+1796733895504 2079068834 REQ seq=708 lat_ms=12 n=17 reg_ts_age_ms=4056
+1796733896519 2079069849 AGE seq=709 fix_age_ms=2741 fixes=345 cellcb_age_ms=5059 cellcbs=336 fb_fg=0 importance=125 transport=CELL
+1796733896520 2079069850 REQ seq=709 lat_ms=16 n=17 reg_ts_age_ms=5072
+1796733897540 2079070870 AGE seq=710 fix_age_ms=3761 fixes=345 cellcb_age_ms=6079 cellcbs=336 fb_fg=0 importance=125 transport=CELL
+1796733897542 2079070872 REQ seq=710 lat_ms=21 n=17 reg_ts_age_ms=6094
+1796733898551 2079071881 AGE seq=711 fix_age_ms=4774 fixes=345 cellcb_age_ms=7092 cellcbs=336 fb_fg=0 importance=125 transport=CELL
+1796733898552 2079071882 REQ seq=711 lat_ms=10 n=17 reg_ts_age_ms=7104
+1796733899569 2079072899 AGE seq=712 fix_age_ms=5789 fixes=345 cellcb_age_ms=8107 cellcbs=336 fb_fg=0 importance=125 transport=CELL
+1796733899569 2079072899 REQ seq=712 lat_ms=16 n=17 reg_ts_age_ms=8121
+1796733900577 2079073907 AGE seq=713 fix_age_ms=6800 fixes=345 cellcb_age_ms=9118 cellcbs=336 fb_fg=0 importance=125 transport=CELL
+1796733900603 2079073934 CELLCB n=15 reg_ts_age_ms=11
+1796733900609 2079073940 REQ seq=713 lat_ms=39 n=15 reg_ts_age_ms=16
+1796733901614 2079074944 AGE seq=714 fix_age_ms=7809 fixes=345 cellcb_age_ms=980 cellcbs=337 fb_fg=0 importance=125 transport=CELL
+1796733901616 2079074946 REQ seq=714 lat_ms=38 n=15 reg_ts_age_ms=1023
+1796733902377 2079075707 FIX age_ms=89 acc_m=10 provider=fused
+1796733902625 2079075955 AGE seq=715 fix_age_ms=335 fixes=346 cellcb_age_ms=2019 cellcbs=337 fb_fg=0 importance=125 transport=CELL
+1796733902644 2079075974 CELLCB n=13 reg_ts_age_ms=7
+1796733902652 2079075982 REQ seq=715 lat_ms=36 n=13 reg_ts_age_ms=15
+1796733903463 2079076793 FIX age_ms=40 acc_m=10 provider=fused
+1796733903634 2079076964 EV pkg=OTHER type=RESUMED ev_ms=1796733903508
+1796733903636 2079076966 AGE seq=716 fix_age_ms=211 fixes=347 cellcb_age_ms=990 cellcbs=338 fb_fg=0 importance=125 transport=CELL
+1796733903650 2079076980 REQ seq=716 lat_ms=23 n=13 reg_ts_age_ms=1013
+1796733904680 2079078011 AGE seq=717 fix_age_ms=1248 fixes=347 cellcb_age_ms=2027 cellcbs=338 fb_fg=0 importance=125 transport=CELL
+1796733904707 2079078037 CELLCB n=15 reg_ts_age_ms=23
+1796733904716 2079078047 REQ seq=717 lat_ms=65 n=15 reg_ts_age_ms=32
+1796733905700 2079079030 EV pkg=OTHER type=RESUMED ev_ms=1796733905287
+1796733905717 2079079047 AGE seq=718 fix_age_ms=2278 fixes=347 cellcb_age_ms=994 cellcbs=339 fb_fg=0 importance=125 transport=CELL
+1796733905718 2079079048 REQ seq=718 lat_ms=36 n=15 reg_ts_age_ms=1034
+1796733906733 2079080063 AGE seq=719 fix_age_ms=3305 fixes=347 cellcb_age_ms=2021 cellcbs=339 fb_fg=0 importance=125 transport=CELL
+1796733906755 2079080085 CELLCB n=17 reg_ts_age_ms=16
+1796733906771 2079080101 REQ seq=719 lat_ms=53 n=17 reg_ts_age_ms=32
+1796733907750 2079081080 EV pkg=OTHER type=RESUMED ev_ms=1796733907113
+1796733907755 2079081086 AGE seq=720 fix_age_ms=4328 fixes=347 cellcb_age_ms=996 cellcbs=340 fb_fg=0 importance=100 transport=CELL
+1796733907762 2079081092 REQ seq=720 lat_ms=27 n=17 reg_ts_age_ms=1023
+1796733908446 2079081776 END reason=user_stop lines=2154
