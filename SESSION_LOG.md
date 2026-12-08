@@ -1,9 +1,76 @@
-# FbRadioProbe – Session Log (2026-12-06)
+# FbRadioProbe – Session Log (2026-12-06 to 2026-12-08)
 
-A record of the work done with Claude Code in this folder, kept in case the chat history is lost.
-It covers what was asked, what was decided, what was built, how to rebuild it, and what comes next.
-The source of truth for the project is still
+A record of the work done with Claude Code in this folder, so that anyone (a teammate, or Claude in
+a new chat on another account) can continue with full knowledge. It covers what was asked, what was
+decided, what was built and measured, how to rebuild it, and what comes next. The source of truth
+for the project is still
 [SpecKit_Facebook_Telemetry_Android_Guide.md](SpecKit_Facebook_Telemetry_Android_Guide.md).
+
+---
+
+## 0. Start here (handoff for a new person or a new Claude session)
+
+**Read in this order:** this file (§0 and §8 first), then `.specify/memory/constitution.md`,
+`specs/001-fb-radio-telemetry/tasks.md`, `research.md`, `plan.md`, and the
+`evidence/S*-summary.md` files. Branch: **`001-fb-radio-telemetry`** (never work on `master`).
+
+### Status on 2026-12-08 (latest commit on the branch)
+- Done: setup, Spec Kit steps 1–7, implement phase 8a (T001–T022), spike tooling T023–T027,
+  tester runs of S1, S2, S3, S6, S7, and **T028** (results in research.md, summaries in evidence/).
+- S1 has 4 runs: A72 (4G) outdoors + indoors, S24 Ultra (5G NSA) outdoors + indoors.
+- **Next task: T029** (spike S4, VPN forwarder), then T030 (license review), T031 (S5
+  accessibility spike), T032 (record S4/S5). See §8 "Next: T029 plan".
+
+### Open decisions waiting for the project owner (ask before acting)
+1. **Two rule changes from the S24 evidence, proposed, NOT applied:**
+   (a) in 5G NSA the NR cell never appears in CellInfo; `nr_rsrp`/`nr_rsrq`/`nr_sinr` exist only in
+   `SignalStrength.getCellSignalStrengths()` (`CellSignalStrengthNr`). Proposal: LTE values stay
+   from the registered CellInfo; NR signal values come from `SignalStrength` when no NR CellInfo
+   is listed; `nr_pci`/`nr_frequency` stay NULL + `DEVICE_DID_NOT_REPORT`. Touches spec FR-004b,
+   plan.md (Signal row), data-dictionary rows 34–36, T052, T044.
+   (b) `getCellBandwidths()` returned `[20000,0]` outdoors on the S24. Proposal: FR-011 counts
+   only entries > 0. Touches spec FR-011, plan.md CA rule, data-dictionary rows 31/33, T045, T055.
+2. `tasks.md` line 90 ends with stray text `…user stories may start.bvfnj h` (looks like an
+   accidental keystroke). Ask before removing.
+3. T029 design (proposed, approved to plan, not yet built): see §8.
+
+### How the owner likes to work (follow this)
+- Explain in plain language; short tables are welcome. Say what was checked and what it means.
+- After every tester run: **pull the logs, check them thoroughly** (structure, END line, ERR
+  lines, gaps, clock, value ranges, sentinels, cross-checks against the PC reference), and report
+  anything strange, honestly, including your own earlier mistakes.
+- Always ask the tester where the run was (indoors/outdoors) and the network icon, and record it.
+- Record every run, finding and fix in this file as you go (it is the project memory).
+- Change spec/plan/contracts only where evidence contradicts them, and **ask before changing
+  rules** (the owner approves each change). Evidence is never invented (constitution IX).
+- Commit only when asked; commit messages end with the line
+  `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`. Push to `origin`
+  (`https://github.com/Abdelrahman-Zaka/My-speckit-trial.git`) only when asked.
+- Do not put personal names, emails or phone-owner details in files or commits.
+
+### Setting up on another PC
+1. `git clone https://github.com/Abdelrahman-Zaka/My-speckit-trial.git`, then
+   `git checkout 001-fb-radio-telemetry`.
+2. Install Android Studio (it brings the JBR JDK, SDK and adb). Open the SDK Manager and install
+   **Android SDK Platform 37** and build-tools.
+3. Create `local.properties` (git-ignored) with your SDK path, e.g.
+   `sdk.dir=C\:\\Users\\<you>\\AppData\\Local\\Android\\Sdk`.
+4. Build and test (PowerShell): `$env:JAVA_HOME = "C:\Program Files\Android\Android Studio\jbr"`
+   then `.\gradlew.bat testDebugUnitTest assembleDebug` (expect **34 tests, 0 failures**).
+5. Phone: enable USB debugging, connect, `adb devices`, then `.\gradlew.bat installDebug`. Follow
+   `tools/spike/README.md` §0 for the one-time grants on the phone.
+
+### Tool pitfalls learned on this PC (Windows)
+- PowerShell here is **5.1**: no `&&`, use `;` or `if ($?) {...}`.
+- Git Bash rewrites `/data/local/tmp/...` into a Windows path for adb: prefix bash commands with
+  `MSYS_NO_PATHCONV=1` (or use PowerShell for adb).
+- `pkill -f <name>` inside an `adb shell` command line that also contains `<name>` kills its own
+  shell: run pkill in its own adb call, with a `[x]yz` pattern.
+- Background jobs started with `adb shell` die with the session unless started with
+  `setsid nohup ... < /dev/null &`.
+- `pull-spike-logs.ps1` writes CRLF line endings; harmless.
+- Spike logs: `wall_ms elapsed_ms KIND key=value...`; `2147483647` = UNAVAILABLE. **`-1` is a
+  real value for rssnr** (an early count wrongly treated it as missing).
 
 ---
 
@@ -20,6 +87,14 @@ The source of truth for the project is still
 | 7 | Apply analyze fixes C1–C5? | **Yes**, applied |
 | 8 | Android Studio is installed – how will it be used? | See §4 below; implement phase 8a was then completed |
 | 9 | Save everything to a .md file | This file |
+| 10 | Install on the phone, `installDebug` failed "No connected devices" | Enable USB debugging and accept the prompt; then installed |
+| 11 | Tester questions during runs (airplane mode in S2, STOP greyed out, capture not saved) | Each traced to a tool bug and fixed (see §8 "Fixed during these runs") |
+| 12 | Pull and check each spike's data | Done for every run; findings recorded in §8 and evidence/*-summary.md |
+| 13 | Do T028 | Done; plan.md changed only where evidence contradicted it |
+| 14 | Update data dictionary row 23 and T052, commit | Done (commits 3b4f936, 3f464f4) |
+| 15 | New 5G phone (S24 Ultra): install, run S1 outdoors + indoors | Done; two rule changes proposed (see §0), not applied |
+| 16 | Plan T029 on the S24 (4G or 5G?) | 5G; plan in §8 "Next: T029 plan" |
+| 17 | Commit and push everything; make this log a full handoff | Done (this version), plus `CLAUDE.md` |
 
 Hard rules applied throughout (from the guide and constitution): non-root only; public SDK APIs
 only (no hidden APIs, no reflection into framework internals, no `ServiceState.toString()`
@@ -210,9 +285,13 @@ Spec Kit commands (in a new Claude Code session opened in this folder):
 
 ---
 
-## 6. Git history (branch `001-fb-radio-telemetry`)
+## 6. Git history (branch `001-fb-radio-telemetry`, newest first in the top block)
 
 ```text
+8675695  evidence: S1 on a second phone, Galaxy S24 Ultra with 5G NSA (outdoor + indoor)
+3f464f4  research: S1, S2, S3, S6, S7 results from device evidence (T028)
+3b4f936  spikes: debug tooling for S1, S2, S3, S6, S7 (T023-T027)
+1f417b5  docs: add session log for recovery
 8959809  Initial Android project skeleton (Java, minSdk 31, com.example.fbradioprobe)
 9b184b4  Add Spec Kit scaffolding (claude integration, PowerShell scripts)
 71eccf5  docs: ratify constitution v1.0.0 (non-root, truthful data, CA honesty, public APIs)
@@ -243,12 +322,17 @@ a5e746c  tasks: 100 tasks (setup, foundational, spikes S1-S7, US1-US6, field val
 | `specs/001-fb-radio-telemetry/contracts/data-dictionary.md` | Per-field class, source, NULL rule, CSV position, labels |
 | `specs/001-fb-radio-telemetry/contracts/csv-schema.md` | CSV and availability-report format |
 | `specs/001-fb-radio-telemetry/quickstart.md` | Build, install, grant access, run, validate |
-| `specs/001-fb-radio-telemetry/tasks.md` | 102 tasks, T001–T027 marked done |
+| `specs/001-fb-radio-telemetry/tasks.md` | 102 tasks, T001–T028 marked done |
+| `specs/001-fb-radio-telemetry/evidence/` | Spike logs from the phones + `S1/S2/S3/S6/S7-summary.md` |
+| `app/src/debug/java/com/example/fbradioprobe/spike/` | Debug-only spike tools (launcher "FbRP Spikes") |
+| `app/src/testDebug/` | `FbForegroundStateTest` (Facebook foreground rule) |
+| `tools/spike/` | Tester runbook `README.md`, `spike-capture.ps1`, `s2cap.sh`, `pull-spike-logs.ps1` |
+| `CLAUDE.md` | Tells Claude Code to read this file first |
 | `specs/001-fb-radio-telemetry/checklists/` | requirements.md (16/16), data-integrity.md (30/30) |
 
 ---
 
-## 8. Where things stand and what comes next
+## 8. Where things stand and what comes next (detailed record)
 
 **Done:** Setup, Spec Kit steps 1–7, analyze fixes, implement phase 8a (T001–T022).
 
@@ -386,13 +470,44 @@ Follow-ups (user approved, done): data-dictionary row 23 `signal_level` now from
 cell's CellInfo; T052 no longer lists a SignalStrengths listener. Still open: S1 needs a second
 phone (other maker) and a 5G phone for nr_*.
 
-**Previously – tester runs the spikes** following `tools/spike/README.md` (S1 ×2, S2, S3, S6, S7), then
-`pull-spike-logs.ps1`. Then T028: Claude writes `evidence/S*-summary.md` and the `research.md`
-results only from those files, and adjusts `plan.md` only where the evidence contradicts it.
+Status of the follow-up list above: the S24 Ultra was used as the 5G phone (S1 done twice on it);
+a non-Samsung phone is still open; standalone 5G was not observed.
 
-**Then:** 8c (update research, spikes S4 VPN and S5 accessibility), 8d (US1 + US2), 8e (US3–US6,
-field validation, `validation.md` with VERIFIED / PARTIAL / UNVERIFIED per field).
+### Key measured facts (for quick reference; details in evidence/*-summary.md)
+| Topic | Result |
+|---|---|
+| LTE fields (both phones) | rsrp, rsrq, sinr (rssnr), rssi, TA, cell id, pci, band, earfcn reported ~100 % when a serving cell is listed; **cqi never**; `CellIdentityLte.getBandwidth()` never; RSSI capped at −51 most of the time |
+| 5G NSA (S24) | no NR CellInfo; NR SS-RSRP/RSRQ/SINR only in SignalStrength; NR PCI/ARFCN never |
+| `getSignalStrength()` freshness | A72: median 4.9 s, up to 59 s old; S24: median 0.6–0.8 s, up to 11.5 s |
+| CA (S2, A72) | app equals dumpsys in 669/672 samples; 69 % of empty arrays had 2–3 serving carriers; 10 % of 3-entry arrays had fewer; display LTE_CA unreliable |
+| Location (S3) | FGS keeps fixes and cell info flowing without ACCESS_BACKGROUND_LOCATION; fixes ~every 2 s |
+| Foreground (S6) | 500 ms polling detects Facebook in/out in ~0.3 s (worst 0.6 s, 1.7 s cold start); per-activity rule required |
+| Cell-info rate (S7) | modem refreshes ~every 2 s; requestCellInfoUpdate answers in ~27 ms with ~1 s old data |
 
-To resume in a new chat: open this folder in Claude Code, point it to this file and to
-`specs/001-fb-radio-telemetry/tasks.md`, and say "spike logs are in evidence/, do T028"
-(or "continue with implement phase 8b" if the spikes have not been run yet).
+### Next: T029 plan (spike S4, agreed with the owner on 2026-12-08, not built yet)
+Phone: **S24 Ultra on 5G (automatic network mode)**; 5G stresses the forwarder more.
+
+1. Claude builds (debug source set only): `S4SpikeVpnService` limited to Facebook packages via
+   `addAllowedApplication()` (katana, lite if installed); a small **pure-Java** user-space
+   forwarder for TCP, UDP (incl. QUIC) and DNS over **IPv4 and IPv6** (mobile networks are often
+   IPv6), sockets `protect()`ed; logs per-flow bytes per second, host names from TLS ClientHello
+   SNI, QUIC Initial SNI and DNS answers, stalls/drops, battery every 10 s; never stores payload;
+   `NetworkStatsManager` query for Facebook's UID to compare; JUnit tests for the IP/TCP/UDP/DNS/
+   TLS/QUIC parsers; "Start S4" button in FbRP Spikes; S4 section in `tools/spike/README.md`.
+   Write it ourselves: NetGuard and PCAPdroid are GPL-3 (would force GPL on the app); T030 records
+   this review in `evidence/S4-license-review.md`.
+2. Install and smoke-test with the tester (first start shows the system VPN dialog: tap OK).
+3. Tester runs (~30 min): Wi-Fi off, mobile data on 5G, battery > 50 % and **unplugged** during
+   runs, no other VPN, **Private DNS off** (Settings → Connections → More connection settings →
+   Private DNS; restore after), Facebook logged in, screen timeout 10 min.
+   Run A: S4 with VPN off, 10 min Reels, note battery start/end and stalls.
+   Run B: S4 with VPN on, 10 min Reels, same notes plus any difference in Reels.
+   Reconnect USB, pull logs.
+4. Claude writes `evidence/S4-summary.md` (+ T030 review); then S5 (T031) and T032.
+
+**After the spikes:** 8d (US1 + US2), 8e (US3–US6, field validation, `validation.md` with
+VERIFIED / PARTIAL / UNVERIFIED per field).
+
+To resume in a new chat: open this folder in Claude Code on branch `001-fb-radio-telemetry`
+(`CLAUDE.md` points Claude here), and say for example "read SESSION_LOG.md and continue with
+T029". Phone logs are pulled with `.\tools\spike\pull-spike-logs.ps1`.
